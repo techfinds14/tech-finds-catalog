@@ -16,16 +16,21 @@
       theme: {
         extend: {
           colors: {
-            creamBg: '#FAF8F5',
-            creamCard: '#FFFFFF',
-            creamBorder: '#EFECE6',
-            pinkHighlight: '#DB2777',
-            pinkSoft: '#FDF2F8',
-            pinkText: '#9D174D',
-            sageAccent: '#E8F0EC',
-            sageText: '#2D4A3E',
-            amberAccent: '#FCEFE3',
-            amberText: '#8A4B10'
+            // 60% MAIN: BUTTER CREAM
+            butterCream: '#F5EFE6',
+            butterLight: '#FCF9F4',
+            butterMuted: '#EDE5D8',
+            butterBorder: '#E2D9C8',
+            // 30% SECONDARY: FOREST GREEN (Kontras 8.4:1 terhadap Butter Cream)
+            forestGreen: '#1D4230',
+            forestDark: '#112A1E',
+            forestBody: '#244E39',
+            forestSoft: '#E4EDE8',
+            // 10% ACCENT: HOT PINK
+            hotPink: '#FF3EA5',
+            hotPinkHover: '#E62E91',
+            hotPinkSoft: '#FFE8F4',
+            hotPinkText: '#BE1872'
           }
         }
       }
@@ -37,51 +42,51 @@
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
-<body class="bg-[#FAF8F5] text-gray-800 font-sans min-h-screen flex flex-col justify-between selection:bg-pinkHighlight selection:text-white">
+<body class="bg-butterCream text-forestBody font-sans min-h-screen flex flex-col justify-between selection:bg-hotPink selection:text-forestDark">
 
   <!-- Navigation Bar dengan Foto Profil Header & Tombol 3 Strip -->
-  <header class="sticky top-0 z-50 bg-[#FAF8F5]/95 backdrop-blur-md border-b border-stone-200/80 px-4 py-3">
+  <header class="sticky top-0 z-50 bg-butterCream/95 backdrop-blur-md border-b border-butterBorder px-4 py-3">
     <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
       
       <!-- Brand Logo + Foto Profil -->
       <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="flex items-center gap-3 group">
         <div class="relative">
           <img src="./profile.jpg" alt="Curator Profile" 
-               onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=DB2777&color=fff&bold=true';"
-               class="w-10 h-10 rounded-full object-cover border-2 border-pinkHighlight shadow-md shadow-pink-500/20 group-hover:scale-105 transition">
-          <span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-white rounded-full" title="Verified Curator"></span>
+               onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=1D4230&color=F5EFE6&bold=true';"
+               class="w-10 h-10 rounded-full object-cover border-2 border-forestGreen shadow-sm group-hover:border-hotPink group-hover:scale-105 transition">
+          <span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-hotPink border-2 border-butterCream rounded-full" title="Verified Curator"></span>
         </div>
         <div>
-          <span class="font-extrabold text-lg text-gray-900 tracking-tight block leading-none">Tech Finds</span>
-          <span class="text-[10px] font-semibold text-pinkHighlight tracking-widest uppercase">& Essentials</span>
+          <span class="font-extrabold text-lg text-forestGreen tracking-tight block leading-none">Tech Finds</span>
+          <span class="text-[10px] font-bold text-hotPinkText tracking-widest uppercase">& Essentials</span>
         </div>
       </a>
 
       <!-- Desktop Nav Links -->
-      <nav class="hidden md:flex items-center gap-6 text-xs font-bold text-gray-700">
-        <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-pinkHighlight transition">Home</a>
-        <a href="#categories-section" onclick="showSection('home');" class="hover:text-pinkHighlight transition">Categories</a>
-        <a href="#bestsellers-section" onclick="showSection('home');" class="hover:text-pinkHighlight transition">Best Sellers</a>
-        <a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="text-emerald-700 hover:text-emerald-900 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 transition">⚡ Budget Picks</a>
-        <a href="#" onclick="showSection('blog'); return false;" class="hover:text-pinkHighlight transition">Blog & Guides</a>
-        <a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-pinkHighlight transition">About</a>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-bold text-forestGreen">
+        <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-hotPinkText transition">Home</a>
+        <a href="#categories-section" onclick="showSection('home');" class="hover:text-hotPinkText transition">Categories</a>
+        <a href="#bestsellers-section" onclick="showSection('home');" class="hover:text-hotPinkText transition">Best Sellers</a>
+        <a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="text-forestGreen hover:bg-hotPink hover:text-forestDark bg-forestSoft px-3 py-1 rounded-full border border-forestGreen/20 transition">⚡ Budget Picks</a>
+        <a href="#" onclick="showSection('blog'); return false;" class="hover:text-hotPinkText transition">Blog & Guides</a>
+        <a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-hotPinkText transition">About</a>
       </nav>
 
       <!-- Search, CMS (Protected) & 3-Strip Menu Buttons -->
       <div class="flex items-center gap-2">
         <div class="relative hidden sm:block w-44 lg:w-56">
-          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs"></i>
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-forestBody/60 text-xs"></i>
           <input type="text" id="searchInput" placeholder="Search 20+ gadgets..." 
-                 class="w-full bg-white border border-stone-200 rounded-full pl-9 pr-4 py-2 text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-pinkHighlight/40 shadow-sm transition">
+                 class="w-full bg-butterLight border border-butterBorder rounded-full pl-9 pr-4 py-2 text-xs text-forestGreen placeholder-forestBody/50 focus:outline-none focus:ring-2 focus:ring-hotPink/50 shadow-sm transition">
         </div>
         
         <!-- CMS Button Terproteksi Password -->
-        <button onclick="openCMSProtected()" class="bg-gray-900 hover:bg-pinkHighlight text-white px-3.5 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm" title="CMS Admin Dashboard (Protected)">
+        <button onclick="openCMSProtected()" class="bg-forestGreen hover:bg-hotPink text-butterCream hover:text-forestDark px-3.5 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm" title="CMS Admin Dashboard (Protected)">
           <i class="fa-solid fa-lock text-xs"></i> <span class="hidden sm:inline">CMS</span>
         </button>
 
         <!-- FITUR 3 STRIP (HAMBURGER MENU) -->
-        <button onclick="openModal('mobileMenuModal')" class="bg-white hover:bg-stone-100 text-gray-900 border border-stone-200 p-2 sm:px-3 rounded-xl text-sm font-bold transition shadow-sm flex items-center justify-center" title="Menu Navigation">
+        <button onclick="openModal('mobileMenuModal')" class="bg-butterLight hover:bg-butterMuted text-forestGreen border border-butterBorder p-2 sm:px-3 rounded-xl text-sm font-bold transition shadow-sm flex items-center justify-center" title="Menu Navigation">
           <i class="fa-solid fa-bars"></i>
         </button>
       </div>
@@ -89,52 +94,52 @@
   </header>
 
   <!-- MODAL 3 STRIP MOBILE DRAWER OVERLAY -->
-  <div id="mobileMenuModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex justify-end">
-    <div class="bg-[#FAF8F5] max-w-xs w-full h-full p-6 border-l border-stone-200 shadow-2xl flex flex-col justify-between overflow-y-auto">
+  <div id="mobileMenuModal" class="fixed inset-0 bg-forestDark/60 backdrop-blur-sm z-50 hidden flex justify-end">
+    <div class="bg-butterCream max-w-xs w-full h-full p-6 border-l border-butterBorder shadow-2xl flex flex-col justify-between overflow-y-auto">
       <div class="space-y-6">
-        <div class="flex items-center justify-between border-b border-stone-200 pb-4">
+        <div class="flex items-center justify-between border-b border-butterBorder pb-4">
           <div class="flex items-center gap-2">
-            <img src="./profile.jpg" alt="Logo" onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=DB2777&color=fff';" class="w-7 h-7 rounded-full object-cover">
-            <span class="font-extrabold text-sm text-gray-900">Tech Finds & Essentials</span>
+            <img src="./profile.jpg" alt="Logo" onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=1D4230&color=F5EFE6';" class="w-7 h-7 rounded-full object-cover border border-forestGreen">
+            <span class="font-extrabold text-sm text-forestGreen">Tech Finds & Essentials</span>
           </div>
-          <button onclick="closeModal('mobileMenuModal')" class="text-gray-400 hover:text-gray-700 text-xl font-bold">&times;</button>
+          <button onclick="closeModal('mobileMenuModal')" class="text-forestBody hover:text-hotPinkText text-xl font-bold">&times;</button>
         </div>
 
-        <nav class="space-y-4 text-sm font-medium text-gray-800">
+        <nav class="space-y-4 text-sm font-medium text-forestGreen">
           <div>
-            <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-pinkHighlight transition py-1">Home</a>
+            <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-hotPinkText transition py-1">Home</a>
           </div>
 
           <div class="space-y-2">
-            <a href="#categories-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-bold hover:text-pinkHighlight transition py-1">All Categories</a>
-            <div class="pl-4 border-l-2 border-amber-200 space-y-2 text-xs font-semibold text-gray-600">
-              <a href="#" onclick="showSection('home'); filterCategory('desk', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-pinkHighlight transition py-0.5">Aesthetic Desk Setup</a>
-              <a href="#" onclick="showSection('home'); filterCategory('smart', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-pinkHighlight transition py-0.5">Smart Home & Office Gadgets</a>
-              <a href="#" onclick="showSection('home'); filterCategory('creator', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-pinkHighlight transition py-0.5">Creator & Vlogging Gear</a>
-              <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-pinkHighlight transition py-0.5">Cool Tech Finds Under $50</a>
+            <a href="#categories-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-bold hover:text-hotPinkText transition py-1">All Categories</a>
+            <div class="pl-4 border-l-2 border-forestGreen/30 space-y-2 text-xs font-semibold text-forestBody">
+              <a href="#" onclick="showSection('home'); filterCategory('desk', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Aesthetic Desk Setup</a>
+              <a href="#" onclick="showSection('home'); filterCategory('smart', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Smart Home & Office Gadgets</a>
+              <a href="#" onclick="showSection('home'); filterCategory('creator', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Creator & Vlogging Gear</a>
+              <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Cool Tech Finds Under $50</a>
             </div>
           </div>
 
           <div>
-            <a href="#bestsellers-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-bold hover:text-pinkHighlight transition py-1">Best Sellers</a>
+            <a href="#bestsellers-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-bold hover:text-hotPinkText transition py-1">Best Sellers</a>
           </div>
 
           <div>
-            <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-pinkHighlight transition py-1">Budget Picks (&lt;$50)</a>
+            <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-hotPinkText transition py-1">Budget Picks (&lt;$50)</a>
           </div>
 
           <div>
-            <a href="#" onclick="showSection('blog'); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-pinkHighlight transition py-1">Blog & Reviews</a>
+            <a href="#" onclick="showSection('blog'); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-hotPinkText transition py-1">Blog & Reviews</a>
           </div>
 
           <div>
-            <a href="#" onclick="openModal('aboutModal'); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-pinkHighlight transition py-1">About</a>
+            <a href="#" onclick="openModal('aboutModal'); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-hotPinkText transition py-1">About</a>
           </div>
         </nav>
       </div>
 
-      <div class="pt-6 border-t border-stone-200">
-        <a href="https://www.pinterest.com/techfinds_essentials" target="_blank" rel="noopener noreferrer" class="w-full bg-pinkHighlight text-white py-2.5 rounded-full text-xs font-extrabold flex items-center justify-center gap-2 shadow-sm">
+      <div class="pt-6 border-t border-butterBorder">
+        <a href="https://www.pinterest.com/techfinds_essentials" target="_blank" rel="noopener noreferrer" class="w-full bg-hotPink hover:bg-hotPinkHover text-forestDark py-2.5 rounded-full text-xs font-black flex items-center justify-center gap-2 shadow-sm transition">
           <i class="fa-brands fa-pinterest-p"></i> Follow on Pinterest
         </a>
       </div>
@@ -147,54 +152,54 @@
     <!-- SECTION: HOME -->
     <div id="home-view" class="space-y-10">
       
-      <!-- HERO SECTION -->
+      <!-- HERO SECTION (60% Butter Cream + 30% Forest Green + 10% Hot Pink) -->
       <section class="pt-8 pb-2 text-center md:text-left">
-        <div class="bg-gradient-to-r from-pinkSoft via-white to-amberAccent/40 rounded-3xl p-6 sm:p-10 border border-stone-200/80 shadow-sm relative overflow-hidden">
+        <div class="bg-gradient-to-br from-butterLight via-butterCream to-forestSoft/80 rounded-3xl p-6 sm:p-10 border border-butterBorder shadow-sm relative overflow-hidden">
           <div class="max-w-2xl relative z-10">
             
-            <div class="inline-flex items-center gap-2.5 bg-white/90 backdrop-blur border border-stone-200/80 px-3.5 py-2 rounded-2xl shadow-sm mb-4">
+            <div class="inline-flex items-center gap-2.5 bg-butterLight/95 backdrop-blur border border-butterBorder px-3.5 py-2 rounded-2xl shadow-sm mb-4">
               <img src="./profile.jpg" alt="Curator" 
-                   onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=DB2777&color=fff';" 
-                   class="w-7 h-7 rounded-full object-cover border border-pinkHighlight">
+                   onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=1D4230&color=F5EFE6';" 
+                   class="w-7 h-7 rounded-full object-cover border border-forestGreen">
               <div class="flex flex-col text-left leading-tight">
-                <span class="text-[11px] font-extrabold text-gray-900 tracking-wider uppercase">HANDPICKED ESSENTIALS</span>
-                <span class="text-[10px] font-semibold text-pinkHighlight tracking-wide">Curated Technology Gadgets</span>
+                <span class="text-[11px] font-extrabold text-forestGreen tracking-wider uppercase">HANDPICKED ESSENTIALS</span>
+                <span class="text-[10px] font-semibold text-forestBody tracking-wide">Curated Technology Gadgets</span>
               </div>
-              <span class="text-[9px] bg-pinkSoft text-pinkText px-2 py-0.5 rounded-full font-extrabold uppercase ml-1">VERIFIED</span>
+              <span class="text-[9px] bg-hotPink text-forestDark px-2 py-0.5 rounded-full font-black uppercase ml-1">VERIFIED</span>
             </div>
 
-            <h1 class="text-3xl sm:text-5xl font-black text-gray-900 tracking-tight leading-tight mb-3">
-              Create Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-pinkHighlight to-purple-600">Smart Home Dream</span>
+            <h1 class="text-3xl sm:text-5xl font-black text-forestGreen tracking-tight leading-tight mb-3">
+              Create Your <span class="text-hotPink underline decoration-forestGreen/30 decoration-4 underline-offset-4">Smart Home Dream</span>
             </h1>
 
-            <p class="text-xs sm:text-base text-gray-600 leading-relaxed mb-6 font-medium">
+            <p class="text-xs sm:text-base text-forestBody leading-relaxed mb-6 font-medium">
               Handpicked, tested technology gadgets designed for aesthetic spaces, daily productivity, and every budget.
             </p>
 
             <div class="flex flex-wrap gap-3 justify-center md:justify-start mb-6">
-              <a href="#featured-catalog-section" class="bg-gray-900 hover:bg-pinkHighlight text-white px-6 py-3 rounded-full text-xs font-extrabold transition shadow-md flex items-center gap-2">
+              <a href="#featured-catalog-section" class="bg-hotPink hover:bg-hotPinkHover text-forestDark px-6 py-3 rounded-full text-xs font-black transition shadow-md shadow-hotPink/20 flex items-center gap-2">
                 Explore Tech Finds <i class="fa-solid fa-arrow-down"></i>
               </a>
-              <button onclick="filterCategory('under50', true)" class="bg-white hover:bg-stone-50 text-gray-900 border border-stone-200 px-6 py-3 rounded-full text-xs font-bold transition shadow-sm">
+              <button onclick="filterCategory('under50', true)" class="bg-butterLight hover:bg-forestGreen text-forestGreen hover:text-butterCream border border-forestGreen/30 px-6 py-3 rounded-full text-xs font-bold transition shadow-sm">
                 ⚡ Deals Under $50
               </button>
             </div>
 
-            <div class="pt-4 border-t border-stone-200/60 flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 text-xs font-semibold text-stone-700">
+            <div class="pt-4 border-t border-butterBorder flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 text-xs font-semibold text-forestBody">
               <div class="flex items-center gap-2">
-                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-[10px]">
+                <div class="w-5 h-5 rounded-full bg-forestGreen text-butterCream flex items-center justify-center text-[10px]">
                   <i class="fa-solid fa-shield-halved"></i>
                 </div>
-                <span class="font-bold text-gray-800">100% Benchmarked & Reviewed</span>
+                <span class="font-bold text-forestGreen">100% Benchmarked & Reviewed</span>
               </div>
 
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 bg-rose-500 rounded-full animate-pulse"></span>
-                <span class="font-bold text-gray-800">Verified Amazon Metrics</span>
+                <span class="w-2.5 h-2.5 bg-hotPink rounded-full animate-pulse"></span>
+                <span class="font-bold text-forestGreen">Verified Amazon Metrics</span>
               </div>
 
-              <div class="flex items-center gap-2 text-stone-500 font-medium">
-                <i class="fa-solid fa-check text-stone-400 text-xs"></i>
+              <div class="flex items-center gap-2 text-forestBody font-medium">
+                <i class="fa-solid fa-check text-forestGreen text-xs"></i>
                 <span>No Sponsored Reviews</span>
               </div>
             </div>
@@ -207,80 +212,80 @@
       <section id="categories-section" class="pt-2">
         <div class="flex items-center justify-between mb-6">
           <div>
-            <h2 class="text-2xl font-extrabold text-gray-900 tracking-tight">Best Picks By Category</h2>
-            <p class="text-xs text-gray-500">Explore hand-crafted tech lineups built for work, gaming, and lifestyle.</p>
+            <h2 class="text-2xl font-extrabold text-forestGreen tracking-tight">Best Picks By Category</h2>
+            <p class="text-xs text-forestBody">Explore hand-crafted tech lineups built for work, gaming, and lifestyle.</p>
           </div>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           
           <!-- Category Card 1: Aesthetic Desk Setup -->
-          <div onclick="filterCategory('desk', true)" class="bg-white rounded-3xl p-4 sm:p-5 border border-stone-200/80 hover:border-pinkHighlight/50 hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
+          <div onclick="filterCategory('desk', true)" class="bg-butterLight rounded-3xl p-4 sm:p-5 border border-butterBorder hover:border-hotPink hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
             <div>
-              <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-[#FAF8F5] mb-4 border border-stone-100 flex items-center justify-center p-3">
+              <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-butterMuted mb-4 border border-butterBorder flex items-center justify-center p-3">
                 <img src="./benq-lightbar.jpg" alt="Aesthetic Desk Setup" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
-                <div class="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-xl border border-stone-200/80 text-xs font-bold text-gray-900 flex items-center gap-1.5 shadow-sm">
-                  <i class="fa-solid fa-desktop text-pinkHighlight"></i> 5 Products
+                <div class="absolute top-3 left-3 bg-butterLight/95 backdrop-blur-md px-3 py-1 rounded-xl border border-butterBorder text-xs font-bold text-forestGreen flex items-center gap-1.5 shadow-sm">
+                  <i class="fa-solid fa-desktop text-hotPinkText"></i> 5 Products
                 </div>
               </div>
-              <h3 class="font-extrabold text-lg text-gray-900 mb-2 group-hover:text-pinkHighlight transition">Aesthetic Desk Setup</h3>
-              <p class="text-xs text-gray-600 leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Aesthetic Desk Setup.</p>
+              <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Aesthetic Desk Setup</h3>
+              <p class="text-xs text-forestBody leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Aesthetic Desk Setup.</p>
             </div>
-            <div class="pt-3 border-t border-stone-100 flex items-center justify-between font-extrabold text-xs text-gray-900 group-hover:text-pinkHighlight transition">
+            <div class="pt-3 border-t border-butterBorder flex items-center justify-between font-extrabold text-xs text-forestGreen group-hover:text-hotPinkText transition">
               <span>Browse Collection</span>
               <i class="fa-solid fa-arrow-right text-xs"></i>
             </div>
           </div>
 
           <!-- Category Card 2: Smart Home & Office Gadgets -->
-          <div onclick="filterCategory('smart', true)" class="bg-white rounded-3xl p-4 sm:p-5 border border-stone-200/80 hover:border-pinkHighlight/50 hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
+          <div onclick="filterCategory('smart', true)" class="bg-butterLight rounded-3xl p-4 sm:p-5 border border-butterBorder hover:border-hotPink hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
             <div>
-              <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-[#FAF8F5] mb-4 border border-stone-100 flex items-center justify-center p-3">
+              <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-butterMuted mb-4 border border-butterBorder flex items-center justify-center p-3">
                 <img src="./levoit-air-purifiers.jpg" alt="Smart Home & Office Gadgets" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
-                <div class="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-xl border border-stone-200/80 text-xs font-bold text-gray-900 flex items-center gap-1.5 shadow-sm">
-                  <i class="fa-solid fa-house-signal text-pinkHighlight"></i> 5 Products
+                <div class="absolute top-3 left-3 bg-butterLight/95 backdrop-blur-md px-3 py-1 rounded-xl border border-butterBorder text-xs font-bold text-forestGreen flex items-center gap-1.5 shadow-sm">
+                  <i class="fa-solid fa-house-signal text-hotPinkText"></i> 5 Products
                 </div>
               </div>
-              <h3 class="font-extrabold text-lg text-gray-900 mb-2 group-hover:text-pinkHighlight transition">Smart Home & Office Gadgets</h3>
-              <p class="text-xs text-gray-600 leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Smart Home & Office Gadgets.</p>
+              <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Smart Home & Office Gadgets</h3>
+              <p class="text-xs text-forestBody leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Smart Home & Office Gadgets.</p>
             </div>
-            <div class="pt-3 border-t border-stone-100 flex items-center justify-between font-extrabold text-xs text-gray-900 group-hover:text-pinkHighlight transition">
+            <div class="pt-3 border-t border-butterBorder flex items-center justify-between font-extrabold text-xs text-forestGreen group-hover:text-hotPinkText transition">
               <span>Browse Collection</span>
               <i class="fa-solid fa-arrow-right text-xs"></i>
             </div>
           </div>
 
           <!-- Category Card 3: Creator & Vlogging Gear -->
-          <div onclick="filterCategory('creator', true)" class="bg-white rounded-3xl p-4 sm:p-5 border border-stone-200/80 hover:border-pinkHighlight/50 hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
+          <div onclick="filterCategory('creator', true)" class="bg-butterLight rounded-3xl p-4 sm:p-5 border border-butterBorder hover:border-hotPink hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
             <div>
-              <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-[#FAF8F5] mb-4 border border-stone-100 flex items-center justify-center p-3">
+              <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-butterMuted mb-4 border border-butterBorder flex items-center justify-center p-3">
                 <img src="./hollyland-lark-m2.jpg" alt="Creator & Vlogging Gear" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
-                <div class="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-xl border border-stone-200/80 text-xs font-bold text-gray-900 flex items-center gap-1.5 shadow-sm">
-                  <i class="fa-solid fa-video text-pinkHighlight"></i> 5 Products
+                <div class="absolute top-3 left-3 bg-butterLight/95 backdrop-blur-md px-3 py-1 rounded-xl border border-butterBorder text-xs font-bold text-forestGreen flex items-center gap-1.5 shadow-sm">
+                  <i class="fa-solid fa-video text-hotPinkText"></i> 5 Products
                 </div>
               </div>
-              <h3 class="font-extrabold text-lg text-gray-900 mb-2 group-hover:text-pinkHighlight transition">Creator & Vlogging Gear</h3>
-              <p class="text-xs text-gray-600 leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Creator & Vlogging Gear.</p>
+              <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Creator & Vlogging Gear</h3>
+              <p class="text-xs text-forestBody leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Creator & Vlogging Gear.</p>
             </div>
-            <div class="pt-3 border-t border-stone-100 flex items-center justify-between font-extrabold text-xs text-gray-900 group-hover:text-pinkHighlight transition">
+            <div class="pt-3 border-t border-butterBorder flex items-center justify-between font-extrabold text-xs text-forestGreen group-hover:text-hotPinkText transition">
               <span>Browse Collection</span>
               <i class="fa-solid fa-arrow-right text-xs"></i>
             </div>
           </div>
 
           <!-- Category Card 4: Cool Tech Finds Under $50 -->
-          <div onclick="filterCategory('under50', true)" class="bg-white rounded-3xl p-4 sm:p-5 border border-stone-200/80 hover:border-pinkHighlight/50 hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
+          <div onclick="filterCategory('under50', true)" class="bg-butterLight rounded-3xl p-4 sm:p-5 border border-butterBorder hover:border-hotPink hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
             <div>
-              <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-[#FAF8F5] mb-4 border border-stone-100 flex items-center justify-center p-3">
+              <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-butterMuted mb-4 border border-butterBorder flex items-center justify-center p-3">
                 <img src="./coffee-mug-warmer.jpg" alt="Cool Tech Finds Under $50" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
-                <div class="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-xl border border-stone-200/80 text-xs font-bold text-gray-900 flex items-center gap-1.5 shadow-sm">
-                  <i class="fa-solid fa-bolt text-pinkHighlight"></i> 12 Products
+                <div class="absolute top-3 left-3 bg-butterLight/95 backdrop-blur-md px-3 py-1 rounded-xl border border-butterBorder text-xs font-bold text-forestGreen flex items-center gap-1.5 shadow-sm">
+                  <i class="fa-solid fa-bolt text-hotPinkText"></i> 12 Products
                 </div>
               </div>
-              <h3 class="font-extrabold text-lg text-gray-900 mb-2 group-hover:text-pinkHighlight transition">Cool Tech Finds Under $50</h3>
-              <p class="text-xs text-gray-600 leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Cool Tech Finds Under $50.</p>
+              <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Cool Tech Finds Under $50</h3>
+              <p class="text-xs text-forestBody leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Cool Tech Finds Under $50.</p>
             </div>
-            <div class="pt-3 border-t border-stone-100 flex items-center justify-between font-extrabold text-xs text-gray-900 group-hover:text-pinkHighlight transition">
+            <div class="pt-3 border-t border-butterBorder flex items-center justify-between font-extrabold text-xs text-forestGreen group-hover:text-hotPinkText transition">
               <span>Browse Collection</span>
               <i class="fa-solid fa-arrow-right text-xs"></i>
             </div>
@@ -289,17 +294,17 @@
         </div>
       </section>
 
-      <!-- TOP PICKS & BEST SELLER THIS MONTH SECTION -->
+      <!-- TOP PICKS & BEST SELLER THIS MONTH SECTION (30% FOREST GREEN SHOWCASE) -->
       <section id="bestsellers-section" class="pt-2">
-        <div class="bg-stone-900 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
-          <div class="border-b border-stone-800 pb-4 mb-6">
+        <div class="bg-forestGreen text-butterCream rounded-3xl p-6 sm:p-8 shadow-lg border border-forestDark">
+          <div class="border-b border-butterCream/15 pb-4 mb-6">
             <div class="flex items-center gap-1.5 mb-1">
-              <span class="text-rose-500 text-xs">🔥</span>
-              <span class="text-[10px] font-extrabold uppercase tracking-widest text-pink-400">RANKED & VERIFIED BY SALES VOLUME</span>
+              <span class="text-hotPink text-xs">🔥</span>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-hotPink">RANKED & VERIFIED BY SALES VOLUME</span>
             </div>
-            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-white mb-1">Top Picks & Best Seller This Month</h2>
-            <p class="text-xs text-stone-400 font-medium flex items-center gap-1.5">
-              <i class="fa-solid fa-arrow-trend-up text-pink-400 text-xs"></i> Updated based on verified Amazon purchases
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-butterCream mb-1">Top Picks & Best Seller This Month</h2>
+            <p class="text-xs text-butterCream/80 font-medium flex items-center gap-1.5">
+              <i class="fa-solid fa-arrow-trend-up text-hotPink text-xs"></i> Updated based on verified Amazon purchases
             </p>
           </div>
           
@@ -309,48 +314,48 @@
 
       <!-- MAIN FEATURED PRODUCTS CATALOG -->
       <section id="featured-catalog-section" class="pt-4 scroll-mt-20">
-        <div class="flex flex-col gap-4 border-b border-stone-200 pb-4 mb-6">
+        <div class="flex flex-col gap-4 border-b border-butterBorder pb-4 mb-6">
           
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
-              <h2 class="text-2xl font-extrabold text-gray-900 tracking-tight">Featured Products Catalog</h2>
-              <p class="text-xs text-gray-500">Filter by category, budget, or price slider to inspect live Amazon picks.</p>
+              <h2 class="text-2xl font-extrabold text-forestGreen tracking-tight">Featured Products Catalog</h2>
+              <p class="text-xs text-forestBody">Filter by category, budget, or price slider to inspect live Amazon picks.</p>
             </div>
           </div>
 
           <!-- LENCANA JUMLAH VERIFIED GADGETS DI ATAS TOGGLE -->
           <div class="inline-flex self-start">
-            <div class="bg-white border border-stone-200/90 px-4 py-2 rounded-2xl shadow-sm text-xs font-bold text-gray-800">
+            <div class="bg-butterLight border border-butterBorder px-4 py-2 rounded-2xl shadow-sm text-xs font-bold text-forestGreen">
               <span id="gadgetCounterBadge">Showing 20 verified gadgets</span>
             </div>
           </div>
 
           <!-- Category Filter Tabs -->
           <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar" id="categoryTabs">
-            <button onclick="filterCategory('all')" id="tab-all" class="cat-tab bg-pinkHighlight text-white font-bold px-4 py-2 rounded-full text-xs shrink-0 shadow-sm">All (20)</button>
-            <button onclick="filterCategory('desk')" id="tab-desk" class="cat-tab bg-white text-gray-700 hover:text-gray-900 border border-stone-200 px-4 py-2 rounded-full text-xs shrink-0">Desk Setup (5)</button>
-            <button onclick="filterCategory('smart')" id="tab-smart" class="cat-tab bg-white text-gray-700 hover:text-gray-900 border border-stone-200 px-4 py-2 rounded-full text-xs shrink-0">Smart Home (5)</button>
-            <button onclick="filterCategory('creator')" id="tab-creator" class="cat-tab bg-white text-gray-700 hover:text-gray-900 border border-stone-200 px-4 py-2 rounded-full text-xs shrink-0">Creator Gear (5)</button>
-            <button onclick="filterCategory('under50')" id="tab-under50" class="cat-tab bg-white text-gray-700 hover:text-gray-900 border border-stone-200 px-4 py-2 rounded-full text-xs shrink-0">Under $50 (12)</button>
+            <button onclick="filterCategory('all')" id="tab-all" class="cat-tab bg-hotPink text-forestDark font-black px-4 py-2 rounded-full text-xs shrink-0 shadow-sm">All (20)</button>
+            <button onclick="filterCategory('desk')" id="tab-desk" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Desk Setup (5)</button>
+            <button onclick="filterCategory('smart')" id="tab-smart" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Smart Home (5)</button>
+            <button onclick="filterCategory('creator')" id="tab-creator" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Creator Gear (5)</button>
+            <button onclick="filterCategory('under50')" id="tab-under50" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Under $50 (12)</button>
           </div>
 
           <!-- FILTER RENTANG HARGA & SORT DROPDOWN -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-white p-3 rounded-2xl border border-stone-200/80 shadow-sm">
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-butterLight p-3 rounded-2xl border border-butterBorder shadow-sm">
             <div class="relative flex-1">
-              <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-xs"></i>
+              <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-forestBody/60 text-xs"></i>
               <input type="text" id="searchInputCatalog" oninput="applyFilters()" placeholder="Filter by keyword or spec..." 
-                     class="w-full bg-[#FAF8F5] border border-stone-200 rounded-xl pl-8 pr-3 py-1.5 text-xs text-gray-800 focus:outline-none focus:ring-2 focus:ring-pinkHighlight/30">
+                     class="w-full bg-butterCream border border-butterBorder rounded-xl pl-8 pr-3 py-1.5 text-xs text-forestGreen placeholder-forestBody/50 focus:outline-none focus:ring-2 focus:ring-hotPink/40">
             </div>
 
             <div class="flex items-center gap-3 justify-between sm:justify-end">
-              <div class="flex items-center gap-2 bg-[#FAF8F5] border border-stone-200 rounded-xl px-3 py-1.5 text-xs">
-                <span class="font-bold text-gray-700 shrink-0">Max: $<span id="priceValue">300</span></span>
+              <div class="flex items-center gap-2 bg-butterCream border border-butterBorder rounded-xl px-3 py-1.5 text-xs">
+                <span class="font-bold text-forestGreen shrink-0">Max: $<span id="priceValue">300</span></span>
                 <input type="range" id="priceRange" min="10" max="300" step="5" value="300" 
                        oninput="updatePriceSlider(this.value); applyFilters();" 
-                       class="accent-pinkHighlight cursor-pointer w-20 sm:w-28">
+                       class="accent-hotPink cursor-pointer w-20 sm:w-28">
               </div>
 
-              <select id="sortSelect" onchange="sortProducts()" class="bg-[#FAF8F5] text-gray-700 border border-stone-200 rounded-xl px-3 py-1.5 text-xs font-medium focus:outline-none cursor-pointer">
+              <select id="sortSelect" onchange="sortProducts()" class="bg-butterCream text-forestGreen border border-butterBorder rounded-xl px-3 py-1.5 text-xs font-bold focus:outline-none cursor-pointer">
                 <option value="featured">⇅ Most Popular</option>
                 <option value="price-low">Price: Low to High</option>
                 <option value="price-high">Price: High to Low</option>
@@ -369,15 +374,15 @@
     <!-- SECTION: BLOG & ARTICLES -->
     <div id="blog-view" class="hidden space-y-8 pt-6">
       <div class="text-center max-w-2xl mx-auto mb-8">
-        <span class="bg-pinkSoft text-pinkText text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Buying Guides & Reviews</span>
-        <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight mt-2">Tech Finds & Essentials Blog</h1>
-        <p class="text-xs sm:text-sm text-gray-600">In-depth product roundups and setup guides designed for Pinterest creators & tech lovers.</p>
+        <span class="bg-forestGreen text-butterCream text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Buying Guides & Reviews</span>
+        <h1 class="text-3xl font-extrabold text-forestGreen tracking-tight mt-2">Tech Finds & Essentials Blog</h1>
+        <p class="text-xs sm:text-sm text-forestBody">In-depth product roundups and setup guides designed for Pinterest creators & tech lovers.</p>
       </div>
 
       <div id="blog-list" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
 
-      <div id="blog-detail" class="hidden bg-white rounded-3xl p-6 sm:p-10 border border-stone-200 shadow-sm max-w-3xl mx-auto space-y-6">
-        <button onclick="hideBlogDetail()" class="text-xs font-bold text-gray-600 hover:text-pinkHighlight flex items-center gap-1.5">&larr; Back to All Articles</button>
+      <div id="blog-detail" class="hidden bg-butterLight rounded-3xl p-6 sm:p-10 border border-butterBorder shadow-sm max-w-3xl mx-auto space-y-6">
+        <button onclick="hideBlogDetail()" class="text-xs font-bold text-forestGreen hover:text-hotPinkText flex items-center gap-1.5">&larr; Back to All Articles</button>
         <div id="blog-detail-content"></div>
       </div>
     </div>
@@ -385,12 +390,12 @@
   </div>
 
   <!-- MODAL: PRODUCT PREVIEW POPUP -->
-  <div id="productPreviewModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-5 sm:p-6 border border-stone-200 shadow-2xl relative space-y-4">
+  <div id="productPreviewModal" class="fixed inset-0 bg-forestDark/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-butterLight rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-5 sm:p-6 border border-butterBorder shadow-2xl relative space-y-4">
       
       <!-- Container Foto Produk + Tombol Close (X) di Ujung Atas Gambar -->
-      <div class="relative w-full h-64 sm:h-72 rounded-2xl bg-[#FAF8F5] border border-stone-100 flex items-center justify-center p-4">
-        <button onclick="closeModal('productPreviewModal')" class="absolute top-3 right-3 bg-black/40 hover:bg-black/70 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold transition z-10" title="Close Preview">
+      <div class="relative w-full h-64 sm:h-72 rounded-2xl bg-butterMuted border border-butterBorder flex items-center justify-center p-4">
+        <button onclick="closeModal('productPreviewModal')" class="absolute top-3 right-3 bg-forestGreen/80 hover:bg-hotPink text-butterCream hover:text-forestDark w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold transition z-10" title="Close Preview">
           &times;
         </button>
         <img id="modalProductImg" src="" alt="Product Preview" class="max-h-full max-w-full object-contain">
@@ -398,51 +403,51 @@
 
       <!-- Kategori Produk -->
       <div class="flex items-center justify-between text-xs font-semibold">
-        <span id="modalProductCategory" class="text-pinkHighlight font-bold"></span>
+        <span id="modalProductCategory" class="text-hotPinkText font-extrabold uppercase tracking-wider"></span>
       </div>
 
       <!-- Judul Produk Amazon -->
-      <h2 id="modalProductTitle" class="text-lg sm:text-xl font-extrabold text-gray-900 leading-snug"></h2>
+      <h2 id="modalProductTitle" class="text-lg sm:text-xl font-extrabold text-forestGreen leading-snug"></h2>
 
       <!-- Star Rating & Review Count -->
       <div class="flex items-center gap-1 text-xs font-bold text-amber-500">
-        <div class="flex text-amber-400">
+        <div class="flex text-amber-500">
           <i class="fa-solid fa-star"></i>
           <i class="fa-solid fa-star"></i>
           <i class="fa-solid fa-star"></i>
           <i class="fa-solid fa-star"></i>
           <i class="fa-solid fa-star-half-stroke"></i>
         </div>
-        <span id="modalProductRating" class="text-gray-900 ml-1"></span>
-        <span id="modalProductReviews" class="text-stone-400 font-normal"></span>
+        <span id="modalProductRating" class="text-forestGreen ml-1"></span>
+        <span id="modalProductReviews" class="text-forestBody/70 font-normal"></span>
       </div>
 
       <!-- Pricing & Tag Diskon -->
       <div class="flex items-baseline gap-2">
-        <span id="modalProductPrice" class="text-2xl font-black text-gray-900"></span>
-        <span id="modalProductOrigPrice" class="text-xs text-stone-400 line-through font-medium"></span>
-        <span id="modalProductDiscount" class="bg-emerald-50 text-emerald-800 text-xs font-bold px-2.5 py-0.5 rounded-full border border-emerald-200"></span>
+        <span id="modalProductPrice" class="text-2xl font-black text-forestGreen"></span>
+        <span id="modalProductOrigPrice" class="text-xs text-forestBody/60 line-through font-medium"></span>
+        <span id="modalProductDiscount" class="bg-forestSoft text-forestGreen text-xs font-bold px-2.5 py-0.5 rounded-full border border-forestGreen/25"></span>
       </div>
 
       <!-- Deskripsi Produk -->
-      <p id="modalProductDesc" class="text-xs text-gray-600 leading-relaxed"></p>
+      <p id="modalProductDesc" class="text-xs text-forestBody leading-relaxed"></p>
 
       <!-- TULISAN WHY WE LOVE IT SESUAI RELEVANSI PRODUK -->
-      <div class="pt-2 border-t border-stone-100">
-        <h4 class="font-extrabold text-xs text-gray-900 uppercase tracking-wider mb-2.5">Why We Love It:</h4>
-        <div id="modalWhyWeLoveIt" class="space-y-2 text-xs text-gray-700"></div>
+      <div class="pt-2 border-t border-butterBorder">
+        <h4 class="font-extrabold text-xs text-forestGreen uppercase tracking-wider mb-2.5">Why We Love It:</h4>
+        <div id="modalWhyWeLoveIt" class="space-y-2 text-xs text-forestBody"></div>
       </div>
 
       <!-- Pill Tags Feature -->
       <div id="modalProductFeatures" class="flex flex-wrap gap-1.5 pt-1"></div>
 
       <!-- Action Button & Affiliate Tag User ID -->
-      <div class="pt-3 border-t border-stone-100 space-y-2">
+      <div class="pt-3 border-t border-butterBorder space-y-2">
         <a id="modalProductLink" href="#" target="_blank" rel="noopener noreferrer" 
-           class="w-full bg-gray-900 hover:bg-pinkHighlight text-white py-3.5 rounded-2xl text-xs font-extrabold transition flex items-center justify-center gap-2 shadow-md">
+           class="w-full bg-hotPink hover:bg-hotPinkHover text-forestDark py-3.5 rounded-2xl text-xs font-black transition flex items-center justify-center gap-2 shadow-md shadow-hotPink/20">
           VIEW ON AMAZON <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
         </a>
-        <p class="text-[11px] font-semibold text-stone-400 text-center tracking-wide">
+        <p class="text-[11px] font-semibold text-forestBody/70 text-center tracking-wide">
           Affiliate Tag: techfinds1405-20
         </p>
       </div>
@@ -451,61 +456,61 @@
   </div>
 
   <!-- MODAL: ABOUT PAGE METHODOLOGY -->
-  <div id="aboutModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 border border-stone-200 shadow-xl space-y-4">
-      <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+  <div id="aboutModal" class="fixed inset-0 bg-forestDark/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-butterLight rounded-3xl max-w-md w-full p-6 sm:p-8 border border-butterBorder shadow-xl space-y-4">
+      <div class="flex items-center justify-between border-b border-butterBorder pb-3">
         <div class="flex items-center gap-3">
           <img src="./profile.jpg" alt="Curator Profile" 
-               onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=DB2777&color=fff';" 
-               class="w-12 h-12 rounded-full object-cover border-2 border-pinkHighlight shadow-sm">
+               onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=1D4230&color=F5EFE6';" 
+               class="w-12 h-12 rounded-full object-cover border-2 border-forestGreen shadow-sm">
           <div>
-            <h3 class="font-extrabold text-base text-gray-900 leading-snug">Tech Finds & Essentials</h3>
-            <span class="text-[11px] font-bold text-pinkHighlight">Official Curator Profile</span>
+            <h3 class="font-extrabold text-base text-forestGreen leading-snug">Tech Finds & Essentials</h3>
+            <span class="text-[11px] font-bold text-hotPinkText">Official Curator Profile</span>
           </div>
         </div>
-        <button onclick="closeModal('aboutModal')" class="text-gray-400 hover:text-gray-700 text-lg">&times;</button>
+        <button onclick="closeModal('aboutModal')" class="text-forestBody hover:text-hotPinkText text-lg font-bold">&times;</button>
       </div>
-      <p class="text-xs text-gray-600 leading-relaxed">
-        <strong>Tech Finds & Essentials</strong> is an independent product discovery platform created for remote professionals, desk setup enthusiasts, and smart home builders.
+      <p class="text-xs text-forestBody leading-relaxed">
+        <strong class="text-forestGreen">Tech Finds & Essentials</strong> is an independent product discovery platform created for remote professionals, desk setup enthusiasts, and smart home builders.
       </p>
-      <p class="text-xs text-gray-600 leading-relaxed">
+      <p class="text-xs text-forestBody leading-relaxed">
         We test, evaluate, and curate only top-rated technology products from trusted marketplaces. Our mission is to save you hours of research by recommending gear with verified customer ratings and real utility.
       </p>
-      <div class="bg-pinkSoft p-4 rounded-2xl border border-pinkHighlight/20">
-        <p class="text-[11px] text-pinkText font-semibold">✨ Trusted Guarantee: Every product link directs to official Amazon sellers with buyer protections and live pricing.</p>
+      <div class="bg-forestSoft p-4 rounded-2xl border border-forestGreen/20">
+        <p class="text-[11px] text-forestGreen font-semibold">✨ Trusted Guarantee: Every product link directs to official Amazon sellers with buyer protections and live pricing.</p>
       </div>
-      <button onclick="closeModal('aboutModal')" class="w-full bg-gray-900 hover:bg-pinkHighlight text-white py-2.5 rounded-full text-xs font-bold transition">Close Window</button>
+      <button onclick="closeModal('aboutModal')" class="w-full bg-forestGreen hover:bg-hotPink text-butterCream hover:text-forestDark py-2.5 rounded-full text-xs font-extrabold transition">Close Window</button>
     </div>
   </div>
 
   <!-- MODAL: CMS ADMIN DASHBOARD (PROTECTED) -->
-  <div id="cmsModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 border border-stone-200 shadow-xl space-y-4 max-h-[90vh] overflow-y-auto">
-      <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+  <div id="cmsModal" class="fixed inset-0 bg-forestDark/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-butterLight rounded-3xl max-w-lg w-full p-6 sm:p-8 border border-butterBorder shadow-xl space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-butterBorder pb-3">
         <div class="flex items-center gap-2">
-          <span class="w-7 h-7 rounded-lg bg-pinkHighlight text-white flex items-center justify-center text-xs font-bold"><i class="fa-solid fa-lock"></i></span>
-          <h3 class="font-extrabold text-lg text-gray-900">CMS Admin Dashboard</h3>
+          <span class="w-7 h-7 rounded-lg bg-forestGreen text-butterCream flex items-center justify-center text-xs font-bold"><i class="fa-solid fa-lock"></i></span>
+          <h3 class="font-extrabold text-lg text-forestGreen">CMS Admin Dashboard</h3>
         </div>
-        <button onclick="closeModal('cmsModal')" class="text-gray-400 hover:text-gray-700 text-lg">&times;</button>
+        <button onclick="closeModal('cmsModal')" class="text-forestBody hover:text-hotPinkText text-lg font-bold">&times;</button>
       </div>
 
-      <p class="text-xs text-gray-500">Authorized Admin Mode: Add new Amazon affiliate product cards or blog posts.</p>
+      <p class="text-xs text-forestBody">Authorized Admin Mode: Add new Amazon affiliate product cards or blog posts.</p>
 
       <form id="cmsForm" onsubmit="handleCMSAdd(event)" class="space-y-3">
         <div>
-          <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Content Type</label>
-          <select id="cmsType" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-medium">
+          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Content Type</label>
+          <select id="cmsType" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs font-medium text-forestGreen">
             <option value="product">New Amazon Product Card</option>
             <option value="blog">New Blog Article</option>
           </select>
         </div>
         <div>
-          <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Title / Product Name</label>
-          <input type="text" id="cmsTitle" required placeholder="e.g. Anker Wireless Charging Pad" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs">
+          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Title / Product Name</label>
+          <input type="text" id="cmsTitle" required placeholder="e.g. Anker Wireless Charging Pad" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
         </div>
         <div>
-          <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Category / Topic</label>
-          <select id="cmsCategory" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-medium">
+          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Category / Topic</label>
+          <select id="cmsCategory" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs font-medium text-forestGreen">
             <option value="desk">Aesthetic Desk Setup</option>
             <option value="smart">Smart Home & Office</option>
             <option value="creator">Creator & Vlogging</option>
@@ -514,96 +519,96 @@
         </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Price ($)</label>
-            <input type="text" id="cmsPrice" placeholder="e.g. 29.99" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs">
+            <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Price ($)</label>
+            <input type="text" id="cmsPrice" placeholder="e.g. 29.99" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
           </div>
           <div>
-            <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Original Price ($)</label>
-            <input type="text" id="cmsOriginalPrice" placeholder="e.g. 39.99 (Optional)" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs">
+            <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Original Price ($)</label>
+            <input type="text" id="cmsOriginalPrice" placeholder="e.g. 39.99 (Optional)" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
           </div>
         </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Rating (1-5)</label>
-            <input type="text" id="cmsRating" placeholder="e.g. 4.7" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs">
+            <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Rating (1-5)</label>
+            <input type="text" id="cmsRating" placeholder="e.g. 4.7" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
           </div>
           <div>
-            <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Review Count</label>
-            <input type="text" id="cmsReviewCount" placeholder="e.g. 2,840" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs">
+            <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Review Count</label>
+            <input type="text" id="cmsReviewCount" placeholder="e.g. 2,840" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
           </div>
         </div>
         <div>
-          <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Features (Comma Separated)</label>
-          <input type="text" id="cmsFeatures" placeholder="e.g. Wireless, Ergonomic, Fast Charging" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs">
+          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Features (Comma Separated)</label>
+          <input type="text" id="cmsFeatures" placeholder="e.g. Wireless, Ergonomic, Fast Charging" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
         </div>
         <div>
-          <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Image Filename / URL</label>
-          <input type="text" id="cmsImage" required placeholder="e.g. ./anker-charger.jpg" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs">
+          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Image Filename / URL</label>
+          <input type="text" id="cmsImage" required placeholder="e.g. ./anker-charger.jpg" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
         </div>
         <div>
-          <label class="block text-[11px] font-bold text-gray-700 uppercase mb-1">Amazon Affiliate Link URL</label>
-          <input type="text" id="cmsLink" required placeholder="https://link.amazon/..." class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs">
+          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Amazon Affiliate Link URL</label>
+          <input type="text" id="cmsLink" required placeholder="https://link.amazon/..." class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
         </div>
-        <button type="submit" class="w-full bg-pinkHighlight hover:bg-rose-700 text-white py-3 rounded-full text-xs font-extrabold shadow-md transition">Publish Content to Website</button>
+        <button type="submit" class="w-full bg-hotPink hover:bg-hotPinkHover text-forestDark py-3 rounded-full text-xs font-black shadow-md transition">Publish Content to Website</button>
       </form>
     </div>
   </div>
 
-  <!-- FOOTER TERBARU DENGAN PINTEREST LINK -->
-  <footer class="mt-20 bg-[#F4F0EA] border-t border-stone-200/80 pt-12 pb-8 px-4">
+  <!-- FOOTER DENGAN PALET BUTTER CREAM & FOREST GREEN -->
+  <footer class="mt-20 bg-butterMuted border-t border-butterBorder pt-12 pb-8 px-4">
     <div class="max-w-6xl mx-auto space-y-8">
       
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
         <div class="space-y-3 md:col-span-2">
           <div class="flex items-center gap-2.5">
             <img src="./profile.jpg" alt="Curator" 
-                 onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=DB2777&color=fff';" 
-                 class="w-8 h-8 rounded-full object-cover border border-pinkHighlight">
-            <span class="font-extrabold text-base text-gray-900">Tech Finds & Essentials</span>
+                 onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=1D4230&color=F5EFE6';" 
+                 class="w-8 h-8 rounded-full object-cover border border-forestGreen">
+            <span class="font-extrabold text-base text-forestGreen">Tech Finds & Essentials</span>
           </div>
-          <p class="text-xs text-gray-600 leading-relaxed max-w-sm">
+          <p class="text-xs text-forestBody leading-relaxed max-w-sm">
             Curated technology guides for remote professionals, developers, and creators. We research and hand-pick the cleanest desk setup gear and smart home tools.
           </p>
           
           <div class="pt-2">
             <a href="https://www.pinterest.com/techfinds_essentials" target="_blank" rel="noopener noreferrer" 
-               class="inline-flex items-center gap-2 bg-white hover:bg-pinkSoft text-gray-900 hover:text-pinkHighlight px-4 py-2 rounded-full text-xs font-extrabold border border-stone-200 shadow-sm transition group">
-              <i class="fa-brands fa-pinterest-p text-pinkHighlight text-sm group-hover:scale-110 transition"></i> Follow on Pinterest
+               class="inline-flex items-center gap-2 bg-forestGreen hover:bg-hotPink text-butterCream hover:text-forestDark px-4 py-2 rounded-full text-xs font-extrabold shadow-sm transition group">
+              <i class="fa-brands fa-pinterest-p text-hotPink group-hover:text-forestDark text-sm group-hover:scale-110 transition"></i> Follow on Pinterest
             </a>
           </div>
         </div>
 
         <div>
-          <h4 class="text-xs font-extrabold uppercase tracking-wider text-gray-900 mb-3">Categories</h4>
-          <ul class="space-y-2 text-xs text-gray-600 font-medium">
-            <li><a href="#" onclick="showSection('home'); filterCategory('desk', true); return false;" class="hover:text-pinkHighlight">Aesthetic Desk Setup</a></li>
-            <li><a href="#" onclick="showSection('home'); filterCategory('smart', true); return false;" class="hover:text-pinkHighlight">Smart Home & Office</a></li>
-            <li><a href="#" onclick="showSection('home'); filterCategory('creator', true); return false;" class="hover:text-pinkHighlight">Creator & Vlogging Gear</a></li>
-            <li><a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="hover:text-pinkHighlight">Cool Tech Under $50</a></li>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-forestGreen mb-3">Categories</h4>
+          <ul class="space-y-2 text-xs text-forestBody font-medium">
+            <li><a href="#" onclick="showSection('home'); filterCategory('desk', true); return false;" class="hover:text-hotPinkText">Aesthetic Desk Setup</a></li>
+            <li><a href="#" onclick="showSection('home'); filterCategory('smart', true); return false;" class="hover:text-hotPinkText">Smart Home & Office</a></li>
+            <li><a href="#" onclick="showSection('home'); filterCategory('creator', true); return false;" class="hover:text-hotPinkText">Creator & Vlogging Gear</a></li>
+            <li><a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="hover:text-hotPinkText">Cool Tech Under $50</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="text-xs font-extrabold uppercase tracking-wider text-gray-900 mb-3">Navigation</h4>
-          <ul class="space-y-2 text-xs text-gray-600 font-medium">
-            <li><a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-pinkHighlight">Home Page</a></li>
-            <li><a href="#" onclick="showSection('blog'); return false;" class="hover:text-pinkHighlight">Blog & Pinterest Guides</a></li>
-            <li><a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-pinkHighlight">About Methodology</a></li>
-            <li><button onclick="window.scrollTo({top:0, behavior:'smooth'})" class="text-pinkHighlight hover:underline text-left">&uarr; Back to Top</button></li>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-forestGreen mb-3">Navigation</h4>
+          <ul class="space-y-2 text-xs text-forestBody font-medium">
+            <li><a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-hotPinkText">Home Page</a></li>
+            <li><a href="#" onclick="showSection('blog'); return false;" class="hover:text-hotPinkText">Blog & Pinterest Guides</a></li>
+            <li><a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-hotPinkText">About Methodology</a></li>
+            <li><button onclick="window.scrollTo({top:0, behavior:'smooth'})" class="text-hotPinkText font-bold hover:underline text-left">&uarr; Back to Top</button></li>
           </ul>
         </div>
       </div>
 
       <!-- AMAZON ASSOCIATE DISCLOSURE BANNER -->
-      <div class="bg-white border border-amber-200 rounded-2xl p-4 sm:p-5 flex gap-3.5 items-start shadow-sm">
-        <div class="text-amber-600 text-base mt-0.5"><i class="fa-solid fa-circle-info"></i></div>
-        <div class="text-xs text-gray-600 leading-relaxed">
-          <h5 class="font-bold text-gray-900 mb-0.5">Amazon Associate Program Disclosure</h5>
+      <div class="bg-butterLight border border-forestGreen/25 rounded-2xl p-4 sm:p-5 flex gap-3.5 items-start shadow-sm">
+        <div class="text-forestGreen text-base mt-0.5"><i class="fa-solid fa-circle-info"></i></div>
+        <div class="text-xs text-forestBody leading-relaxed">
+          <h5 class="font-bold text-forestGreen mb-0.5">Amazon Associate Program Disclosure</h5>
           As an Amazon Associate I earn from qualifying purchases. When you click our links and purchase items, we may receive a small affiliate commission at no extra cost to you. Product prices, ratings, and availability are accurate as of November 12, 2026 and are subject to change.
         </div>
       </div>
 
-      <div class="border-t border-stone-200/80 pt-6 text-center text-xs text-gray-500">
+      <div class="border-t border-butterBorder pt-6 text-center text-xs text-forestBody/80 font-medium">
         <p>&copy; 2026 Tech Finds & Essentials. All rights reserved.</p>
       </div>
     </div>
@@ -695,7 +700,7 @@
         originalPrice: null,
         desc: "Premium auto-dimming monitor light bar with backlight and wireless desktop controller for zero screen glare.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" }
         ],
         image: "./benq-lightbar.jpg",
         link: "https://link.amazon/B0ghSJShX",
@@ -720,7 +725,7 @@
         originalPrice: null,
         desc: "Dynamic ambient backlighting for monitors and desks with smart app voice control and music sync.",
         badges: [
-          { label: "✨ Top Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "✨ Top Pick", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./govee-lightbar.jpg",
         link: "https://link.amazon/B00WAHL1T",
@@ -745,8 +750,8 @@
         originalPrice: "$29.99",
         desc: "Waterproof extended vegan leather desk pad with built-in cable organizer for clean workspaces.",
         badges: [
-          { label: "Save 23%", color: "bg-emerald-50 text-emerald-800 border-emerald-200" },
-          { label: "⚡ Under $50", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "Save 23%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
+          { label: "⚡ Under $50", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./nordik-deskmat.jpg",
         link: "https://link.amazon/B02LMJUGE",
@@ -771,8 +776,8 @@
         originalPrice: "$99.99",
         desc: "Ergonomic quiet performance mouse with 8K DPI tracking and MagSpeed electromagnetic scrolling.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" },
-          { label: "Save 20%", color: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" },
+          { label: "Save 20%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./mx-master-3s.jpg",
         link: "https://link.amazon/B0gvthnUC",
@@ -797,8 +802,8 @@
         originalPrice: "$99.99",
         desc: "Tactile mechanical typewriter-style keyboard featuring customizable emoji keys and multi-device connection.",
         badges: [
-          { label: "Save 23%", color: "bg-emerald-50 text-emerald-800 border-emerald-200" },
-          { label: "🌸 Soft Pink", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "Save 23%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
+          { label: "🌸 Soft Pink", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./pop-keys.jpg",
         link: "https://link.amazon/B0cjMqavJ",
@@ -825,8 +830,8 @@
         originalPrice: "$19.99",
         desc: "Color-matching RGBIC ambient LED light strip with smart assistant integration.",
         badges: [
-          { label: "Save 15%", color: "bg-emerald-50 text-emerald-800 border-emerald-200" },
-          { label: "⚡ Under $50", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "Save 15%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
+          { label: "⚡ Under $50", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./govee-tv-backlight.jpg",
         link: "https://link.amazon/B04vTWGIT",
@@ -851,7 +856,7 @@
         originalPrice: null,
         desc: "Ultra-compact foldable 15W Qi2 fast wireless charger for iPhone, Apple Watch, and AirPods.",
         badges: [
-          { label: "✨ Top Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "✨ Top Pick", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./anker-magsafe-charger.jpg",
         link: "https://link.amazon/B0aBqbJ9T",
@@ -876,8 +881,8 @@
         originalPrice: null,
         desc: "Auto-dimming space-saving LED monitor lamp designed to eliminate glare during late work sessions.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" },
-          { label: "⚡ Under $50", color: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" },
+          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./quntis-monitor-lamp.jpg",
         link: "https://link.amazon/B02lpvSsp",
@@ -902,8 +907,8 @@
         originalPrice: null,
         desc: "Track energy consumption and automate home appliances via smartphone timers and voice control.",
         badges: [
-          { label: "📌 Sponsored", color: "bg-stone-100 text-stone-700 border-stone-300" },
-          { label: "⚡ Under $50", color: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+          { label: "📌 Sponsored", color: "bg-butterMuted text-forestGreen border-butterBorder" },
+          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./govee-smart-plug.jpg",
         link: "https://link.amazon/B0evVFOrQ",
@@ -928,8 +933,8 @@
         originalPrice: null,
         desc: "Whisper-quiet HEPA desktop air purifier removing dust, allergens, and pet dander.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" },
-          { label: "⚡ Under $50", color: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" },
+          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./levoit-air-purifiers.jpg",
         link: "https://link.amazon/B01QP5CdP",
@@ -956,8 +961,8 @@
         originalPrice: "$29.99",
         desc: "Portable magnetic RGB LED fill light with 2000mAh rechargeable battery for vloggers.",
         badges: [
-          { label: "Save 37%", color: "bg-emerald-50 text-emerald-800 border-emerald-200" },
-          { label: "✨ Overall Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "Save 37%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
+          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./ulanzi-vl49-rgb.jpg",
         link: "https://link.amazon/B03NQB0X8",
@@ -982,8 +987,8 @@
         originalPrice: null,
         desc: "Versatile flexible octopus tripod with integrated cold shoe mount for phones and cameras.",
         badges: [
-          { label: "✨ Overall Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" },
-          { label: "⚡ Under $50", color: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
+          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./ulanzi-camera-tripod.jpg",
         link: "https://link.amazon/B0i8N93M2",
@@ -1008,7 +1013,7 @@
         originalPrice: null,
         desc: "Pro-grade wireless lavalier microphone system with intelligent noise cancelling & 32-bit float.",
         badges: [
-          { label: "✨ Top Pick", color: "bg-[#FAF8F5] text-pinkText border-pinkHighlight/20" }
+          { label: "✨ Top Pick", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./dji-mic2-cancelingnoise.jpg",
         link: "https://link.amazon/B0ii1QU3H",
@@ -1033,7 +1038,7 @@
         originalPrice: null,
         desc: "Ultra-lightweight button-sized wireless mic delivering 48kHz/24-bit hi-fi audio and 40h battery.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" }
         ],
         image: "./hollyland-lark-m2.jpg",
         link: "https://link.amazon/B08tvjXJR",
@@ -1058,8 +1063,8 @@
         originalPrice: "$109.00",
         desc: "Portable smartphone stabilizer gimbal with ActiveTrack 6.0 and extension rod for cinematic video.",
         badges: [
-          { label: "Save 8%", color: "bg-emerald-50 text-emerald-800 border-emerald-200" },
-          { label: "✨ Top Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "Save 8%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
+          { label: "✨ Top Pick", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./dji-osmo-mobile6.jpg",
         link: "https://link.amazon/B0a4QgA8U",
@@ -1086,8 +1091,8 @@
         originalPrice: null,
         desc: "Multi-functional desktop electronics cleaning tool kit for mechanical keycaps and screens.",
         badges: [
-          { label: "✨ Overall Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" },
-          { label: "⚡ Under $50", color: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
+          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./keyboard-cleaner-laptop.jpg",
         link: "https://link.amazon/B0hN8p7jx",
@@ -1112,8 +1117,8 @@
         originalPrice: null,
         desc: "Comprehensive soft brush pen and puller set to keep wireless earbuds free of debris.",
         badges: [
-          { label: "✨ Overall Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" },
-          { label: "⚡ Under $50", color: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
+          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./airpod-cleaning-kit.jpg",
         link: "https://link.amazon/B08wZi8YU",
@@ -1138,8 +1143,8 @@
         originalPrice: null,
         desc: "Smart electric cup warmer with 4 temperature settings and auto shut-off timer for desk work.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" },
-          { label: "⚡ Under $50", color: "bg-emerald-50 text-emerald-800 border-emerald-200" }
+          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" },
+          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./coffee-mug-warmer.jpg",
         link: "https://link.amazon/B0exy1l3P",
@@ -1164,8 +1169,8 @@
         originalPrice: "$15.99",
         desc: "Strong magnetic silicone cable management clips for clean nightstand and desk charging cords.",
         badges: [
-          { label: "Save 19%", color: "bg-emerald-50 text-emerald-800 border-emerald-200" },
-          { label: "✨ Overall Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }
+          { label: "Save 19%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
+          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./ugreen-desk-cable.jpg",
         link: "https://link.amazon/B01mlHuGV",
@@ -1190,8 +1195,8 @@
         originalPrice: "$11.99",
         desc: "Self-adhesive wire management clamps for keeping PC and power cables untangled.",
         badges: [
-          { label: "Save 17%", color: "bg-emerald-50 text-emerald-800 border-emerald-200" },
-          { label: "🏷️ Amazon Choice", color: "bg-amberAccent text-amberText border-amberText/20" }
+          { label: "Save 17%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
+          { label: "🏷️ Amazon Choice", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./8pack-cable-clips.jpg",
         link: "https://link.amazon/B0cYQ5keC",
@@ -1218,22 +1223,22 @@
         image: "./benq-lightbar.jpg",
         featuredProductIds: [1, 4, 3, 5, 2],
         content: `
-          <p class="text-sm text-gray-700 leading-relaxed mb-4">Building a cozy, minimal, and functional desk setup isn't just about looks—it directly impacts your focus and daily posture. In this guide, we review the top tested tools on Amazon that combine sleek aesthetics with true utility.</p>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Building a cozy, minimal, and functional desk setup isn't just about looks—it directly impacts your focus and daily posture. In this guide, we review the top tested tools on Amazon that combine sleek aesthetics with true utility.</p>
 
-          <h4 class="font-bold text-base text-gray-900 mb-2">1. Eliminate Screen Glare with BenQ ScreenBar Halo 2</h4>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">Standard desk lamps cast unwanted reflections on curved and flat monitors. The BenQ ScreenBar Halo 2 attaches directly atop your display, offering backlight diffusion and zero glare.</p>
+          <h4 class="font-bold text-base text-forestGreen mb-2">1. Eliminate Screen Glare with BenQ ScreenBar Halo 2</h4>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Standard desk lamps cast unwanted reflections on curved and flat monitors. The BenQ ScreenBar Halo 2 attaches directly atop your display, offering backlight diffusion and zero glare.</p>
 
-          <h4 class="font-bold text-base text-gray-900 mb-2">2. Ergonomic Precision: Logitech MX Master 3S</h4>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">Pairing your light bar with an ergonomic mouse like the MX Master 3S reduces wrist strain during long coding or editing sessions.</p>
+          <h4 class="font-bold text-base text-forestGreen mb-2">2. Ergonomic Precision: Logitech MX Master 3S</h4>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Pairing your light bar with an ergonomic mouse like the MX Master 3S reduces wrist strain during long coding or editing sessions.</p>
 
-          <h4 class="font-bold text-base text-gray-900 mb-2">3. Clean Workspace Surface: Nordik Leather Desk Mat</h4>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">Protecting your desk from coffee spills and scratches is easy with a waterproof vegan leather pad. It creates a smooth, defined workspace while improving mouse tracking accuracy.</p>
+          <h4 class="font-bold text-base text-forestGreen mb-2">3. Clean Workspace Surface: Nordik Leather Desk Mat</h4>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Protecting your desk from coffee spills and scratches is easy with a waterproof vegan leather pad. It creates a smooth, defined workspace while improving mouse tracking accuracy.</p>
 
-          <h4 class="font-bold text-base text-gray-900 mb-2">4. Customizable Mechanical Feel: Logitech POP Keys</h4>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">Add personality and tactile satisfaction to your typing experience. With dedicated emoji shortcut keys and retro typewriter keycaps, it pairs seamlessly across multiple devices.</p>
+          <h4 class="font-bold text-base text-forestGreen mb-2">4. Customizable Mechanical Feel: Logitech POP Keys</h4>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Add personality and tactile satisfaction to your typing experience. With dedicated emoji shortcut keys and retro typewriter keycaps, it pairs seamlessly across multiple devices.</p>
 
-          <h4 class="font-bold text-base text-gray-900 mb-2">5. Ambient Mood Lighting: Govee Smart Light Bar</h4>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">Complete your desktop aesthetic with customizable RGBIC ambient backlighting. Control light scenes or sync lighting effects directly to your background music via smart app or voice commands.</p>
+          <h4 class="font-bold text-base text-forestGreen mb-2">5. Ambient Mood Lighting: Govee Smart Light Bar</h4>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Complete your desktop aesthetic with customizable RGBIC ambient backlighting. Control light scenes or sync lighting effects directly to your background music via smart app or voice commands.</p>
         `
       },
       {
@@ -1245,9 +1250,9 @@
         image: "./govee-tv-backlight.jpg",
         featuredProductIds: [6, 9, 10, 18],
         content: `
-          <p class="text-sm text-gray-700 leading-relaxed mb-4">You don't need thousands of dollars to automate your living space. Modern WiFi accessories allow seamless app control and energy tracking under $50.</p>
-          <h4 class="font-bold text-base text-gray-900 mb-2">Smart Energy Control with Govee Plugs</h4>
-          <p class="text-sm text-gray-600 leading-relaxed mb-4">Plugging your desk gear or lamps into Govee Smart Plugs enables automated schedules and voice controls via Alexa or Google Assistant.</p>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">You don't need thousands of dollars to automate your living space. Modern WiFi accessories allow seamless app control and energy tracking under $50.</p>
+          <h4 class="font-bold text-base text-forestGreen mb-2">Smart Energy Control with Govee Plugs</h4>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Plugging your desk gear or lamps into Govee Smart Plugs enables automated schedules and voice controls via Alexa or Google Assistant.</p>
         `
       }
     ];
@@ -1291,14 +1296,14 @@
       ];
       whyContainer.innerHTML = whyList.map(reason => `
         <div class="flex items-start gap-2">
-          <i class="fa-solid fa-check text-emerald-500 text-xs mt-0.5 shrink-0"></i>
+          <i class="fa-solid fa-check text-forestGreen text-xs mt-0.5 shrink-0"></i>
           <span>${reason}</span>
         </div>
       `).join('');
 
       const featuresContainer = document.getElementById('modalProductFeatures');
       featuresContainer.innerHTML = (item.features || []).map(f => `
-        <span class="bg-[#FAF8F5] text-stone-700 border border-stone-200 text-[11px] font-semibold px-3 py-1 rounded-xl">
+        <span class="bg-butterCream text-forestBody border border-butterBorder text-[11px] font-semibold px-3 py-1 rounded-xl">
           ${f}
         </span>
       `).join('');
@@ -1320,7 +1325,7 @@
 
       if (!items || items.length === 0) {
         grid.innerHTML = `
-          <div class="col-span-full text-center py-12 text-gray-500">
+          <div class="col-span-full text-center py-12 text-forestBody">
             <i class="fa-solid fa-search text-3xl mb-2"></i>
             <p class="text-sm">No tech products match your selected filters.</p>
           </div>`;
@@ -1328,10 +1333,10 @@
       }
 
       grid.innerHTML = items.map(item => `
-        <div class="bg-white rounded-3xl p-4 sm:p-5 border border-stone-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between group relative">
+        <div class="bg-butterLight rounded-3xl p-4 sm:p-5 border border-butterBorder shadow-sm hover:border-hotPink/60 hover:shadow-md transition flex flex-col justify-between group relative">
           <div>
             <!-- FOTO PRODUK (BERSIH TANPA OVERLAY TOMBOL SHARE) -->
-            <div onclick="openProductPreview(${item.id})" class="relative w-full h-52 rounded-2xl overflow-hidden mb-3.5 bg-[#FAF8F5] flex items-center justify-center p-4 border border-stone-100 cursor-pointer">
+            <div onclick="openProductPreview(${item.id})" class="relative w-full h-52 rounded-2xl overflow-hidden mb-3.5 bg-butterMuted flex items-center justify-center p-4 border border-butterBorder cursor-pointer">
               <img src="${item.image}" alt="${item.title.replace(/"/g, '&quot;')}" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
               
               <!-- Badges Kiri Atas -->
@@ -1346,37 +1351,37 @@
 
             <!-- BARIS KATEGORI, RATING, DAN TOMBOL SHARE (DI LUAR FOTO) -->
             <div class="flex items-center justify-between mb-1.5 gap-2">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-pinkText">${item.categoryLabel}</span>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-forestGreen">${item.categoryLabel}</span>
               
               <div class="flex items-center gap-2">
                 <span class="text-xs text-amber-500 font-bold flex items-center gap-1">
-                  <i class="fa-solid fa-star text-[10px]"></i> ${item.rating} 
-                  <span class="text-stone-400 font-normal">(${item.reviewCount || '1,000+'})</span>
+                  <i class="fa-solid fa-star text-[10px]"></i> <span class="text-forestGreen">${item.rating}</span>
+                  <span class="text-forestBody/70 font-normal">(${item.reviewCount || '1,000+'})</span>
                 </span>
                 
                 <!-- TOMBOL TITIK TIGA SHARE (DI LUAR FOTO) -->
                 <div class="relative">
-                  <button onclick="toggleShareDropdown(event, 'share-dropdown-cat-${item.id}')" class="w-7 h-7 rounded-full bg-stone-100 hover:bg-stone-200 text-gray-600 border border-stone-200 shadow-sm flex items-center justify-center transition" title="Share Option">
+                  <button onclick="toggleShareDropdown(event, 'share-dropdown-cat-${item.id}')" class="w-7 h-7 rounded-full bg-butterMuted hover:bg-forestSoft text-forestGreen border border-butterBorder shadow-sm flex items-center justify-center transition" title="Share Option">
                     <i class="fa-solid fa-ellipsis-vertical text-xs"></i>
                   </button>
-                  <div id="share-dropdown-cat-${item.id}" class="hidden absolute right-0 top-8 bg-white border border-stone-200 rounded-2xl shadow-xl py-1 px-1 min-w-[110px] z-30">
-                    <button onclick="copyProductShareLink(event, 'share-dropdown-cat-${item.id}', ${item.id})" class="w-full text-left px-3 py-1.5 text-xs font-bold text-gray-800 hover:bg-pinkSoft hover:text-pinkHighlight rounded-xl flex items-center gap-2 transition">
-                      <i class="fa-solid fa-share-nodes text-pinkHighlight text-xs"></i> Share
+                  <div id="share-dropdown-cat-${item.id}" class="hidden absolute right-0 top-8 bg-butterLight border border-butterBorder rounded-2xl shadow-xl py-1 px-1 min-w-[110px] z-30">
+                    <button onclick="copyProductShareLink(event, 'share-dropdown-cat-${item.id}', ${item.id})" class="w-full text-left px-3 py-1.5 text-xs font-bold text-forestGreen hover:bg-hotPinkSoft hover:text-hotPinkText rounded-xl flex items-center gap-2 transition">
+                      <i class="fa-solid fa-share-nodes text-hotPinkText text-xs"></i> Share
                     </button>
                   </div>
                 </div>
               </div>
             </div>
 
-            <h3 onclick="openProductPreview(${item.id})" class="font-extrabold text-gray-900 text-sm mb-1.5 line-clamp-2 leading-snug hover:text-pinkHighlight transition cursor-pointer" title="${item.title.replace(/"/g, '&quot;')}">
+            <h3 onclick="openProductPreview(${item.id})" class="font-extrabold text-forestGreen text-sm mb-1.5 line-clamp-2 leading-snug hover:text-hotPinkText transition cursor-pointer" title="${item.title.replace(/"/g, '&quot;')}">
               ${item.title}
             </h3>
-            <p class="text-xs text-gray-500 mb-3 line-clamp-2 leading-relaxed">${item.desc}</p>
+            <p class="text-xs text-forestBody mb-3 line-clamp-2 leading-relaxed">${item.desc}</p>
 
             ${item.features && item.features.length > 0 ? `
               <div class="flex flex-wrap gap-1.5 mb-4">
                 ${item.features.map(feat => `
-                  <span class="bg-stone-100/80 text-stone-700 text-[10px] font-medium px-2.5 py-1 rounded-lg border border-stone-200/60">
+                  <span class="bg-butterCream text-forestBody text-[10px] font-semibold px-2.5 py-1 rounded-lg border border-butterBorder">
                     ${feat}
                   </span>
                 `).join('')}
@@ -1384,22 +1389,22 @@
             ` : ''}
           </div>
 
-          <div class="pt-3 border-t border-stone-100 space-y-2">
+          <div class="pt-3 border-t border-butterBorder space-y-2">
             <div class="flex items-center justify-between">
               <div>
                 <div class="flex items-baseline gap-1.5">
-                  <span class="text-base font-black text-gray-900">${item.price}</span>
-                  ${item.originalPrice ? `<span class="text-xs text-stone-400 line-through font-medium">${item.originalPrice}</span>` : ''}
+                  <span class="text-base font-black text-forestGreen">${item.price}</span>
+                  ${item.originalPrice ? `<span class="text-xs text-forestBody/60 line-through font-medium">${item.originalPrice}</span>` : ''}
                 </div>
                 ${item.boughtCount ? `
-                  <span class="text-[10px] font-bold text-rose-600 flex items-center gap-1">
+                  <span class="text-[10px] font-bold text-hotPinkText flex items-center gap-1">
                     <i class="fa-solid fa-bolt text-[9px]"></i> ${item.boughtCount} bought past month
                   </span>
                 ` : ''}
               </div>
 
               <a href="${item.link}${item.link.includes('?') ? '&' : '?'}tag=techfinds1405-20" target="_blank" rel="noopener noreferrer" 
-                 class="bg-pinkHighlight hover:bg-rose-700 text-white px-4 py-2.5 rounded-full text-xs font-extrabold transition flex items-center gap-1.5 shadow-md shadow-pink-500/20 shrink-0">
+                 class="bg-hotPink hover:bg-hotPinkHover text-forestDark px-4 py-2.5 rounded-full text-xs font-black transition flex items-center gap-1.5 shadow-md shadow-hotPink/20 shrink-0">
                 View on Amazon <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
               </a>
             </div>
@@ -1408,7 +1413,7 @@
       `).join('');
     }
 
-    // RENDER PRODUK BESTSELLER (TOMBOL SHARE DI LUAR FOTO)
+    // RENDER PRODUK BESTSELLER (30% FOREST GREEN + BUTTER CREAM + 10% HOT PINK)
     function renderBestsellers() {
       const grid = document.getElementById('bestseller-grid');
       if (!grid) return;
@@ -1427,51 +1432,51 @@
       const topPicks = bestsellerItems.slice(0, 5);
 
       if (!topPicks || topPicks.length === 0) {
-        grid.innerHTML = `<p class="text-xs text-stone-400 col-span-full">No bestseller items available.</p>`;
+        grid.innerHTML = `<p class="text-xs text-butterCream/70 col-span-full">No bestseller items available.</p>`;
         return;
       }
 
       grid.innerHTML = topPicks.map(item => `
-        <div class="bg-stone-800/90 rounded-2xl p-3.5 border border-stone-700/80 hover:border-pinkHighlight transition flex flex-col justify-between shadow-md group relative">
+        <div class="bg-forestDark/80 rounded-2xl p-3.5 border border-butterCream/15 hover:border-hotPink transition flex flex-col justify-between shadow-md group relative">
           <div>
-            <!-- FOTO PRODUK BESTSELLER (BERSIH) -->
-            <div onclick="openProductPreview(${item.id})" class="relative w-full h-36 rounded-xl bg-stone-900 flex items-center justify-center p-2 mb-2.5 border border-stone-800 cursor-pointer">
+            <!-- FOTO PRODUK BESTSELLER (BUTTER CREAM BOX DI DALAM FOREST GREEN) -->
+            <div onclick="openProductPreview(${item.id})" class="relative w-full h-36 rounded-xl bg-butterCream flex items-center justify-center p-2 mb-2.5 border border-butterBorder cursor-pointer">
               <img src="${item.image}" alt="${item.title.replace(/"/g, '&quot;')}" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
-              <span class="absolute top-1.5 left-1.5 bg-amber-500/20 text-amber-300 border border-amber-500/40 px-2 py-0.5 rounded-md text-[9px] font-bold backdrop-blur-md">
+              <span class="absolute top-1.5 left-1.5 bg-hotPink text-forestDark px-2 py-0.5 rounded-md text-[9px] font-black shadow-sm">
                 🔥 Best Seller
               </span>
             </div>
 
             <!-- BARIS SUB-HEADER & TOMBOL SHARE (DI LUAR FOTO) -->
             <div class="flex items-center justify-between mb-1 gap-1">
-              <span class="text-[9px] font-bold text-pink-400 uppercase tracking-wider block">${item.categoryLabel}</span>
+              <span class="text-[9px] font-extrabold text-hotPink uppercase tracking-wider block">${item.categoryLabel}</span>
               
               <div class="relative">
-                <button onclick="toggleShareDropdown(event, 'share-dropdown-best-${item.id}')" class="w-5 h-5 rounded-full bg-stone-700 hover:bg-stone-600 text-stone-300 border border-stone-600 shadow-sm flex items-center justify-center transition" title="Share Option">
+                <button onclick="toggleShareDropdown(event, 'share-dropdown-best-${item.id}')" class="w-5 h-5 rounded-full bg-butterCream/15 hover:bg-butterCream/30 text-butterCream border border-butterCream/25 shadow-sm flex items-center justify-center transition" title="Share Option">
                   <i class="fa-solid fa-ellipsis-vertical text-[9px]"></i>
                 </button>
-                <div id="share-dropdown-best-${item.id}" class="hidden absolute right-0 top-6 bg-white border border-stone-200 rounded-xl shadow-xl py-1 px-1 min-w-[100px] z-30">
-                  <button onclick="copyProductShareLink(event, 'share-dropdown-best-${item.id}', ${item.id})" class="w-full text-left px-2.5 py-1 text-[11px] font-bold text-gray-800 hover:bg-pinkSoft hover:text-pinkHighlight rounded-lg flex items-center gap-1.5 transition">
-                    <i class="fa-solid fa-share-nodes text-pinkHighlight text-[10px]"></i> Share
+                <div id="share-dropdown-best-${item.id}" class="hidden absolute right-0 top-6 bg-butterLight border border-butterBorder rounded-xl shadow-xl py-1 px-1 min-w-[100px] z-30">
+                  <button onclick="copyProductShareLink(event, 'share-dropdown-best-${item.id}', ${item.id})" class="w-full text-left px-2.5 py-1 text-[11px] font-bold text-forestGreen hover:bg-hotPinkSoft hover:text-hotPinkText rounded-lg flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-share-nodes text-hotPinkText text-[10px]"></i> Share
                   </button>
                 </div>
               </div>
             </div>
 
-            <h4 onclick="openProductPreview(${item.id})" class="font-bold text-xs text-white line-clamp-2 leading-snug mb-1 hover:text-pink-300 transition cursor-pointer" title="${item.title.replace(/"/g, '&quot;')}">${item.title}</h4>
-            <div class="text-[10px] text-amber-400 font-bold mb-2">★ ${item.rating} <span class="text-stone-400 font-normal">(${item.reviewCount || '1K+'})</span></div>
+            <h4 onclick="openProductPreview(${item.id})" class="font-bold text-xs text-butterCream line-clamp-2 leading-snug mb-1 hover:text-hotPink transition cursor-pointer" title="${item.title.replace(/"/g, '&quot;')}">${item.title}</h4>
+            <div class="text-[10px] text-amber-400 font-bold mb-2">★ ${item.rating} <span class="text-butterCream/70 font-normal">(${item.reviewCount || '1K+'})</span></div>
           </div>
 
-          <div class="pt-2 border-t border-stone-700/60">
+          <div class="pt-2 border-t border-butterCream/15">
             <div class="flex items-baseline justify-between mb-2">
               <div class="flex items-baseline gap-1">
-                <span class="text-xs font-black text-white">${item.price}</span>
-                ${item.originalPrice ? `<span class="text-[10px] text-stone-400 line-through">${item.originalPrice}</span>` : ''}
+                <span class="text-xs font-black text-butterCream">${item.price}</span>
+                ${item.originalPrice ? `<span class="text-[10px] text-butterCream/60 line-through">${item.originalPrice}</span>` : ''}
               </div>
-              ${item.boughtCount ? `<span class="text-[9px] text-rose-400 font-bold">⚡ ${item.boughtCount}</span>` : ''}
+              ${item.boughtCount ? `<span class="text-[9px] text-hotPink font-bold">⚡ ${item.boughtCount}</span>` : ''}
             </div>
             <a href="${item.link}${item.link.includes('?') ? '&' : '?'}tag=techfinds1405-20" target="_blank" rel="noopener noreferrer" 
-               class="w-full bg-pinkHighlight hover:bg-rose-700 text-white py-2 rounded-xl text-[11px] font-extrabold transition flex items-center justify-center gap-1 shadow-sm">
+               class="w-full bg-hotPink hover:bg-hotPinkHover text-forestDark py-2 rounded-xl text-[11px] font-black transition flex items-center justify-center gap-1 shadow-sm">
               View on Amazon <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
             </a>
           </div>
@@ -1484,16 +1489,16 @@
       if (!list) return;
 
       list.innerHTML = blogPosts.map(post => `
-        <div class="bg-white rounded-3xl p-5 border border-stone-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+        <div class="bg-butterLight rounded-3xl p-5 border border-butterBorder shadow-sm hover:border-hotPink/60 hover:shadow-md transition flex flex-col justify-between">
           <div>
-            <div class="w-full h-48 rounded-2xl overflow-hidden mb-4 bg-stone-100 flex items-center justify-center p-3">
+            <div class="w-full h-48 rounded-2xl overflow-hidden mb-4 bg-butterMuted border border-butterBorder flex items-center justify-center p-3">
               <img src="${post.image}" alt="${post.title.replace(/"/g, '&quot;')}" class="max-h-full max-w-full object-contain">
             </div>
-            <span class="text-[10px] font-bold uppercase tracking-wider text-pinkText">${post.category} &bull; ${post.date}</span>
-            <h3 class="font-extrabold text-gray-900 text-base mt-1 mb-2 leading-snug">${post.title}</h3>
-            <p class="text-xs text-gray-600 leading-relaxed mb-4">${post.metaDesc}</p>
+            <span class="text-[10px] font-extrabold uppercase tracking-wider text-hotPinkText">${post.category} &bull; ${post.date}</span>
+            <h3 class="font-extrabold text-forestGreen text-base mt-1 mb-2 leading-snug">${post.title}</h3>
+            <p class="text-xs text-forestBody leading-relaxed mb-4">${post.metaDesc}</p>
           </div>
-          <button onclick="openBlogDetail(${post.id})" class="bg-gray-900 hover:bg-pinkHighlight text-white px-5 py-2.5 rounded-full text-xs font-bold transition self-start flex items-center gap-2">
+          <button onclick="openBlogDetail(${post.id})" class="bg-forestGreen hover:bg-hotPink text-butterCream hover:text-forestDark px-5 py-2.5 rounded-full text-xs font-extrabold transition self-start flex items-center gap-2">
             Read Full Article &rarr;
           </button>
         </div>
@@ -1508,30 +1513,30 @@
       const featuredItems = products.filter(p => post.featuredProductIds.includes(p.id));
 
       detailContainer.innerHTML = `
-        <span class="text-xs font-bold uppercase tracking-wider text-pinkText">${post.category} &bull; ${post.date}</span>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mt-1 mb-4 leading-tight">${post.title}</h1>
-        <div class="w-full h-64 rounded-2xl bg-stone-100 flex items-center justify-center p-4 mb-6">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-hotPinkText">${post.category} &bull; ${post.date}</span>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-forestGreen mt-1 mb-4 leading-tight">${post.title}</h1>
+        <div class="w-full h-64 rounded-2xl bg-butterMuted border border-butterBorder flex items-center justify-center p-4 mb-6">
           <img src="${post.image}" class="max-h-full max-w-full object-contain">
         </div>
-        <div class="prose prose-sm max-w-none text-gray-700 mb-8">${post.content}</div>
+        <div class="prose prose-sm max-w-none text-forestBody mb-8">${post.content}</div>
 
-        <div class="border-t border-stone-200 pt-6">
-          <h3 class="font-extrabold text-lg text-gray-900 mb-4">Featured Amazon Products in This Article</h3>
+        <div class="border-t border-butterBorder pt-6">
+          <h3 class="font-extrabold text-lg text-forestGreen mb-4">Featured Amazon Products in This Article</h3>
           <div class="space-y-4">
             ${featuredItems.map(item => `
-              <div class="bg-[#FAF8F5] p-4 rounded-2xl border border-stone-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="bg-butterCream p-4 rounded-2xl border border-butterBorder flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div class="flex items-center gap-3 cursor-pointer" onclick="openProductPreview(${item.id})">
-                  <img src="${item.image}" class="w-16 h-16 object-contain rounded-xl bg-white p-1">
+                  <img src="${item.image}" class="w-16 h-16 object-contain rounded-xl bg-butterLight p-1 border border-butterBorder">
                   <div>
-                    <h4 class="font-bold text-xs text-gray-900 line-clamp-1 hover:text-pinkHighlight transition">${item.title}</h4>
+                    <h4 class="font-bold text-xs text-forestGreen line-clamp-1 hover:text-hotPinkText transition">${item.title}</h4>
                     <div class="flex items-baseline gap-1.5">
-                      <span class="text-xs font-black text-gray-900">${item.price}</span>
-                      ${item.originalPrice ? `<span class="text-[10px] text-stone-400 line-through">${item.originalPrice}</span>` : ''}
+                      <span class="text-xs font-black text-forestGreen">${item.price}</span>
+                      ${item.originalPrice ? `<span class="text-[10px] text-forestBody/60 line-through">${item.originalPrice}</span>` : ''}
                     </div>
-                    <span class="text-xs text-amber-500 font-bold">&star; ${item.rating} (${item.reviewCount})</span>
+                    <span class="text-xs text-amber-500 font-bold">&star; <span class="text-forestGreen">${item.rating}</span> (${item.reviewCount})</span>
                   </div>
                 </div>
-                <a href="${item.link}?tag=techfinds1405-20" target="_blank" class="bg-pinkHighlight hover:bg-rose-700 text-white px-4 py-2 rounded-full text-xs font-bold shrink-0 shadow-sm">
+                <a href="${item.link}?tag=techfinds1405-20" target="_blank" class="bg-hotPink hover:bg-hotPinkHover text-forestDark px-4 py-2 rounded-full text-xs font-black shrink-0 shadow-sm">
                   View on Amazon &rarr;
                 </a>
               </div>
@@ -1565,12 +1570,12 @@
       currentCategory = cat;
       
       document.querySelectorAll('.cat-tab').forEach(tab => {
-        tab.className = "cat-tab bg-white text-gray-700 hover:text-gray-900 border border-stone-200 px-4 py-2 rounded-full text-xs shrink-0";
+        tab.className = "cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0";
       });
       
       const activeTab = document.getElementById(`tab-${cat}`);
       if (activeTab) {
-        activeTab.className = "cat-tab bg-pinkHighlight text-white font-bold px-4 py-2 rounded-full text-xs shrink-0 shadow-sm";
+        activeTab.className = "cat-tab bg-hotPink text-forestDark font-black px-4 py-2 rounded-full text-xs shrink-0 shadow-sm";
       }
 
       applyFilters();
@@ -1683,7 +1688,7 @@
           price: price.startsWith('$') ? price : `$${price}`,
           originalPrice: origPrice ? (origPrice.startsWith('$') ? origPrice : `$${origPrice}`) : null,
           desc: "Newly added technology product recommendation.",
-          badges: [{ label: "✨ New Pick", color: "bg-pinkSoft text-pinkText border-pinkHighlight/20" }],
+          badges: [{ label: "✨ New Pick", color: "bg-hotPink text-forestDark border-hotPink font-black" }],
           image: image,
           link: link,
           rating: rating,
@@ -1710,7 +1715,7 @@
           date: "Just Now",
           image: image,
           featuredProductIds: [1, 2],
-          content: `<p class="text-sm text-gray-700 leading-relaxed mb-4">${title} brings a new level of efficiency to your modern desk setup.</p>`
+          content: `<p class="text-sm text-forestBody leading-relaxed mb-4">${title} brings a new level of efficiency to your modern desk setup.</p>`
         };
         blogPosts.unshift(newBlog);
         renderBlogs();
