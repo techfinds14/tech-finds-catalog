@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tech Finds & Essentials | Premium Technology Gadgets & Smart Home Setup</title>
-  <meta name="description" content="Discover curated technology gadgets, aesthetic desk setup essentials, smart home tools, and creator vlogging gear for every budget. Verified recommendations with direct Amazon access.">
+  <title>Tech Finds & Essentials | Curated Technology Gadgets & Smart Home Setup</title>
+  <meta name="description" content="Discover curated technology gadgets, aesthetic desk setup essentials, smart home tools, and creator vlogging gear. Handpicked recommendations with direct Amazon access.">
   
   <!-- VERIFIKASI PINTEREST -->
   <meta name="p:domain_verify" content="f9dc841d81831733323e5180c9fb2e12"/>
@@ -44,7 +44,7 @@
 </head>
 <body class="bg-butterCream text-forestBody font-sans min-h-screen flex flex-col justify-between selection:bg-hotPink selection:text-forestDark">
 
-  <!-- Navigation Bar dengan Foto Profil Header & Tombol 3 Strip -->
+  <!-- Navigation Bar (100% Publik Tanpa Fitur Terkunci) -->
   <header class="sticky top-0 z-50 bg-butterCream/95 backdrop-blur-md border-b border-butterBorder px-4 py-3">
     <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
       
@@ -54,7 +54,7 @@
           <img src="./profile.jpg" alt="Curator Profile" 
                onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Tech+Finds&background=1D4230&color=F5EFE6&bold=true';"
                class="w-10 h-10 rounded-full object-cover border-2 border-forestGreen shadow-sm group-hover:border-hotPink group-hover:scale-105 transition">
-          <span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-hotPink border-2 border-butterCream rounded-full" title="Verified Curator"></span>
+          <span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-hotPink border-2 border-butterCream rounded-full" title="Curator Profile"></span>
         </div>
         <div>
           <span class="font-extrabold text-lg text-forestGreen tracking-tight block leading-none">Tech Finds</span>
@@ -66,24 +66,19 @@
       <nav class="hidden md:flex items-center gap-6 text-xs font-bold text-forestGreen">
         <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-hotPinkText transition">Home</a>
         <a href="#categories-section" onclick="showSection('home');" class="hover:text-hotPinkText transition">Categories</a>
-        <a href="#bestsellers-section" onclick="showSection('home');" class="hover:text-hotPinkText transition">Best Sellers</a>
-        <a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="text-forestGreen hover:bg-hotPink hover:text-forestDark bg-forestSoft px-3 py-1 rounded-full border border-forestGreen/20 transition">⚡ Budget Picks</a>
+        <a href="#top-picks-section" onclick="showSection('home');" class="hover:text-hotPinkText transition">Top Picks</a>
+        <a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="text-forestGreen hover:bg-hotPink hover:text-forestDark bg-forestSoft px-3 py-1 rounded-full border border-forestGreen/20 transition">⚡ Budget Guide</a>
         <a href="#" onclick="showSection('blog'); return false;" class="hover:text-hotPinkText transition">Blog & Guides</a>
         <a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-hotPinkText transition">About</a>
       </nav>
 
-      <!-- Search, CMS (Protected) & 3-Strip Menu Buttons -->
+      <!-- Search & 3-Strip Menu Buttons -->
       <div class="flex items-center gap-2">
-        <div class="relative hidden sm:block w-44 lg:w-56">
+        <div class="relative hidden sm:block w-48 lg:w-60">
           <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-forestBody/60 text-xs"></i>
           <input type="text" id="searchInput" placeholder="Search 20+ gadgets..." 
                  class="w-full bg-butterLight border border-butterBorder rounded-full pl-9 pr-4 py-2 text-xs text-forestGreen placeholder-forestBody/50 focus:outline-none focus:ring-2 focus:ring-hotPink/50 shadow-sm transition">
         </div>
-        
-        <!-- CMS Button Terproteksi Password -->
-        <button onclick="openCMSProtected()" class="bg-forestGreen hover:bg-hotPink text-butterCream hover:text-forestDark px-3.5 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm" title="CMS Admin Dashboard (Protected)">
-          <i class="fa-solid fa-lock text-xs"></i> <span class="hidden sm:inline">CMS</span>
-        </button>
 
         <!-- FITUR 3 STRIP (HAMBURGER MENU) -->
         <button onclick="openModal('mobileMenuModal')" class="bg-butterLight hover:bg-butterMuted text-forestGreen border border-butterBorder p-2 sm:px-3 rounded-xl text-sm font-bold transition shadow-sm flex items-center justify-center" title="Menu Navigation">
@@ -116,20 +111,20 @@
               <a href="#" onclick="showSection('home'); filterCategory('desk', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Aesthetic Desk Setup</a>
               <a href="#" onclick="showSection('home'); filterCategory('smart', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Smart Home & Office Gadgets</a>
               <a href="#" onclick="showSection('home'); filterCategory('creator', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Creator & Vlogging Gear</a>
-              <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Cool Tech Finds Under $50</a>
+              <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block hover:text-hotPinkText transition py-0.5">Budget-Friendly Tech Finds</a>
             </div>
           </div>
 
           <div>
-            <a href="#bestsellers-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-bold hover:text-hotPinkText transition py-1">Best Sellers</a>
+            <a href="#top-picks-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-bold hover:text-hotPinkText transition py-1">Curator's Top Picks</a>
           </div>
 
           <div>
-            <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-hotPinkText transition py-1">Budget Picks (&lt;$50)</a>
+            <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-hotPinkText transition py-1">Budget Guide (&lt;$50)</a>
           </div>
 
           <div>
-            <a href="#" onclick="showSection('blog'); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-hotPinkText transition py-1">Blog & Reviews</a>
+            <a href="#" onclick="showSection('blog'); closeModal('mobileMenuModal'); return false;" class="block font-bold hover:text-hotPinkText transition py-1">Blog & Guides</a>
           </div>
 
           <div>
@@ -165,7 +160,7 @@
                 <span class="text-[11px] font-extrabold text-forestGreen tracking-wider uppercase">HANDPICKED ESSENTIALS</span>
                 <span class="text-[10px] font-semibold text-forestBody tracking-wide">Curated Technology Gadgets</span>
               </div>
-              <span class="text-[9px] bg-hotPink text-forestDark px-2 py-0.5 rounded-full font-black uppercase ml-1">VERIFIED</span>
+              <span class="text-[9px] bg-hotPink text-forestDark px-2 py-0.5 rounded-full font-black uppercase ml-1">CURATED</span>
             </div>
 
             <h1 class="text-3xl sm:text-5xl font-black text-forestGreen tracking-tight leading-tight mb-3">
@@ -173,7 +168,7 @@
             </h1>
 
             <p class="text-xs sm:text-base text-forestBody leading-relaxed mb-6 font-medium">
-              Handpicked, tested technology gadgets designed for aesthetic spaces, daily productivity, and every budget.
+              Handpicked, researched technology gadgets designed for aesthetic spaces, daily productivity, and functional workspaces.
             </p>
 
             <div class="flex flex-wrap gap-3 justify-center md:justify-start mb-6">
@@ -181,26 +176,26 @@
                 Explore Tech Finds <i class="fa-solid fa-arrow-down"></i>
               </a>
               <button onclick="filterCategory('under50', true)" class="bg-butterLight hover:bg-forestGreen text-forestGreen hover:text-butterCream border border-forestGreen/30 px-6 py-3 rounded-full text-xs font-bold transition shadow-sm">
-                ⚡ Deals Under $50
+                ⚡ Budget-Friendly Picks
               </button>
             </div>
 
             <div class="pt-4 border-t border-butterBorder flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 text-xs font-semibold text-forestBody">
               <div class="flex items-center gap-2">
                 <div class="w-5 h-5 rounded-full bg-forestGreen text-butterCream flex items-center justify-center text-[10px]">
-                  <i class="fa-solid fa-shield-halved"></i>
+                  <i class="fa-solid fa-compass"></i>
                 </div>
-                <span class="font-bold text-forestGreen">100% Benchmarked & Reviewed</span>
+                <span class="font-bold text-forestGreen">Handpicked & Researched</span>
               </div>
 
               <div class="flex items-center gap-2">
                 <span class="w-2.5 h-2.5 bg-hotPink rounded-full animate-pulse"></span>
-                <span class="font-bold text-forestGreen">Verified Amazon Metrics</span>
+                <span class="font-bold text-forestGreen">Direct Amazon Product Links</span>
               </div>
 
               <div class="flex items-center gap-2 text-forestBody font-medium">
                 <i class="fa-solid fa-check text-forestGreen text-xs"></i>
-                <span>No Sponsored Reviews</span>
+                <span>Independent Editorial Guide</span>
               </div>
             </div>
 
@@ -208,12 +203,22 @@
         </div>
       </section>
 
+      <!-- PROMINENT AFFILIATE DISCLOSURE BANNER (COMPLIANT: MUDAH TERLIHAT DI ATAS KATALOG) -->
+      <section class="pt-0">
+        <div class="bg-butterLight border border-forestGreen/25 rounded-2xl px-4 py-3 flex items-center gap-3 shadow-sm">
+          <span class="bg-hotPink text-forestDark text-[10px] font-black px-2 py-0.5 rounded-md uppercase shrink-0">#ad</span>
+          <p class="text-[11px] sm:text-xs text-forestBody font-medium leading-snug">
+            <strong class="text-forestGreen">Affiliate Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.
+          </p>
+        </div>
+      </section>
+
       <!-- BEST PICKS BY CATEGORY SECTION -->
-      <section id="categories-section" class="pt-2">
+      <section id="categories-section" class="pt-1">
         <div class="flex items-center justify-between mb-6">
           <div>
             <h2 class="text-2xl font-extrabold text-forestGreen tracking-tight">Best Picks By Category</h2>
-            <p class="text-xs text-forestBody">Explore hand-crafted tech lineups built for work, gaming, and lifestyle.</p>
+            <p class="text-xs text-forestBody">Explore hand-crafted tech lineups built for work, smart living, and content creation.</p>
           </div>
         </div>
 
@@ -229,7 +234,7 @@
                 </div>
               </div>
               <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Aesthetic Desk Setup</h3>
-              <p class="text-xs text-forestBody leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Aesthetic Desk Setup.</p>
+              <p class="text-xs text-forestBody leading-relaxed mb-4">We researched workspace ergonomics, lighting comfort, and minimalist build quality for every gadget in Aesthetic Desk Setup.</p>
             </div>
             <div class="pt-3 border-t border-butterBorder flex items-center justify-between font-extrabold text-xs text-forestGreen group-hover:text-hotPinkText transition">
               <span>Browse Collection</span>
@@ -247,7 +252,7 @@
                 </div>
               </div>
               <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Smart Home & Office Gadgets</h3>
-              <p class="text-xs text-forestBody leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Smart Home & Office Gadgets.</p>
+              <p class="text-xs text-forestBody leading-relaxed mb-4">We researched daily convenience, smart app connectivity, and compact room integration for Smart Home & Office Gadgets.</p>
             </div>
             <div class="pt-3 border-t border-butterBorder flex items-center justify-between font-extrabold text-xs text-forestGreen group-hover:text-hotPinkText transition">
               <span>Browse Collection</span>
@@ -265,7 +270,7 @@
                 </div>
               </div>
               <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Creator & Vlogging Gear</h3>
-              <p class="text-xs text-forestBody leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Creator & Vlogging Gear.</p>
+              <p class="text-xs text-forestBody leading-relaxed mb-4">We researched audio clarity, portable lighting, and stabilization utility for creators in Creator & Vlogging Gear.</p>
             </div>
             <div class="pt-3 border-t border-butterBorder flex items-center justify-between font-extrabold text-xs text-forestGreen group-hover:text-hotPinkText transition">
               <span>Browse Collection</span>
@@ -273,17 +278,17 @@
             </div>
           </div>
 
-          <!-- Category Card 4: Cool Tech Finds Under $50 -->
+          <!-- Category Card 4: Budget-Friendly Tech Finds -->
           <div onclick="filterCategory('under50', true)" class="bg-butterLight rounded-3xl p-4 sm:p-5 border border-butterBorder hover:border-hotPink hover:shadow-lg transition cursor-pointer group flex flex-col justify-between">
             <div>
               <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-butterMuted mb-4 border border-butterBorder flex items-center justify-center p-3">
-                <img src="./coffee-mug-warmer.jpg" alt="Cool Tech Finds Under $50" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
+                <img src="./coffee-mug-warmer.jpg" alt="Budget-Friendly Tech Finds" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
                 <div class="absolute top-3 left-3 bg-butterLight/95 backdrop-blur-md px-3 py-1 rounded-xl border border-butterBorder text-xs font-bold text-forestGreen flex items-center gap-1.5 shadow-sm">
                   <i class="fa-solid fa-bolt text-hotPinkText"></i> 12 Products
                 </div>
               </div>
-              <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Cool Tech Finds Under $50</h3>
-              <p class="text-xs text-forestBody leading-relaxed mb-4">Our rigorous testing lab evaluated ergonomics, acoustic quality, and Amazon review reliability for every gadget in Cool Tech Finds Under $50.</p>
+              <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Budget-Friendly Tech Finds</h3>
+              <p class="text-xs text-forestBody leading-relaxed mb-4">We researched practical everyday accessories, cable organizers, and compact desk tools built for smart budgets.</p>
             </div>
             <div class="pt-3 border-t border-butterBorder flex items-center justify-between font-extrabold text-xs text-forestGreen group-hover:text-hotPinkText transition">
               <span>Browse Collection</span>
@@ -294,21 +299,21 @@
         </div>
       </section>
 
-      <!-- TOP PICKS & BEST SELLER THIS MONTH SECTION (30% FOREST GREEN SHOWCASE) -->
-      <section id="bestsellers-section" class="pt-2">
+      <!-- CURATOR'S TOP PICKS THIS MONTH SECTION (30% FOREST GREEN SHOWCASE) -->
+      <section id="top-picks-section" class="pt-2">
         <div class="bg-forestGreen text-butterCream rounded-3xl p-6 sm:p-8 shadow-lg border border-forestDark">
           <div class="border-b border-butterCream/15 pb-4 mb-6">
             <div class="flex items-center gap-1.5 mb-1">
               <span class="text-hotPink text-xs">🔥</span>
-              <span class="text-[10px] font-extrabold uppercase tracking-widest text-hotPink">RANKED & VERIFIED BY SALES VOLUME</span>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-hotPink">CURATED BY EDITORIAL UTILITY</span>
             </div>
-            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-butterCream mb-1">Top Picks & Best Seller This Month</h2>
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-butterCream mb-1">Curator's Top Picks This Month</h2>
             <p class="text-xs text-butterCream/80 font-medium flex items-center gap-1.5">
-              <i class="fa-solid fa-arrow-trend-up text-hotPink text-xs"></i> Updated based on verified Amazon purchases
+              <i class="fa-solid fa-sparkles text-hotPink text-xs"></i> Handpicked favorites for clean workspaces and daily workflow (#ad)
             </p>
           </div>
           
-          <div id="bestseller-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"></div>
+          <div id="top-picks-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"></div>
         </div>
       </section>
 
@@ -319,14 +324,14 @@
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
               <h2 class="text-2xl font-extrabold text-forestGreen tracking-tight">Featured Products Catalog</h2>
-              <p class="text-xs text-forestBody">Filter by category, budget, or price slider to inspect live Amazon picks.</p>
+              <p class="text-xs text-forestBody">Filter by category or search specs to inspect product highlights and check live pricing on Amazon.</p>
             </div>
           </div>
 
-          <!-- LENCANA JUMLAH VERIFIED GADGETS DI ATAS TOGGLE -->
+          <!-- LENCANA JUMLAH CURATED GADGETS -->
           <div class="inline-flex self-start">
             <div class="bg-butterLight border border-butterBorder px-4 py-2 rounded-2xl shadow-sm text-xs font-bold text-forestGreen">
-              <span id="gadgetCounterBadge">Showing 20 verified gadgets</span>
+              <span id="gadgetCounterBadge">Showing 20 curated gadgets</span>
             </div>
           </div>
 
@@ -336,10 +341,10 @@
             <button onclick="filterCategory('desk')" id="tab-desk" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Desk Setup (5)</button>
             <button onclick="filterCategory('smart')" id="tab-smart" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Smart Home (5)</button>
             <button onclick="filterCategory('creator')" id="tab-creator" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Creator Gear (5)</button>
-            <button onclick="filterCategory('under50')" id="tab-under50" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Under $50 (12)</button>
+            <button onclick="filterCategory('under50')" id="tab-under50" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Budget Guide (12)</button>
           </div>
 
-          <!-- FILTER RENTANG HARGA & SORT DROPDOWN -->
+          <!-- SEARCH & SORT DROPDOWN (TANPA PRICE SLIDER STATIS) -->
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-butterLight p-3 rounded-2xl border border-butterBorder shadow-sm">
             <div class="relative flex-1">
               <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-forestBody/60 text-xs"></i>
@@ -347,19 +352,11 @@
                      class="w-full bg-butterCream border border-butterBorder rounded-xl pl-8 pr-3 py-1.5 text-xs text-forestGreen placeholder-forestBody/50 focus:outline-none focus:ring-2 focus:ring-hotPink/40">
             </div>
 
-            <div class="flex items-center gap-3 justify-between sm:justify-end">
-              <div class="flex items-center gap-2 bg-butterCream border border-butterBorder rounded-xl px-3 py-1.5 text-xs">
-                <span class="font-bold text-forestGreen shrink-0">Max: $<span id="priceValue">300</span></span>
-                <input type="range" id="priceRange" min="10" max="300" step="5" value="300" 
-                       oninput="updatePriceSlider(this.value); applyFilters();" 
-                       class="accent-hotPink cursor-pointer w-20 sm:w-28">
-              </div>
-
+            <div class="flex items-center gap-3 justify-end">
               <select id="sortSelect" onchange="sortProducts()" class="bg-butterCream text-forestGreen border border-butterBorder rounded-xl px-3 py-1.5 text-xs font-bold focus:outline-none cursor-pointer">
-                <option value="featured">⇅ Most Popular</option>
-                <option value="price-low">Price: Low to High</option>
-                <option value="price-high">Price: High to Low</option>
-                <option value="rating">Highest Rated</option>
+                <option value="featured">⇅ Featured Order</option>
+                <option value="name-asc">Name: A to Z</option>
+                <option value="name-desc">Name: Z to A</option>
               </select>
             </div>
           </div>
@@ -374,9 +371,9 @@
     <!-- SECTION: BLOG & ARTICLES -->
     <div id="blog-view" class="hidden space-y-8 pt-6">
       <div class="text-center max-w-2xl mx-auto mb-8">
-        <span class="bg-forestGreen text-butterCream text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Buying Guides & Reviews</span>
+        <span class="bg-forestGreen text-butterCream text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Buying Guides & Editorial</span>
         <h1 class="text-3xl font-extrabold text-forestGreen tracking-tight mt-2">Tech Finds & Essentials Blog</h1>
-        <p class="text-xs sm:text-sm text-forestBody">In-depth product roundups and setup guides designed for Pinterest creators & tech lovers.</p>
+        <p class="text-xs sm:text-sm text-forestBody">In-depth product roundups and setup guides designed for workspace builders & tech lovers.</p>
       </div>
 
       <div id="blog-list" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
@@ -401,33 +398,14 @@
         <img id="modalProductImg" src="" alt="Product Preview" class="max-h-full max-w-full object-contain">
       </div>
 
-      <!-- Kategori Produk -->
+      <!-- Kategori Produk & Label Kurasi -->
       <div class="flex items-center justify-between text-xs font-semibold">
         <span id="modalProductCategory" class="text-hotPinkText font-extrabold uppercase tracking-wider"></span>
+        <span class="bg-forestSoft text-forestGreen border border-forestGreen/20 px-2.5 py-0.5 rounded-full text-[10px] font-bold">Curator Pick</span>
       </div>
 
-      <!-- Judul Produk Amazon -->
+      <!-- Judul Produk -->
       <h2 id="modalProductTitle" class="text-lg sm:text-xl font-extrabold text-forestGreen leading-snug"></h2>
-
-      <!-- Star Rating & Review Count -->
-      <div class="flex items-center gap-1 text-xs font-bold text-amber-500">
-        <div class="flex text-amber-500">
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star-half-stroke"></i>
-        </div>
-        <span id="modalProductRating" class="text-forestGreen ml-1"></span>
-        <span id="modalProductReviews" class="text-forestBody/70 font-normal"></span>
-      </div>
-
-      <!-- Pricing & Tag Diskon -->
-      <div class="flex items-baseline gap-2">
-        <span id="modalProductPrice" class="text-2xl font-black text-forestGreen"></span>
-        <span id="modalProductOrigPrice" class="text-xs text-forestBody/60 line-through font-medium"></span>
-        <span id="modalProductDiscount" class="bg-forestSoft text-forestGreen text-xs font-bold px-2.5 py-0.5 rounded-full border border-forestGreen/25"></span>
-      </div>
 
       <!-- Deskripsi Produk -->
       <p id="modalProductDesc" class="text-xs text-forestBody leading-relaxed"></p>
@@ -441,15 +419,15 @@
       <!-- Pill Tags Feature -->
       <div id="modalProductFeatures" class="flex flex-wrap gap-1.5 pt-1"></div>
 
-      <!-- Action Button & Affiliate Tag User ID -->
-      <div class="pt-3 border-t border-butterBorder space-y-2">
-        <a id="modalProductLink" href="#" target="_blank" rel="noopener noreferrer" 
-           class="w-full bg-hotPink hover:bg-hotPinkHover text-forestDark py-3.5 rounded-2xl text-xs font-black transition flex items-center justify-center gap-2 shadow-md shadow-hotPink/20">
-          VIEW ON AMAZON <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
-        </a>
-        <p class="text-[11px] font-semibold text-forestBody/70 text-center tracking-wide">
-          Affiliate Tag: techfinds1405-20
+      <!-- Inline Disclosure Tepat di Atas Tombol Afiliasi + Action Button -->
+      <div class="pt-3 border-t border-butterBorder space-y-2.5">
+        <p class="text-[11px] text-forestBody font-medium text-center bg-butterCream border border-butterBorder rounded-xl py-1.5 px-3">
+          <strong class="text-forestGreen">#ad</strong> &bull; As an Amazon Associate, I earn from qualifying purchases.
         </p>
+        <a id="modalProductLink" href="#" target="_blank" rel="nofollow sponsored noopener noreferrer" 
+           class="w-full bg-hotPink hover:bg-hotPinkHover text-forestDark py-3.5 rounded-2xl text-xs font-black transition flex items-center justify-center gap-2 shadow-md shadow-hotPink/20">
+          CHECK LIVE PRICE ON AMAZON <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+        </a>
       </div>
 
     </div>
@@ -465,7 +443,7 @@
                class="w-12 h-12 rounded-full object-cover border-2 border-forestGreen shadow-sm">
           <div>
             <h3 class="font-extrabold text-base text-forestGreen leading-snug">Tech Finds & Essentials</h3>
-            <span class="text-[11px] font-bold text-hotPinkText">Official Curator Profile</span>
+            <span class="text-[11px] font-bold text-hotPinkText">Independent Curator Profile</span>
           </div>
         </div>
         <button onclick="closeModal('aboutModal')" class="text-forestBody hover:text-hotPinkText text-lg font-bold">&times;</button>
@@ -474,87 +452,16 @@
         <strong class="text-forestGreen">Tech Finds & Essentials</strong> is an independent product discovery platform created for remote professionals, desk setup enthusiasts, and smart home builders.
       </p>
       <p class="text-xs text-forestBody leading-relaxed">
-        We test, evaluate, and curate only top-rated technology products from trusted marketplaces. Our mission is to save you hours of research by recommending gear with verified customer ratings and real utility.
+        We research and curate functional technology products from trusted marketplaces. Our mission is to save you hours of browsing by highlighting gear with practical everyday utility and clean aesthetics.
       </p>
       <div class="bg-forestSoft p-4 rounded-2xl border border-forestGreen/20">
-        <p class="text-[11px] text-forestGreen font-semibold">✨ Trusted Guarantee: Every product link directs to official Amazon sellers with buyer protections and live pricing.</p>
+        <p class="text-[11px] text-forestGreen font-semibold">✨ Transparency Note: Every product link directs to official Amazon product pages where you can inspect live prices and availability.</p>
       </div>
       <button onclick="closeModal('aboutModal')" class="w-full bg-forestGreen hover:bg-hotPink text-butterCream hover:text-forestDark py-2.5 rounded-full text-xs font-extrabold transition">Close Window</button>
     </div>
   </div>
 
-  <!-- MODAL: CMS ADMIN DASHBOARD (PROTECTED) -->
-  <div id="cmsModal" class="fixed inset-0 bg-forestDark/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-butterLight rounded-3xl max-w-lg w-full p-6 sm:p-8 border border-butterBorder shadow-xl space-y-4 max-h-[90vh] overflow-y-auto">
-      <div class="flex items-center justify-between border-b border-butterBorder pb-3">
-        <div class="flex items-center gap-2">
-          <span class="w-7 h-7 rounded-lg bg-forestGreen text-butterCream flex items-center justify-center text-xs font-bold"><i class="fa-solid fa-lock"></i></span>
-          <h3 class="font-extrabold text-lg text-forestGreen">CMS Admin Dashboard</h3>
-        </div>
-        <button onclick="closeModal('cmsModal')" class="text-forestBody hover:text-hotPinkText text-lg font-bold">&times;</button>
-      </div>
-
-      <p class="text-xs text-forestBody">Authorized Admin Mode: Add new Amazon affiliate product cards or blog posts.</p>
-
-      <form id="cmsForm" onsubmit="handleCMSAdd(event)" class="space-y-3">
-        <div>
-          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Content Type</label>
-          <select id="cmsType" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs font-medium text-forestGreen">
-            <option value="product">New Amazon Product Card</option>
-            <option value="blog">New Blog Article</option>
-          </select>
-        </div>
-        <div>
-          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Title / Product Name</label>
-          <input type="text" id="cmsTitle" required placeholder="e.g. Anker Wireless Charging Pad" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
-        </div>
-        <div>
-          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Category / Topic</label>
-          <select id="cmsCategory" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs font-medium text-forestGreen">
-            <option value="desk">Aesthetic Desk Setup</option>
-            <option value="smart">Smart Home & Office</option>
-            <option value="creator">Creator & Vlogging</option>
-            <option value="under50">Cool Tech Under $50</option>
-          </select>
-        </div>
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Price ($)</label>
-            <input type="text" id="cmsPrice" placeholder="e.g. 29.99" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
-          </div>
-          <div>
-            <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Original Price ($)</label>
-            <input type="text" id="cmsOriginalPrice" placeholder="e.g. 39.99 (Optional)" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
-          </div>
-        </div>
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Rating (1-5)</label>
-            <input type="text" id="cmsRating" placeholder="e.g. 4.7" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
-          </div>
-          <div>
-            <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Review Count</label>
-            <input type="text" id="cmsReviewCount" placeholder="e.g. 2,840" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
-          </div>
-        </div>
-        <div>
-          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Features (Comma Separated)</label>
-          <input type="text" id="cmsFeatures" placeholder="e.g. Wireless, Ergonomic, Fast Charging" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
-        </div>
-        <div>
-          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Image Filename / URL</label>
-          <input type="text" id="cmsImage" required placeholder="e.g. ./anker-charger.jpg" class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
-        </div>
-        <div>
-          <label class="block text-[11px] font-bold text-forestGreen uppercase mb-1">Amazon Affiliate Link URL</label>
-          <input type="text" id="cmsLink" required placeholder="https://link.amazon/..." class="w-full bg-butterCream border border-butterBorder rounded-xl px-3 py-2 text-xs text-forestGreen">
-        </div>
-        <button type="submit" class="w-full bg-hotPink hover:bg-hotPinkHover text-forestDark py-3 rounded-full text-xs font-black shadow-md transition">Publish Content to Website</button>
-      </form>
-    </div>
-  </div>
-
-  <!-- FOOTER DENGAN PALET BUTTER CREAM & FOREST GREEN -->
+  <!-- FOOTER DENGAN PALET BUTTER CREAM & FOREST GREEN + MANDATORY AMAZON DISCLOSURES -->
   <footer class="mt-20 bg-butterMuted border-t border-butterBorder pt-12 pb-8 px-4">
     <div class="max-w-6xl mx-auto space-y-8">
       
@@ -567,7 +474,7 @@
             <span class="font-extrabold text-base text-forestGreen">Tech Finds & Essentials</span>
           </div>
           <p class="text-xs text-forestBody leading-relaxed max-w-sm">
-            Curated technology guides for remote professionals, developers, and creators. We research and hand-pick the cleanest desk setup gear and smart home tools.
+            Curated technology guides for remote professionals, developers, and creators. We research and hand-pick clean desk setup gear and smart home tools.
           </p>
           
           <div class="pt-2">
@@ -584,7 +491,7 @@
             <li><a href="#" onclick="showSection('home'); filterCategory('desk', true); return false;" class="hover:text-hotPinkText">Aesthetic Desk Setup</a></li>
             <li><a href="#" onclick="showSection('home'); filterCategory('smart', true); return false;" class="hover:text-hotPinkText">Smart Home & Office</a></li>
             <li><a href="#" onclick="showSection('home'); filterCategory('creator', true); return false;" class="hover:text-hotPinkText">Creator & Vlogging Gear</a></li>
-            <li><a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="hover:text-hotPinkText">Cool Tech Under $50</a></li>
+            <li><a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="hover:text-hotPinkText">Budget-Friendly Tech Finds</a></li>
           </ul>
         </div>
 
@@ -592,19 +499,24 @@
           <h4 class="text-xs font-extrabold uppercase tracking-wider text-forestGreen mb-3">Navigation</h4>
           <ul class="space-y-2 text-xs text-forestBody font-medium">
             <li><a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-hotPinkText">Home Page</a></li>
-            <li><a href="#" onclick="showSection('blog'); return false;" class="hover:text-hotPinkText">Blog & Pinterest Guides</a></li>
+            <li><a href="#" onclick="showSection('blog'); return false;" class="hover:text-hotPinkText">Blog & Guides</a></li>
             <li><a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-hotPinkText">About Methodology</a></li>
             <li><button onclick="window.scrollTo({top:0, behavior:'smooth'})" class="text-hotPinkText font-bold hover:underline text-left">&uarr; Back to Top</button></li>
           </ul>
         </div>
       </div>
 
-      <!-- AMAZON ASSOCIATE DISCLOSURE BANNER -->
+      <!-- AMAZON ASSOCIATE DISCLOSURE & MANDATORY TRADEMARK STATEMENT -->
       <div class="bg-butterLight border border-forestGreen/25 rounded-2xl p-4 sm:p-5 flex gap-3.5 items-start shadow-sm">
         <div class="text-forestGreen text-base mt-0.5"><i class="fa-solid fa-circle-info"></i></div>
-        <div class="text-xs text-forestBody leading-relaxed">
-          <h5 class="font-bold text-forestGreen mb-0.5">Amazon Associate Program Disclosure</h5>
-          As an Amazon Associate I earn from qualifying purchases. When you click our links and purchase items, we may receive a small affiliate commission at no extra cost to you. Product prices, ratings, and availability are accurate as of November 12, 2026 and are subject to change.
+        <div class="text-xs text-forestBody leading-relaxed space-y-1.5">
+          <h5 class="font-bold text-forestGreen">Amazon Associate Program & Trademark Disclosure</h5>
+          <p>
+            As an Amazon Associate I earn from qualifying purchases. When you click our links and purchase items on Amazon, we may receive a small affiliate commission at no extra cost to you. Product prices and availability are subject to change on Amazon.
+          </p>
+          <p class="font-semibold text-forestGreen">
+            Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.
+          </p>
         </div>
       </div>
 
@@ -616,25 +528,6 @@
 
   <!-- JAVASCRIPT DATABASE & INTERACTIVE LOGIC -->
   <script>
-    const CMS_PASSWORD = "admin123";
-    let isCmsAuthenticated = false;
-
-    function openCMSProtected() {
-      if (isCmsAuthenticated) {
-        openModal('cmsModal');
-        return;
-      }
-
-      const userInput = prompt("🔒 Masukkan Kata Sandi Admin untuk Mengakses CMS:");
-      if (userInput === CMS_PASSWORD) {
-        isCmsAuthenticated = true;
-        alert("✅ Verifikasi berhasil! Jendela CMS Admin terbuka.");
-        openModal('cmsModal');
-      } else if (userInput !== null) {
-        alert("❌ Kata sandi salah! Akses ditolak.");
-      }
-    }
-
     // Toggle Menu Dropdown Titik Tiga (Dengan ID Unik)
     function toggleShareDropdown(event, dropdownId) {
       event.stopPropagation();
@@ -645,7 +538,7 @@
       if (dropdown) dropdown.classList.toggle('hidden');
     }
 
-    // Salin Link Internal Produk Website Secara Senyap (Tanpa Pop-up Alert)
+    // Salin Link Internal Produk Website Secara Senyap
     function copyProductShareLink(event, dropdownId, id) {
       event.stopPropagation();
       const dropdown = document.getElementById(dropdownId);
@@ -695,128 +588,100 @@
         title: "BenQ ScreenBar Halo 2 LED Monitor Light Bar",
         category: "desk",
         categoryLabel: "Aesthetic Desk Setup",
-        rawPrice: 270.00,
-        price: "$270.00",
-        originalPrice: null,
+        isUnder50: false,
         desc: "Premium auto-dimming monitor light bar with backlight and wireless desktop controller for zero screen glare.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" }
+          { label: "🔥 Editor's Pick", color: "bg-hotPink text-forestDark border-hotPink font-black" }
         ],
         image: "./benq-lightbar.jpg",
         link: "https://link.amazon/B0ghSJShX",
-        rating: "4.7",
-        reviewCount: "1,382",
-        boughtCount: "1,000+",
         features: ["Wireless Controller", "Auto-Dimming Sensor", "Backlight Ambience"],
         whyWeLoveIt: [
-          "Eliminates glare completely on both flat and curved monitors",
+          "Eliminates glare cleanly on both flat and curved monitors",
           "Includes tactile wireless desktop dial for smooth brightness adjustment",
-          "Backlight diffusion reduces eye strain during late-night work sessions"
+          "Backlight diffusion helps reduce eye strain during late-night work sessions"
         ],
-        isBestseller: true
+        isTopPick: true
       },
       {
         id: 2,
         title: "Govee Smart Light Bar, RGBICWW TV Lights for Living Room, Gaming, Black",
         category: "desk",
         categoryLabel: "Aesthetic Desk Setup",
-        rawPrice: 54.99,
-        price: "$54.99",
-        originalPrice: null,
+        isUnder50: false,
         desc: "Dynamic ambient backlighting for monitors and desks with smart app voice control and music sync.",
         badges: [
-          { label: "✨ Top Pick", color: "bg-forestGreen text-butterCream border-forestGreen" }
+          { label: "✨ Curator Favorite", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./govee-lightbar.jpg",
         link: "https://link.amazon/B00WAHL1T",
-        rating: "4.6",
-        reviewCount: "7,465",
-        boughtCount: "6,000+",
         features: ["RGBICWW Color Sync", "Alexa & Google Control", "Music Mode"],
         whyWeLoveIt: [
-          "Dynamic RGBIC color blending for cozy gaming atmosphere",
+          "Dynamic RGBIC color blending for a cozy desk and gaming atmosphere",
           "Hands-free voice control via Google Assistant and Alexa",
           "Built-in mic syncs lighting patterns to desktop music audio"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 3,
         title: "Nordik Leather Desk Mat - Pebble Black - Large Leather Desk Pad 35x17 in",
         category: "desk",
         categoryLabel: "Aesthetic Desk Setup",
-        rawPrice: 22.97,
-        price: "$22.97",
-        originalPrice: "$29.99",
+        isUnder50: true,
         desc: "Waterproof extended vegan leather desk pad with built-in cable organizer for clean workspaces.",
         badges: [
-          { label: "Save 23%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
-          { label: "⚡ Under $50", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
+          { label: "⚡ Budget Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./nordik-deskmat.jpg",
         link: "https://link.amazon/B02LMJUGE",
-        rating: "4.7",
-        reviewCount: "7,575",
-        boughtCount: "400+",
         features: ["35x17 Inch Size", "Waterproof Vegan Leather", "Integrated Cable Clip"],
         whyWeLoveIt: [
           "Waterproof surface shields desk against spills and coffee stains",
           "Integrated magnetic cable clip keeps charger cords neatly in place",
           "Smooth leather texture allows precision mouse tracking"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 4,
         title: "Logitech MX Master 3S Bluetooth Wireless Mouse No Receiver - Graphite",
         category: "desk",
         categoryLabel: "Aesthetic Desk Setup",
-        rawPrice: 79.80,
-        price: "$79.80",
-        originalPrice: "$99.99",
+        isUnder50: false,
         desc: "Ergonomic quiet performance mouse with 8K DPI tracking and MagSpeed electromagnetic scrolling.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" },
-          { label: "Save 20%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
+          { label: "🔥 Editor's Pick", color: "bg-hotPink text-forestDark border-hotPink font-black" }
         ],
         image: "./mx-master-3s.jpg",
         link: "https://link.amazon/B0gvthnUC",
-        rating: "4.6",
-        reviewCount: "812",
-        boughtCount: "9,000+",
         features: ["8K DPI Darkfield", "Quiet Click Tech", "MagSpeed Scrolling"],
         whyWeLoveIt: [
-          "90% quieter clicks compared to standard office mice",
-          "MagSpeed scroll wheel scrolls 1,000 lines per second effortlessly",
+          "Quiet click switches keep shared workspaces distraction-free",
+          "MagSpeed scroll wheel glides through long documents effortlessly",
           "Ergonomic palm support minimizes wrist fatigue"
         ],
-        isBestseller: true
+        isTopPick: true
       },
       {
         id: 5,
         title: "Logitech POP Keys Wireless Mechanical Keyboard with Emoji Keys - Rose",
         category: "desk",
         categoryLabel: "Aesthetic Desk Setup",
-        rawPrice: 76.99,
-        price: "$76.99",
-        originalPrice: "$99.99",
+        isUnder50: false,
         desc: "Tactile mechanical typewriter-style keyboard featuring customizable emoji keys and multi-device connection.",
         badges: [
-          { label: "Save 23%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
-          { label: "🌸 Soft Pink", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
+          { label: "🌸 Aesthetic Gear", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./pop-keys.jpg",
         link: "https://link.amazon/B0cjMqavJ",
-        rating: "4.6",
-        reviewCount: "1,240",
-        boughtCount: "50+",
         features: ["Mechanical Tactile", "Custom Emoji Keys", "Multi-Device Switch"],
         whyWeLoveIt: [
           "Satisfying typewriter tactile feedback with mechanical switches",
-          "Includes 8 swapable emoji key caps for quick expressiveness",
+          "Includes 8 swappable emoji keycaps for quick expressiveness",
           "Pairs with up to 3 devices simultaneously via Bluetooth"
         ],
-        isBestseller: false
+        isTopPick: false
       },
 
       // Kategori 2: Smart Home & Office Gadgets
@@ -825,129 +690,102 @@
         title: "Govee Smart TV LED Backlight Strip, RGBIC for 40-50inch TVs",
         category: "smart",
         categoryLabel: "Smart Home & Office",
-        rawPrice: 16.99,
-        price: "$16.99",
-        originalPrice: "$19.99",
+        isUnder50: true,
         desc: "Color-matching RGBIC ambient LED light strip with smart assistant integration.",
         badges: [
-          { label: "Save 15%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
-          { label: "⚡ Under $50", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
+          { label: "⚡ Budget Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./govee-tv-backlight.jpg",
         link: "https://link.amazon/B04vTWGIT",
-        rating: "4.6",
-        reviewCount: "3,353",
-        boughtCount: "1,000+",
         features: ["RGBIC Technology", "WiFi App Control", "For 40-50 in TVs"],
         whyWeLoveIt: [
-          "RGBIC technology displays multiple rainbow colors simultaneously",
+          "RGBIC technology displays multiple colors simultaneously",
           "Automated smart timers and scenes controlled via smartphone",
           "USB powered design plugs straight into TV or monitor ports"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 7,
         title: "Anker MagSafe Charger Compatible, MagGo 3-in-1 Qi2 15W Charging Station",
         category: "smart",
         categoryLabel: "Smart Home & Office",
-        rawPrice: 62.99,
-        price: "$62.99",
-        originalPrice: null,
+        isUnder50: false,
         desc: "Ultra-compact foldable 15W Qi2 fast wireless charger for iPhone, Apple Watch, and AirPods.",
         badges: [
-          { label: "✨ Top Pick", color: "bg-forestGreen text-butterCream border-forestGreen" }
+          { label: "✨ Curator Favorite", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./anker-magsafe-charger.jpg",
         link: "https://link.amazon/B0aBqbJ9T",
-        rating: "4.5",
-        reviewCount: "2,636",
-        boughtCount: "4,000+",
         features: ["Qi2 15W Fast Charge", "Foldable Travel Design", "3-in-1 Charging Pad"],
         whyWeLoveIt: [
-          "Certified 15W Qi2 fast charging charges iPhone to 50% rapidly",
-          "Folds down to the size of a deck of cards for travel portability",
+          "Qi2 15W wireless charging delivers fast magnetic power",
+          "Folds down to a pocketable size for travel portability",
           "Charges iPhone, Apple Watch, and AirPods simultaneously"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 8,
         title: "Quntis Computer Monitor Lamp, Screen Monitor Light Bar for Eye Caring, USB Reading LED Task Lamp",
         category: "smart",
         categoryLabel: "Smart Home & Office",
-        rawPrice: 39.95,
-        price: "$39.95",
-        originalPrice: null,
+        isUnder50: true,
         desc: "Auto-dimming space-saving LED monitor lamp designed to eliminate glare during late work sessions.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" },
-          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
+          { label: "🔥 Editor's Pick", color: "bg-hotPink text-forestDark border-hotPink font-black" },
+          { label: "⚡ Budget Pick", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./quntis-monitor-lamp.jpg",
         link: "https://link.amazon/B02lpvSsp",
-        rating: "4.6",
-        reviewCount: "13,961",
-        boughtCount: "4,000+",
         features: ["Eye-Caring Anti-Glare", "Auto-Dimming Sensor", "Touch Stepless Control"],
         whyWeLoveIt: [
           "Asymmetric optical design prevents reflection on glossy screens",
           "Built-in light sensor automatically adjusts optimal desk brightness",
           "Saves desk space by mounting securely on top of monitors"
         ],
-        isBestseller: true
+        isTopPick: true
       },
       {
         id: 9,
         title: "Govee Smart Plug with Energy Monitoring, WiFi Bluetooth Outlet, 2 Pack",
         category: "smart",
         categoryLabel: "Smart Home & Office",
-        rawPrice: 26.99,
-        price: "$26.99",
-        originalPrice: null,
+        isUnder50: true,
         desc: "Track energy consumption and automate home appliances via smartphone timers and voice control.",
         badges: [
-          { label: "📌 Sponsored", color: "bg-butterMuted text-forestGreen border-butterBorder" },
-          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
+          { label: "⚡ Budget Pick", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./govee-smart-plug.jpg",
         link: "https://link.amazon/B0evVFOrQ",
-        rating: "4.6",
-        reviewCount: "1,242",
-        boughtCount: "300+",
         features: ["Energy Monitoring", "WiFi & Bluetooth Dual", "Timer & Schedule App"],
         whyWeLoveIt: [
-          "Monitors real-time electrical usage to reduce power bills",
+          "Monitors real-time electrical usage via mobile app",
           "Creates custom automatic power-on/off routines",
           "Compact housing leaves second wall outlet completely free"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 10,
         title: "Levoit Air Purifiers for Bedroom Home Pets Dorm Room, Small Air Purifiers",
         category: "smart",
         categoryLabel: "Smart Home & Office",
-        rawPrice: 36.86,
-        price: "$36.86",
-        originalPrice: null,
+        isUnder50: true,
         desc: "Whisper-quiet HEPA desktop air purifier removing dust, allergens, and pet dander.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" },
-          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
+          { label: "🔥 Editor's Pick", color: "bg-hotPink text-forestDark border-hotPink font-black" },
+          { label: "⚡ Budget Pick", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./levoit-air-purifiers.jpg",
         link: "https://link.amazon/B01QP5CdP",
-        rating: "4.6",
-        reviewCount: "46,339",
-        boughtCount: "40,000+",
         features: ["H13 True HEPA Filter", "Whisper Quiet 24dB", "Compact Bedroom Size"],
         whyWeLoveIt: [
-          "H13 True HEPA filter traps 99.97% of airborne dust and pet hair",
-          "Ultra-quiet 24dB sleep mode won't interrupt working concentration",
-          "Compact clean white aesthetic fits smoothly on any desk or shelf"
+          "True HEPA filtration captures airborne dust and pet dander",
+          "Ultra-quiet sleep mode won't interrupt working concentration",
+          "Compact minimalist aesthetic fits smoothly on any desk or shelf"
         ],
-        isBestseller: true
+        isTopPick: true
       },
 
       // Kategori 3: Creator & Vlogging Gear
@@ -956,260 +794,206 @@
         title: "ULANZI VL49 RGB Video Lights LED Camera Light with 3 Cold Shoe & 1/4 Screw",
         category: "creator",
         categoryLabel: "Creator & Vlogging",
-        rawPrice: 18.95,
-        price: "$18.95",
-        originalPrice: "$29.99",
+        isUnder50: true,
         desc: "Portable magnetic RGB LED fill light with 2000mAh rechargeable battery for vloggers.",
         badges: [
-          { label: "Save 37%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
-          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
+          { label: "✨ Curator Favorite", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./ulanzi-vl49-rgb.jpg",
         link: "https://link.amazon/B03NQB0X8",
-        rating: "4.6",
-        reviewCount: "8,042",
-        boughtCount: "3,000+",
         features: ["2000mAh Rechargeable", "Magnetic Back Mount", "3 Cold Shoe Mounts"],
         whyWeLoveIt: [
           "Full 360-degree HSI color spectrum for creative video lighting",
           "Strong back magnet mounts instantly onto metal surfaces",
-          "Rechargeable USB-C battery lasts up to 10 hours at minimum brightness"
+          "Rechargeable USB-C battery offers portable studio fill light"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 12,
         title: "ULANZI Camera Tripod, Mini Flexible Phone Stand w Hidden Phone Holder",
         category: "creator",
         categoryLabel: "Creator & Vlogging",
-        rawPrice: 19.99,
-        price: "$19.99",
-        originalPrice: null,
+        isUnder50: true,
         desc: "Versatile flexible octopus tripod with integrated cold shoe mount for phones and cameras.",
         badges: [
-          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
-          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
+          { label: "✨ Curator Favorite", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
+          { label: "⚡ Budget Pick", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./ulanzi-camera-tripod.jpg",
         link: "https://link.amazon/B0i8N93M2",
-        rating: "4.5",
-        reviewCount: "6,282",
-        boughtCount: "2,000+",
         features: ["Flexible Octopus Legs", "Hidden Phone Clip", "1/4 Screw Mount"],
         whyWeLoveIt: [
-          "Ultra-flexible legs wrap securely around poles, railings, or trees",
+          "Ultra-flexible legs wrap securely around poles, railings, or desks",
           "Integrated 2-in-1 phone clip and standard 1/4 camera mount",
           "Cold shoe mount allows attached microphones or fill lights"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 13,
         title: "DJI Mic 2 (2 TX + 1 RX + Charging Case), All-in-one Wireless Microphone",
         category: "creator",
         categoryLabel: "Creator & Vlogging",
-        rawPrice: 191.04,
-        price: "$191.04",
-        originalPrice: null,
+        isUnder50: false,
         desc: "Pro-grade wireless lavalier microphone system with intelligent noise cancelling & 32-bit float.",
         badges: [
-          { label: "✨ Top Pick", color: "bg-forestGreen text-butterCream border-forestGreen" }
+          { label: "✨ Curator Favorite", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./dji-mic2-cancelingnoise.jpg",
         link: "https://link.amazon/B0ii1QU3H",
-        rating: "4.6",
-        reviewCount: "5,139",
-        boughtCount: "1,000+",
         features: ["32-bit Float Internal", "Active Noise Cancelling", "18h Total Battery"],
         whyWeLoveIt: [
-          "32-bit float internal recording prevents clipped, distorted audio",
-          "Intelligent AI noise cancelling isolates human voice from background noise",
+          "32-bit float internal recording helps prevent clipped, distorted audio",
+          "Intelligent noise cancelling isolates human voice from background noise",
           "Compact charging case pairs transmitters automatically"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 14,
         title: "Hollyland Lark M2 Wireless Microphone for iPhone/Camera/Android/PC, 48kHz/24-bit High Fidelity Audio, 300m Range, Noise Cancelling, 40h Use, YouTube, Vlog, Streaming (2TX + 3RX + Charging Case)",
         category: "creator",
         categoryLabel: "Creator & Vlogging",
-        rawPrice: 89.10,
-        price: "$89.10",
-        originalPrice: null,
+        isUnder50: false,
         desc: "Ultra-lightweight button-sized wireless mic delivering 48kHz/24-bit hi-fi audio and 40h battery.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" }
+          { label: "🔥 Editor's Pick", color: "bg-hotPink text-forestDark border-hotPink font-black" }
         ],
         image: "./hollyland-lark-m2.jpg",
         link: "https://link.amazon/B08tvjXJR",
-        rating: "4.7",
-        reviewCount: "14,713",
-        boughtCount: "3,000+",
         features: ["Ultra Light 9 Grams", "48kHz/24-bit Hi-Fi", "40-Hour Battery"],
         whyWeLoveIt: [
-          "Button-sized transmitters weigh just 9 grams for invisible wearing",
-          "Studio grade 48kHz/24-bit uncompressed audio capture",
-          "Massive 40-hour total battery life with portable charging case"
+          "Button-sized transmitters weigh just 9 grams for discreet wearing",
+          "Crisp 48kHz/24-bit audio capture across camera, iPhone, and Android",
+          "Extended battery life with portable charging case"
         ],
-        isBestseller: true
+        isTopPick: true
       },
       {
         id: 15,
         title: "DJI Osmo Mobile 6, 3-Axis Phone Gimbal, Object Tracking, Built-in Extension Rod",
         category: "creator",
         categoryLabel: "Creator & Vlogging",
-        rawPrice: 99.99,
-        price: "$99.99",
-        originalPrice: "$109.00",
+        isUnder50: false,
         desc: "Portable smartphone stabilizer gimbal with ActiveTrack 6.0 and extension rod for cinematic video.",
         badges: [
-          { label: "Save 8%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
-          { label: "✨ Top Pick", color: "bg-forestGreen text-butterCream border-forestGreen" }
+          { label: "✨ Curator Favorite", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./dji-osmo-mobile6.jpg",
         link: "https://link.amazon/B0a4QgA8U",
-        rating: "4.5",
-        reviewCount: "20,181",
-        boughtCount: "200+",
         features: ["ActiveTrack 6.0", "Built-in Extension Rod", "3-Axis Stabilization"],
         whyWeLoveIt: [
           "ActiveTrack 6.0 keeps subjects locked squarely in the center frame",
-          "Built-in 215mm extension rod for low-angle or group selfie shots",
-          "3-axis stabilization delivers shake-free cinematic video quality"
+          "Built-in extension rod for low-angle or group selfie shots",
+          "3-axis stabilization delivers smooth handheld video footage"
         ],
-        isBestseller: false
+        isTopPick: false
       },
 
-      // Kategori 4: Cool Tech Finds Under $50
+      // Kategori 4: Budget-Friendly Tech Finds
       {
         id: 16,
         title: "Keyboard Cleaner & Laptop Cleaning Kit, All-in-1 for Computer PC, Black",
         category: "under50",
-        categoryLabel: "Cool Tech Under $50",
-        rawPrice: 18.99,
-        price: "$18.99",
-        originalPrice: null,
+        categoryLabel: "Budget-Friendly Tech",
+        isUnder50: true,
         desc: "Multi-functional desktop electronics cleaning tool kit for mechanical keycaps and screens.",
         badges: [
-          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
-          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
+          { label: "✨ Curator Favorite", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
+          { label: "⚡ Budget Pick", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./keyboard-cleaner-laptop.jpg",
         link: "https://link.amazon/B0hN8p7jx",
-        rating: "4.6",
-        reviewCount: "10,905",
-        boughtCount: "1,000+",
         features: ["Keycap Puller Included", "Retractable Soft Brush", "Screen Spray Bottle"],
         whyWeLoveIt: [
           "Compact all-in-1 kit cleans keycaps, monitor screens, and phone ports",
           "Soft retractable brush removes dust without scratching keyboard keycaps",
           "Includes keycap puller for thorough mechanical keyboard maintenance"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 17,
         title: "20-in-1 Airpod Cleaning Kit Pro 4 3 2 1 Cleaner Tool for Earbud Phone",
         category: "under50",
-        categoryLabel: "Cool Tech Under $50",
-        rawPrice: 13.99,
-        price: "$13.99",
-        originalPrice: null,
+        categoryLabel: "Budget-Friendly Tech",
+        isUnder50: true,
         desc: "Comprehensive soft brush pen and puller set to keep wireless earbuds free of debris.",
         badges: [
-          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
-          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
+          { label: "✨ Curator Favorite", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" },
+          { label: "⚡ Budget Pick", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./airpod-cleaning-kit.jpg",
         link: "https://link.amazon/B08wZi8YU",
-        rating: "4.5",
-        reviewCount: "607",
-        boughtCount: "2,000+",
         features: ["High-Density Micro Brush", "Flocking Sponge Pen", "Metal Nib Cleaner"],
         whyWeLoveIt: [
           "High-density micro brush cleans fine earbud speaker grilles safely",
           "Soft flocking sponge restores earbud charging case interiors",
           "Precision metal nib removes stubborn dirt from hard-to-reach crevices"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 18,
         title: "Coffee Mug Warmer-Fastest Heating & Highest Temperature, Auto Shut Off",
         category: "under50",
-        categoryLabel: "Cool Tech Under $50",
-        rawPrice: 30.99,
-        price: "$30.99",
-        originalPrice: null,
+        categoryLabel: "Budget-Friendly Tech",
+        isUnder50: true,
         desc: "Smart electric cup warmer with 4 temperature settings and auto shut-off timer for desk work.",
         badges: [
-          { label: "#1 Best Seller", color: "bg-hotPink text-forestDark border-hotPink font-black" },
-          { label: "⚡ Under $50", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
+          { label: "🔥 Editor's Pick", color: "bg-hotPink text-forestDark border-hotPink font-black" },
+          { label: "⚡ Budget Pick", color: "bg-forestSoft text-forestGreen border-forestGreen/25" }
         ],
         image: "./coffee-mug-warmer.jpg",
         link: "https://link.amazon/B0exy1l3P",
-        rating: "4.6",
-        reviewCount: "4,057",
-        boughtCount: "8,000+",
         features: ["4 Temperature Modes", "Auto Shut-Off Safety", "Waterproof Glass Top"],
         whyWeLoveIt: [
-          "4 temperature settings keep coffee hot throughout long work sessions",
-          "Auto shut-off safety protection prevents overheating accidents",
+          "4 temperature settings keep coffee warm throughout long work sessions",
+          "Auto shut-off safety protection adds peace of mind on busy desks",
           "Waterproof tempered glass surface is wipe-clean and durable"
         ],
-        isBestseller: true
+        isTopPick: false
       },
       {
         id: 19,
         title: "UGREEN Desk Cable Organizer, Magnetic Cord Holder 6 Pack, Silicone Cable Clip",
         category: "under50",
-        categoryLabel: "Cool Tech Under $50",
-        rawPrice: 12.99,
-        price: "$12.99",
-        originalPrice: "$15.99",
+        categoryLabel: "Budget-Friendly Tech",
+        isUnder50: true,
         desc: "Strong magnetic silicone cable management clips for clean nightstand and desk charging cords.",
         badges: [
-          { label: "Save 19%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
-          { label: "✨ Overall Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
+          { label: "✨ Curator Favorite", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
         ],
         image: "./ugreen-desk-cable.jpg",
         link: "https://link.amazon/B01mlHuGV",
-        rating: "4.5",
-        reviewCount: "318",
-        boughtCount: "100+",
         features: ["Magnetic Clip Lock", "Silicone Backing", "6-Pack Included"],
         whyWeLoveIt: [
           "Strong magnetic locks prevent charger cords from falling behind desks",
           "Soft silicone material accommodates various cable thicknesses",
-          "Reusable strong adhesive attaches firmly to glass, wood, or metal"
+          "Reusable adhesive attaches firmly to glass, wood, or metal"
         ],
-        isBestseller: false
+        isTopPick: false
       },
       {
         id: 20,
         title: "8-Pack Cable Clips, Quick-Lock Cord Organizer Black",
         category: "under50",
-        categoryLabel: "Cool Tech Under $50",
-        rawPrice: 9.98,
-        price: "$9.98",
-        originalPrice: "$11.99",
+        categoryLabel: "Budget-Friendly Tech",
+        isUnder50: true,
         desc: "Self-adhesive wire management clamps for keeping PC and power cables untangled.",
         badges: [
-          { label: "Save 17%", color: "bg-forestSoft text-forestGreen border-forestGreen/25" },
-          { label: "🏷️ Amazon Choice", color: "bg-forestGreen text-butterCream border-forestGreen" }
+          { label: "🎯 Essential Gear", color: "bg-forestGreen text-butterCream border-forestGreen" }
         ],
         image: "./8pack-cable-clips.jpg",
         link: "https://link.amazon/B0cYQ5keC",
-        rating: "4.7",
-        reviewCount: "2,061",
-        boughtCount: "500+",
-        features: ["Quick-Lock Clamp", "Strong 3M Adhesive", "Universal Cable Fit"],
+        features: ["Quick-Lock Clamp", "Strong Adhesive Pad", "Universal Cable Fit"],
         whyWeLoveIt: [
           "Easy open-and-close latch design for adding or removing cords",
-          "Heavy-duty 3M sticky backing holds securely under desk surfaces",
+          "Sturdy sticky backing holds securely under desk surfaces",
           "Eliminates cable clutter for clean aesthetic desktop setups"
         ],
-        isBestseller: false
+        isTopPick: false
       }
     ];
 
@@ -1217,19 +1001,19 @@
       {
         id: 1,
         title: "Top 5 Must-Have Aesthetic Desk Setup Essentials for 2026",
-        metaDesc: "Upgrade your workstation with the best monitor light bars, ergonomic mice, and leather pads. See top Amazon deals.",
+        metaDesc: "Upgrade your workstation with monitor light bars, ergonomic mice, and leather desk pads.",
         category: "Aesthetic Desk Setup",
         date: "Nov 2026",
         image: "./benq-lightbar.jpg",
         featuredProductIds: [1, 4, 3, 5, 2],
         content: `
-          <p class="text-sm text-forestBody leading-relaxed mb-4">Building a cozy, minimal, and functional desk setup isn't just about looks—it directly impacts your focus and daily posture. In this guide, we review the top tested tools on Amazon that combine sleek aesthetics with true utility.</p>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Building a cozy, minimal, and functional desk setup isn't just about looks—it directly impacts your focus and daily posture. In this guide, we highlight five clean desk essentials that combine sleek aesthetics with everyday utility.</p>
 
           <h4 class="font-bold text-base text-forestGreen mb-2">1. Eliminate Screen Glare with BenQ ScreenBar Halo 2</h4>
           <p class="text-sm text-forestBody leading-relaxed mb-4">Standard desk lamps cast unwanted reflections on curved and flat monitors. The BenQ ScreenBar Halo 2 attaches directly atop your display, offering backlight diffusion and zero glare.</p>
 
           <h4 class="font-bold text-base text-forestGreen mb-2">2. Ergonomic Precision: Logitech MX Master 3S</h4>
-          <p class="text-sm text-forestBody leading-relaxed mb-4">Pairing your light bar with an ergonomic mouse like the MX Master 3S reduces wrist strain during long coding or editing sessions.</p>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">Pairing your light bar with an ergonomic mouse like the MX Master 3S helps reduce wrist strain during long coding or editing sessions.</p>
 
           <h4 class="font-bold text-base text-forestGreen mb-2">3. Clean Workspace Surface: Nordik Leather Desk Mat</h4>
           <p class="text-sm text-forestBody leading-relaxed mb-4">Protecting your desk from coffee spills and scratches is easy with a waterproof vegan leather pad. It creates a smooth, defined workspace while improving mouse tracking accuracy.</p>
@@ -1243,14 +1027,14 @@
       },
       {
         id: 2,
-        title: "Best Smart Home Technology Gadgets Under $50",
-        metaDesc: "Build your dream smart home on a budget. Explore automated plugs, LED ambient strips, and desktop purifiers.",
+        title: "Smart Home & Desk Upgrades for Everyday Convenience",
+        metaDesc: "Build a smarter workspace on a practical budget with WiFi plugs, LED ambient strips, and desktop purifiers.",
         category: "Smart Home & Office",
         date: "Nov 2026",
         image: "./govee-tv-backlight.jpg",
         featuredProductIds: [6, 9, 10, 18],
         content: `
-          <p class="text-sm text-forestBody leading-relaxed mb-4">You don't need thousands of dollars to automate your living space. Modern WiFi accessories allow seamless app control and energy tracking under $50.</p>
+          <p class="text-sm text-forestBody leading-relaxed mb-4">You don't need a complex overhaul to automate your living space. Compact WiFi accessories allow seamless app control and energy tracking right from your phone.</p>
           <h4 class="font-bold text-base text-forestGreen mb-2">Smart Energy Control with Govee Plugs</h4>
           <p class="text-sm text-forestBody leading-relaxed mb-4">Plugging your desk gear or lamps into Govee Smart Plugs enables automated schedules and voice controls via Alexa or Google Assistant.</p>
         `
@@ -1259,10 +1043,6 @@
 
     let currentCategory = 'all';
 
-    function updatePriceSlider(val) {
-      document.getElementById('priceValue').innerText = val;
-    }
-
     function openProductPreview(id) {
       const item = products.find(p => p.id === id);
       if (!item) return;
@@ -1270,29 +1050,12 @@
       document.getElementById('modalProductImg').src = item.image;
       document.getElementById('modalProductCategory').innerText = item.categoryLabel;
       document.getElementById('modalProductTitle').innerText = item.title;
-      document.getElementById('modalProductRating').innerText = item.rating;
-      document.getElementById('modalProductReviews').innerText = `(${item.reviewCount || '1,000+'} reviews on Amazon)`;
-      document.getElementById('modalProductPrice').innerText = item.price;
-
-      const origPriceElem = document.getElementById('modalProductOrigPrice');
-      const discountElem = document.getElementById('modalProductDiscount');
-      if (item.originalPrice) {
-        origPriceElem.innerText = item.originalPrice;
-        origPriceElem.classList.remove('hidden');
-        discountElem.innerText = item.badges.find(b => b.label.includes('Save'))?.label || 'SPECIAL DEAL';
-        discountElem.classList.remove('hidden');
-      } else {
-        origPriceElem.classList.add('hidden');
-        discountElem.classList.add('hidden');
-      }
-
       document.getElementById('modalProductDesc').innerText = item.desc;
 
       const whyContainer = document.getElementById('modalWhyWeLoveIt');
       const whyList = item.whyWeLoveIt || [
-        "Tested rigorously for ergonomic comfort and build durability",
-        "High rating and verified buyer reviews on Amazon",
-        "Seamless minimal aesthetic integration for modern setups"
+        "Curated for ergonomic comfort and everyday durability",
+        "Clean minimal aesthetic integration for modern setups"
       ];
       whyContainer.innerHTML = whyList.map(reason => `
         <div class="flex items-start gap-2">
@@ -1318,7 +1081,7 @@
       openModal('productPreviewModal');
     }
 
-    // RENDER PRODUK KATALOG UTAMA (TOMBOL SHARE DI LUAR FOTO)
+    // RENDER PRODUK KATALOG UTAMA (TANPA HARGA STATIS & RATING AMAZON)
     function renderProducts(items) {
       const grid = document.getElementById('product-grid');
       if (!grid) return;
@@ -1339,7 +1102,7 @@
             <div onclick="openProductPreview(${item.id})" class="relative w-full h-52 rounded-2xl overflow-hidden mb-3.5 bg-butterMuted flex items-center justify-center p-4 border border-butterBorder cursor-pointer">
               <img src="${item.image}" alt="${item.title.replace(/"/g, '&quot;')}" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
               
-              <!-- Badges Kiri Atas -->
+              <!-- Badges Kurasi Editorial Kiri Atas -->
               <div class="absolute top-2.5 left-2.5 flex flex-wrap gap-1.5 max-w-[85%]">
                 ${item.badges.map(b => `
                   <span class="backdrop-blur-md px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${b.color} shadow-sm">
@@ -1349,16 +1112,11 @@
               </div>
             </div>
 
-            <!-- BARIS KATEGORI, RATING, DAN TOMBOL SHARE (DI LUAR FOTO) -->
+            <!-- BARIS KATEGORI DAN TOMBOL SHARE (DI LUAR FOTO) -->
             <div class="flex items-center justify-between mb-1.5 gap-2">
               <span class="text-[10px] font-extrabold uppercase tracking-wider text-forestGreen">${item.categoryLabel}</span>
               
               <div class="flex items-center gap-2">
-                <span class="text-xs text-amber-500 font-bold flex items-center gap-1">
-                  <i class="fa-solid fa-star text-[10px]"></i> <span class="text-forestGreen">${item.rating}</span>
-                  <span class="text-forestBody/70 font-normal">(${item.reviewCount || '1,000+'})</span>
-                </span>
-                
                 <!-- TOMBOL TITIK TIGA SHARE (DI LUAR FOTO) -->
                 <div class="relative">
                   <button onclick="toggleShareDropdown(event, 'share-dropdown-cat-${item.id}')" class="w-7 h-7 rounded-full bg-butterMuted hover:bg-forestSoft text-forestGreen border border-butterBorder shadow-sm flex items-center justify-center transition" title="Share Option">
@@ -1390,22 +1148,14 @@
           </div>
 
           <div class="pt-3 border-t border-butterBorder space-y-2">
-            <div class="flex items-center justify-between">
-              <div>
-                <div class="flex items-baseline gap-1.5">
-                  <span class="text-base font-black text-forestGreen">${item.price}</span>
-                  ${item.originalPrice ? `<span class="text-xs text-forestBody/60 line-through font-medium">${item.originalPrice}</span>` : ''}
-                </div>
-                ${item.boughtCount ? `
-                  <span class="text-[10px] font-bold text-hotPinkText flex items-center gap-1">
-                    <i class="fa-solid fa-bolt text-[9px]"></i> ${item.boughtCount} bought past month
-                  </span>
-                ` : ''}
-              </div>
+            <div class="flex items-center justify-between gap-2">
+              <button onclick="openProductPreview(${item.id})" class="text-xs font-bold text-forestGreen hover:text-hotPinkText underline decoration-forestGreen/30 underline-offset-2 transition">
+                Quick Details
+              </button>
 
-              <a href="${item.link}${item.link.includes('?') ? '&' : '?'}tag=techfinds1405-20" target="_blank" rel="noopener noreferrer" 
+              <a href="${item.link}${item.link.includes('?') ? '&' : '?'}tag=techfinds1405-20" target="_blank" rel="nofollow sponsored noopener noreferrer" 
                  class="bg-hotPink hover:bg-hotPinkHover text-forestDark px-4 py-2.5 rounded-full text-xs font-black transition flex items-center gap-1.5 shadow-md shadow-hotPink/20 shrink-0">
-                View on Amazon <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                Check Price on Amazon <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
               </a>
             </div>
           </div>
@@ -1413,37 +1163,26 @@
       `).join('');
     }
 
-    // RENDER PRODUK BESTSELLER (30% FOREST GREEN + BUTTER CREAM + 10% HOT PINK)
-    function renderBestsellers() {
-      const grid = document.getElementById('bestseller-grid');
+    // RENDER CURATOR'S TOP PICKS (30% FOREST GREEN + BUTTER CREAM + 10% HOT PINK)
+    function renderTopPicks() {
+      const grid = document.getElementById('top-picks-grid');
       if (!grid) return;
 
-      const bestsellerItems = products.filter(p => 
-        p.isBestseller || 
-        p.badges.some(b => b.label.toLowerCase().includes('best seller') || b.label.toLowerCase().includes('bestseller'))
-      );
-
-      bestsellerItems.sort((a, b) => {
-        const numA = parseInt((a.boughtCount || '0').replace(/[^0-9]/g, '')) || 0;
-        const numB = parseInt((b.boughtCount || '0').replace(/[^0-9]/g, '')) || 0;
-        return numB - numA;
-      });
-
-      const topPicks = bestsellerItems.slice(0, 5);
+      const topPicks = products.filter(p => p.isTopPick).slice(0, 5);
 
       if (!topPicks || topPicks.length === 0) {
-        grid.innerHTML = `<p class="text-xs text-butterCream/70 col-span-full">No bestseller items available.</p>`;
+        grid.innerHTML = `<p class="text-xs text-butterCream/70 col-span-full">No top picks available.</p>`;
         return;
       }
 
       grid.innerHTML = topPicks.map(item => `
         <div class="bg-forestDark/80 rounded-2xl p-3.5 border border-butterCream/15 hover:border-hotPink transition flex flex-col justify-between shadow-md group relative">
           <div>
-            <!-- FOTO PRODUK BESTSELLER (BUTTER CREAM BOX DI DALAM FOREST GREEN) -->
+            <!-- FOTO PRODUK TOP PICK -->
             <div onclick="openProductPreview(${item.id})" class="relative w-full h-36 rounded-xl bg-butterCream flex items-center justify-center p-2 mb-2.5 border border-butterBorder cursor-pointer">
               <img src="${item.image}" alt="${item.title.replace(/"/g, '&quot;')}" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
               <span class="absolute top-1.5 left-1.5 bg-hotPink text-forestDark px-2 py-0.5 rounded-md text-[9px] font-black shadow-sm">
-                🔥 Best Seller
+                🔥 Top Pick
               </span>
             </div>
 
@@ -1463,21 +1202,13 @@
               </div>
             </div>
 
-            <h4 onclick="openProductPreview(${item.id})" class="font-bold text-xs text-butterCream line-clamp-2 leading-snug mb-1 hover:text-hotPink transition cursor-pointer" title="${item.title.replace(/"/g, '&quot;')}">${item.title}</h4>
-            <div class="text-[10px] text-amber-400 font-bold mb-2">★ ${item.rating} <span class="text-butterCream/70 font-normal">(${item.reviewCount || '1K+'})</span></div>
+            <h4 onclick="openProductPreview(${item.id})" class="font-bold text-xs text-butterCream line-clamp-2 leading-snug mb-2 hover:text-hotPink transition cursor-pointer" title="${item.title.replace(/"/g, '&quot;')}">${item.title}</h4>
           </div>
 
           <div class="pt-2 border-t border-butterCream/15">
-            <div class="flex items-baseline justify-between mb-2">
-              <div class="flex items-baseline gap-1">
-                <span class="text-xs font-black text-butterCream">${item.price}</span>
-                ${item.originalPrice ? `<span class="text-[10px] text-butterCream/60 line-through">${item.originalPrice}</span>` : ''}
-              </div>
-              ${item.boughtCount ? `<span class="text-[9px] text-hotPink font-bold">⚡ ${item.boughtCount}</span>` : ''}
-            </div>
-            <a href="${item.link}${item.link.includes('?') ? '&' : '?'}tag=techfinds1405-20" target="_blank" rel="noopener noreferrer" 
+            <a href="${item.link}${item.link.includes('?') ? '&' : '?'}tag=techfinds1405-20" target="_blank" rel="nofollow sponsored noopener noreferrer" 
                class="w-full bg-hotPink hover:bg-hotPinkHover text-forestDark py-2 rounded-xl text-[11px] font-black transition flex items-center justify-center gap-1 shadow-sm">
-              View on Amazon <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+              Check Price on Amazon <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
             </a>
           </div>
         </div>
@@ -1521,7 +1252,10 @@
         <div class="prose prose-sm max-w-none text-forestBody mb-8">${post.content}</div>
 
         <div class="border-t border-butterBorder pt-6">
-          <h3 class="font-extrabold text-lg text-forestGreen mb-4">Featured Amazon Products in This Article</h3>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <h3 class="font-extrabold text-lg text-forestGreen">Featured Products in This Article</h3>
+            <span class="text-[11px] font-semibold text-forestBody">#ad &bull; Paid Amazon Associate Links</span>
+          </div>
           <div class="space-y-4">
             ${featuredItems.map(item => `
               <div class="bg-butterCream p-4 rounded-2xl border border-butterBorder flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -1529,15 +1263,11 @@
                   <img src="${item.image}" class="w-16 h-16 object-contain rounded-xl bg-butterLight p-1 border border-butterBorder">
                   <div>
                     <h4 class="font-bold text-xs text-forestGreen line-clamp-1 hover:text-hotPinkText transition">${item.title}</h4>
-                    <div class="flex items-baseline gap-1.5">
-                      <span class="text-xs font-black text-forestGreen">${item.price}</span>
-                      ${item.originalPrice ? `<span class="text-[10px] text-forestBody/60 line-through">${item.originalPrice}</span>` : ''}
-                    </div>
-                    <span class="text-xs text-amber-500 font-bold">&star; <span class="text-forestGreen">${item.rating}</span> (${item.reviewCount})</span>
+                    <span class="text-[11px] text-forestBody">${item.categoryLabel}</span>
                   </div>
                 </div>
-                <a href="${item.link}?tag=techfinds1405-20" target="_blank" class="bg-hotPink hover:bg-hotPinkHover text-forestDark px-4 py-2 rounded-full text-xs font-black shrink-0 shadow-sm">
-                  View on Amazon &rarr;
+                <a href="${item.link}?tag=techfinds1405-20" target="_blank" rel="nofollow sponsored noopener noreferrer" class="bg-hotPink hover:bg-hotPinkHover text-forestDark px-4 py-2 rounded-full text-xs font-black shrink-0 shadow-sm">
+                  Check Price on Amazon &rarr;
                 </a>
               </div>
             `).join('')}
@@ -1590,21 +1320,18 @@
       }
     }
 
-    function applyFilters() {
+    function getFilteredProducts() {
       const searchTop = document.getElementById('searchInput')?.value.toLowerCase() || '';
       const searchCat = document.getElementById('searchInputCatalog')?.value.toLowerCase() || '';
       const search = searchTop || searchCat;
-      const maxPrice = parseFloat(document.getElementById('priceRange')?.value || 300);
 
       let filtered = [...products];
 
       if (currentCategory === 'under50') {
-        filtered = filtered.filter(p => p.rawPrice < 50);
+        filtered = filtered.filter(p => p.isUnder50);
       } else if (currentCategory !== 'all') {
         filtered = filtered.filter(p => p.category === currentCategory);
       }
-
-      filtered = filtered.filter(p => p.rawPrice <= maxPrice);
 
       if (search) {
         filtered = filtered.filter(p => 
@@ -1614,115 +1341,31 @@
         );
       }
 
+      return filtered;
+    }
+
+    function applyFilters() {
+      const filtered = getFilteredProducts();
+
       const counterBadge = document.getElementById('gadgetCounterBadge');
       if (counterBadge) {
-        counterBadge.innerText = `Showing ${filtered.length} verified gadget${filtered.length !== 1 ? 's' : ''}`;
+        counterBadge.innerText = `Showing ${filtered.length} curated gadget${filtered.length !== 1 ? 's' : ''}`;
       }
 
-      renderProducts(filtered);
+      sortProducts();
     }
 
     function sortProducts() {
       const sortVal = document.getElementById('sortSelect')?.value;
-      const searchTop = document.getElementById('searchInput')?.value.toLowerCase() || '';
-      const searchCat = document.getElementById('searchInputCatalog')?.value.toLowerCase() || '';
-      const search = searchTop || searchCat;
-      const maxPrice = parseFloat(document.getElementById('priceRange')?.value || 300);
+      let filtered = getFilteredProducts();
 
-      let filtered = [...products];
-
-      if (currentCategory === 'under50') {
-        filtered = filtered.filter(p => p.rawPrice < 50);
-      } else if (currentCategory !== 'all') {
-        filtered = filtered.filter(p => p.category === currentCategory);
-      }
-
-      filtered = filtered.filter(p => p.rawPrice <= maxPrice);
-
-      if (search) {
-        filtered = filtered.filter(p => 
-          p.title.toLowerCase().includes(search) || 
-          p.desc.toLowerCase().includes(search) ||
-          (p.features && p.features.some(f => f.toLowerCase().includes(search)))
-        );
-      }
-
-      if (sortVal === 'price-low') {
-        filtered.sort((a, b) => a.rawPrice - b.rawPrice);
-      } else if (sortVal === 'price-high') {
-        filtered.sort((a, b) => b.rawPrice - a.rawPrice);
-      } else if (sortVal === 'rating') {
-        filtered.sort((a, b) => parseFloat(b.rating) - parseFloat(a.rating));
+      if (sortVal === 'name-asc') {
+        filtered.sort((a, b) => a.title.localeCompare(b.title));
+      } else if (sortVal === 'name-desc') {
+        filtered.sort((a, b) => b.title.localeCompare(a.title));
       }
 
       renderProducts(filtered);
-    }
-
-    function handleCMSAdd(event) {
-      event.preventDefault();
-      if (!isCmsAuthenticated) {
-        alert("❌ Akses ditolak. Silakan login CMS terlebih dahulu.");
-        return;
-      }
-
-      const type = document.getElementById('cmsType').value;
-      const title = document.getElementById('cmsTitle').value;
-      const category = document.getElementById('cmsCategory').value;
-      const price = document.getElementById('cmsPrice').value || "$19.99";
-      const origPrice = document.getElementById('cmsOriginalPrice').value || "";
-      const rawPrice = parseFloat(price.replace('$', '')) || 19.99;
-      const rating = document.getElementById('cmsRating').value || "4.6";
-      const reviewCount = document.getElementById('cmsReviewCount').value || "1,200";
-      const rawFeatures = document.getElementById('cmsFeatures').value || "Tested Gear, Hot Pick";
-      const features = rawFeatures.split(',').map(f => f.trim());
-      const image = document.getElementById('cmsImage').value;
-      const link = document.getElementById('cmsLink').value;
-
-      if (type === 'product') {
-        const newProd = {
-          id: products.length + 1,
-          title: title,
-          category: category,
-          categoryLabel: category === 'desk' ? 'Aesthetic Desk Setup' : category === 'smart' ? 'Smart Home' : category === 'creator' ? 'Creator Gear' : 'Budget Pick',
-          rawPrice: rawPrice,
-          price: price.startsWith('$') ? price : `$${price}`,
-          originalPrice: origPrice ? (origPrice.startsWith('$') ? origPrice : `$${origPrice}`) : null,
-          desc: "Newly added technology product recommendation.",
-          badges: [{ label: "✨ New Pick", color: "bg-hotPink text-forestDark border-hotPink font-black" }],
-          image: image,
-          link: link,
-          rating: rating,
-          reviewCount: reviewCount,
-          boughtCount: "1,000+",
-          features: features,
-          whyWeLoveIt: [
-            "Handpicked by curator for durability and aesthetic design",
-            "High customer satisfaction score on Amazon",
-            "Great value proposition within its category"
-          ],
-          isBestseller: true
-        };
-        products.unshift(newProd);
-        applyFilters();
-        renderBestsellers();
-        alert('✅ New Amazon product card with full specs published successfully!');
-      } else {
-        const newBlog = {
-          id: blogPosts.length + 1,
-          title: title,
-          metaDesc: title + " - Check out the latest Amazon deals.",
-          category: "Featured Roundup",
-          date: "Just Now",
-          image: image,
-          featuredProductIds: [1, 2],
-          content: `<p class="text-sm text-forestBody leading-relaxed mb-4">${title} brings a new level of efficiency to your modern desk setup.</p>`
-        };
-        blogPosts.unshift(newBlog);
-        renderBlogs();
-        alert('✅ New blog article published to Pinterest landing!');
-      }
-
-      closeModal('cmsModal');
     }
 
     function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
@@ -1731,7 +1374,7 @@
     document.getElementById('searchInput')?.addEventListener('input', applyFilters);
     document.addEventListener('DOMContentLoaded', () => {
       renderProducts(products);
-      renderBestsellers();
+      renderTopPicks();
       renderBlogs();
       checkUrlForProductDeepLink();
     });
