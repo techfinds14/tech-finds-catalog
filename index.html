@@ -76,7 +76,7 @@
       <div class="flex items-center gap-2">
         <div class="relative hidden sm:block w-48 lg:w-60">
           <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-forestBody/60 text-xs"></i>
-          <input type="text" id="searchInput" placeholder="Search 21+ gadgets..." 
+          <input type="text" id="searchInput" placeholder="Search 22+ gadgets..." 
                  class="w-full bg-butterLight border border-butterBorder rounded-full pl-9 pr-4 py-2 text-xs text-forestGreen placeholder-forestBody/50 focus:outline-none focus:ring-2 focus:ring-hotPink/50 shadow-sm transition">
         </div>
 
@@ -248,7 +248,7 @@
               <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-butterMuted mb-4 border border-butterBorder flex items-center justify-center p-3">
                 <img src="./levoit-air-purifiers.jpg" alt="Smart Home & Office Gadgets" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
                 <div class="absolute top-3 left-3 bg-butterLight/95 backdrop-blur-md px-3 py-1 rounded-xl border border-butterBorder text-xs font-bold text-forestGreen flex items-center gap-1.5 shadow-sm">
-                  <i class="fa-solid fa-house-signal text-hotPinkText"></i> 5 Products
+                  <i class="fa-solid fa-house-signal text-hotPinkText"></i> 6 Products
                 </div>
               </div>
               <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Smart Home & Office Gadgets</h3>
@@ -331,15 +331,15 @@
           <!-- LENCANA JUMLAH CURATED GADGETS -->
           <div class="inline-flex self-start">
             <div class="bg-butterLight border border-butterBorder px-4 py-2 rounded-2xl shadow-sm text-xs font-bold text-forestGreen">
-              <span id="gadgetCounterBadge">Showing 21 curated gadgets</span>
+              <span id="gadgetCounterBadge">Showing 22 curated gadgets</span>
             </div>
           </div>
 
           <!-- Category Filter Tabs -->
           <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar" id="categoryTabs">
-            <button onclick="filterCategory('all')" id="tab-all" class="cat-tab bg-hotPink text-forestDark font-black px-4 py-2 rounded-full text-xs shrink-0 shadow-sm">All (21)</button>
+            <button onclick="filterCategory('all')" id="tab-all" class="cat-tab bg-hotPink text-forestDark font-black px-4 py-2 rounded-full text-xs shrink-0 shadow-sm">All (22)</button>
             <button onclick="filterCategory('desk')" id="tab-desk" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Desk Setup (6)</button>
-            <button onclick="filterCategory('smart')" id="tab-smart" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Smart Home (5)</button>
+            <button onclick="filterCategory('smart')" id="tab-smart" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Smart Home (6)</button>
             <button onclick="filterCategory('creator')" id="tab-creator" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Creator Gear (5)</button>
             <button onclick="filterCategory('under50')" id="tab-under50" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Budget Guide (12)</button>
           </div>
@@ -806,6 +806,26 @@
           "Compact minimalist aesthetic fits smoothly on any desk or shelf"
         ],
         isTopPick: true
+      },
+      {
+        id: 22,
+        title: "LEVOIT Smart Air Purifier for Home Large Room up to 1875 Ft² Vital 200S-P",
+        category: "smart",
+        categoryLabel: "Smart Home & Office",
+        isUnder50: false,
+        desc: "Smart large-room HEPA air purifier covering up to 1,875 sq ft with U-shaped pet hair intake, air quality monitor, and 27dB sleep mode.",
+        badges: [
+          { label: "✨ Curator Favorite", color: "bg-forestGreen text-butterCream border-forestGreen" }
+        ],
+        image: "./levoit-vital-200s-air-purifier.jpg",
+        link: "https://link.amazon/B08Cwq9sM",
+        features: ["Up to 1875 Sq Ft", "HEPA & Pet Hair Filter", "Smart App & 27dB Sleep"],
+        whyWeLoveIt: [
+          "Wide U-shaped air inlet captures airborne pet hair and dander efficiently",
+          "Built-in air quality sensor auto-adjusts fan speed in real time",
+          "Whisper-quiet 27dB sleep mode keeps large rooms fresh overnight"
+        ],
+        isTopPick: false
       },
 
       // Kategori 3: Creator & Vlogging Gear
