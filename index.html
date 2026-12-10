@@ -76,7 +76,7 @@
       <div class="flex items-center gap-2">
         <div class="relative hidden sm:block w-48 lg:w-60">
           <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-forestBody/60 text-xs"></i>
-          <input type="text" id="searchInput" placeholder="Search 22+ gadgets..." 
+          <input type="text" id="searchInput" placeholder="Search 24+ gadgets..." 
                  class="w-full bg-butterLight border border-butterBorder rounded-full pl-9 pr-4 py-2 text-xs text-forestGreen placeholder-forestBody/50 focus:outline-none focus:ring-2 focus:ring-hotPink/50 shadow-sm transition">
         </div>
 
@@ -266,7 +266,7 @@
               <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-butterMuted mb-4 border border-butterBorder flex items-center justify-center p-3">
                 <img src="./hollyland-lark-m2.jpg" alt="Creator & Vlogging Gear" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
                 <div class="absolute top-3 left-3 bg-butterLight/95 backdrop-blur-md px-3 py-1 rounded-xl border border-butterBorder text-xs font-bold text-forestGreen flex items-center gap-1.5 shadow-sm">
-                  <i class="fa-solid fa-video text-hotPinkText"></i> 5 Products
+                  <i class="fa-solid fa-video text-hotPinkText"></i> 6 Products
                 </div>
               </div>
               <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Creator & Vlogging Gear</h3>
@@ -284,7 +284,7 @@
               <div class="relative w-full h-48 rounded-2xl overflow-hidden bg-butterMuted mb-4 border border-butterBorder flex items-center justify-center p-3">
                 <img src="./coffee-mug-warmer.jpg" alt="Budget-Friendly Tech Finds" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
                 <div class="absolute top-3 left-3 bg-butterLight/95 backdrop-blur-md px-3 py-1 rounded-xl border border-butterBorder text-xs font-bold text-forestGreen flex items-center gap-1.5 shadow-sm">
-                  <i class="fa-solid fa-bolt text-hotPinkText"></i> 12 Products
+                  <i class="fa-solid fa-bolt text-hotPinkText"></i> 13 Products
                 </div>
               </div>
               <h3 class="font-extrabold text-lg text-forestGreen mb-2 group-hover:text-hotPinkText transition">Budget-Friendly Tech Finds</h3>
@@ -331,17 +331,17 @@
           <!-- LENCANA JUMLAH CURATED GADGETS -->
           <div class="inline-flex self-start">
             <div class="bg-butterLight border border-butterBorder px-4 py-2 rounded-2xl shadow-sm text-xs font-bold text-forestGreen">
-              <span id="gadgetCounterBadge">Showing 22 curated gadgets</span>
+              <span id="gadgetCounterBadge">Showing 24 curated gadgets</span>
             </div>
           </div>
 
           <!-- Category Filter Tabs -->
           <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar" id="categoryTabs">
-            <button onclick="filterCategory('all')" id="tab-all" class="cat-tab bg-hotPink text-forestDark font-black px-4 py-2 rounded-full text-xs shrink-0 shadow-sm">All (22)</button>
+            <button onclick="filterCategory('all')" id="tab-all" class="cat-tab bg-hotPink text-forestDark font-black px-4 py-2 rounded-full text-xs shrink-0 shadow-sm">All (24)</button>
             <button onclick="filterCategory('desk')" id="tab-desk" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Desk Setup (6)</button>
             <button onclick="filterCategory('smart')" id="tab-smart" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Smart Home (6)</button>
-            <button onclick="filterCategory('creator')" id="tab-creator" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Creator Gear (5)</button>
-            <button onclick="filterCategory('under50')" id="tab-under50" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Budget Guide (12)</button>
+            <button onclick="filterCategory('creator')" id="tab-creator" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Creator Gear (6)</button>
+            <button onclick="filterCategory('under50')" id="tab-under50" class="cat-tab bg-butterLight text-forestBody hover:text-forestGreen border border-butterBorder px-4 py-2 rounded-full text-xs font-semibold shrink-0">Budget Guide (13)</button>
           </div>
 
           <!-- SEARCH & SORT DROPDOWN (TANPA PRICE SLIDER STATIS) -->
@@ -930,6 +930,26 @@
         ],
         isTopPick: false
       },
+      {
+        id: 23,
+        title: "DJI Osmo Action 4 Essential Combo, Waterproof Action Camera Vlogging Camera",
+        category: "creator",
+        categoryLabel: "Creator & Vlogging",
+        isUnder50: false,
+        desc: "Rugged waterproof 4K/120fps action camera with a 1/1.3-inch low-light sensor, dual touchscreens, and magnetic quick-release mounting combo.",
+        badges: [
+          { label: "✨ Curator Favorite", color: "bg-forestGreen text-butterCream border-forestGreen" }
+        ],
+        image: "./dji-osmo-action-4.jpg",
+        link: "https://link.amazon/B0fAtilnY",
+        features: ["1/1.3-Inch Sensor", "4K/120fps & Waterproof", "Magnetic Quick-Release"],
+        whyWeLoveIt: [
+          "Large 1/1.3-inch sensor captures crisp, low-grain 4K footage even in dim lighting",
+          "Magnetic quick-release mount lets you switch between horizontal and vertical angles in seconds",
+          "Waterproof rugged body and long-lasting battery handle outdoor vlogging effortlessly"
+        ],
+        isTopPick: false
+      },
 
       // Kategori 4: Budget-Friendly Tech Finds
       {
@@ -1032,6 +1052,26 @@
           "Easy open-and-close latch design for adding or removing cords",
           "Sturdy sticky backing holds securely under desk surfaces",
           "Eliminates cable clutter for clean aesthetic desktop setups"
+        ],
+        isTopPick: false
+      },
+      {
+        id: 24,
+        title: "JBL Go 3 - Portable Mini Bluetooth Speaker, big audio and punchy bass, IP67 waterproof and dustproof, 5 hours of playtime, speaker for home, outdoor and travel (Red)",
+        category: "under50",
+        categoryLabel: "Budget-Friendly Tech",
+        isUnder50: true,
+        desc: "Ultra-compact pocket-sized wireless Bluetooth speaker with punchy bass, IP67 waterproof durability, and an integrated carry loop.",
+        badges: [
+          { label: "⚡ Budget Pick", color: "bg-hotPinkSoft text-forestGreen border-hotPink/30" }
+        ],
+        image: "./jbl-go-3-red.jpg",
+        link: "https://link.amazon/B017X888M",
+        features: ["IP67 Waterproof", "5-Hour Playtime", "Ultra-Compact Loop"],
+        whyWeLoveIt: [
+          "Delivers surprisingly rich audio and punchy bass from a palm-sized body",
+          "IP67 waterproof and dustproof build handles desk spills, pool days, or travel",
+          "Integrated woven carry loop clips easily onto bags for portable listening"
         ],
         isTopPick: false
       }
