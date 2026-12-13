@@ -49,7 +49,9 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
-    /* ANIMATED PARTICLE-MORPHING THEME SWITCH (ALL DEVICES) */
+    /* =========================================================================
+       1. ANIMATED PARTICLE-MORPHING THEME SWITCH (ALL DEVICES)
+       ========================================================================= */
     .theme-switch-btn {
       position: relative;
       width: 64px;
@@ -79,7 +81,6 @@
       width: 26px;
       height: 26px;
       border-radius: 8px;
-      /* Default Light Mode: Thumb di kanan dengan pendaran hangat keemasan */
       transform: translateX(30px);
       background: linear-gradient(135deg, #FFFFFF 0%, #FFF6E5 100%);
       box-shadow:
@@ -89,7 +90,6 @@
     }
 
     html.dark .theme-switch-thumb {
-      /* Dark Mode: Thumb meluncur ke kiri dengan pendaran biru-putih sejuk */
       transform: translateX(0px);
       background: linear-gradient(135deg, #1E2923 0%, #101814 100%);
       box-shadow:
@@ -99,6 +99,92 @@
 
     .theme-switch-btn:active .theme-switch-thumb {
       scale: 0.93;
+    }
+
+    /* =========================================================================
+       2. 3D PRODUCT FLIP ENGINE (TACTILE DEPTH, EDGE THICKNESS & SPECULAR SHEEN)
+       ========================================================================= */
+    .flip-scene {
+      perspective: 1200px;
+      transform-style: preserve-3d;
+    }
+
+    .flip-card-3d {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      --tilt-x: 0deg;
+      --tilt-y: 0deg;
+      --flip-y: 0deg;
+      transform: rotateX(var(--tilt-x)) rotateY(calc(var(--flip-y) + var(--tilt-y)));
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .flip-card-3d.is-tilting {
+      transition: transform 0.14s ease-out;
+    }
+
+    .flip-card-3d.is-flipped {
+      --flip-y: 180deg;
+    }
+
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 1rem;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      overflow: hidden;
+    }
+
+    .flip-face-front {
+      transform: translateZ(5px);
+      box-shadow: 0 8px 20px -6px rgba(17, 42, 30, 0.14);
+    }
+
+    /* Lapisan ketebalan fisik 3D di tengah saat kartu berputar */
+    .flip-edge-depth {
+      position: absolute;
+      inset: 1px;
+      border-radius: 1rem;
+      background: linear-gradient(135deg, #D5C9B4 0%, #B8AA92 50%, #D5C9B4 100%);
+      transform: translateZ(0px);
+      pointer-events: none;
+    }
+
+    html.dark .flip-edge-depth {
+      background: linear-gradient(135deg, #243D31 0%, #14241C 50%, #243D31 100%);
+    }
+
+    .flip-face-back {
+      transform: rotateY(180deg) translateZ(5px);
+      box-shadow: 0 10px 24px -6px rgba(17, 42, 30, 0.22);
+    }
+
+    /* Pantulan cahaya halus saat permukaan berputar */
+    .flip-sheen {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        115deg,
+        rgba(255, 255, 255, 0) 20%,
+        rgba(255, 255, 255, 0.38) 50%,
+        rgba(255, 255, 255, 0) 80%
+      );
+      opacity: 0;
+      transform: translateX(-60%);
+      transition: opacity 0.45s ease, transform 0.75s ease;
+      pointer-events: none;
+    }
+
+    .flip-scene:hover .flip-sheen,
+    .flip-card-3d.is-flipped .flip-sheen {
+      opacity: 1;
+      transform: translateX(60%);
     }
   </style>
 </head>
@@ -391,7 +477,7 @@
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
               <h2 class="text-2xl font-extrabold text-forestGreen dark:text-butterCream tracking-tight">Featured Products Catalog</h2>
-              <p class="text-xs text-forestBody dark:text-[#B4C6BC]">Filter by category or search specs to inspect product highlights and check live pricing on Amazon.</p>
+              <p class="text-xs text-forestBody dark:text-[#B4C6BC]">Tap <span class="font-bold text-forestGreen dark:text-butterCream">3D Flip</span> on any product card to rotate it and read its back spec label.</p>
             </div>
           </div>
 
@@ -411,7 +497,7 @@
             <button onclick="filterCategory('under50')" id="tab-under50" class="cat-tab bg-butterLight dark:bg-[#13221B] text-forestBody dark:text-[#B8C9BF] hover:text-forestGreen dark:hover:text-butterCream border border-butterBorder dark:border-[#233B30] px-4 py-2 rounded-full text-xs font-semibold shrink-0">Budget Guide (13)</button>
           </div>
 
-          <!-- SEARCH & SORT DROPDOWN (TANPA PRICE SLIDER STATIS) -->
+          <!-- SEARCH & SORT DROPDOWN -->
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-butterLight dark:bg-[#13221B] p-3 rounded-2xl border border-butterBorder dark:border-[#233B30] shadow-sm">
             <div class="relative flex-1">
               <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-forestBody/60 dark:text-[#8CA396] text-xs"></i>
@@ -453,16 +539,50 @@
 
   </div>
 
-  <!-- MODAL: PRODUCT PREVIEW POPUP -->
+  <!-- MODAL: PRODUCT PREVIEW POPUP WITH INTERACTIVE 3D PRODUCT FLIP -->
   <div id="productPreviewModal" class="fixed inset-0 bg-forestDark/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
     <div class="bg-butterLight dark:bg-[#122019] rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-5 sm:p-6 border border-butterBorder dark:border-[#253E32] shadow-2xl relative space-y-4">
       
-      <!-- Container Foto Produk + Tombol Close (X) di Ujung Atas Gambar -->
-      <div class="relative w-full h-64 sm:h-72 rounded-2xl bg-butterCream dark:bg-[#F2ECE1] border border-butterBorder dark:border-[#2A4538] flex items-center justify-center p-4">
-        <button onclick="closeModal('productPreviewModal')" class="absolute top-3 right-3 bg-forestGreen/85 hover:bg-hotPink text-butterCream hover:text-forestDark w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold transition z-10" title="Close Preview">
+      <!-- 3D PRODUCT FLIP CONTAINER DI MODAL -->
+      <div class="flip-scene relative w-full h-64 sm:h-72 select-none">
+        <!-- Tombol Close (X) di Pojok Kanan Atas -->
+        <button onclick="closeModal('productPreviewModal')" class="absolute top-3 right-3 bg-forestGreen/90 hover:bg-hotPink text-butterCream hover:text-forestDark w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold transition z-30 shadow-md" title="Close Preview">
           &times;
         </button>
-        <img id="modalProductImg" src="" alt="Product Preview" class="max-h-full max-w-full object-contain">
+
+        <!-- Tombol 3D Flip di Pojok Kanan Bawah -->
+        <button type="button" onclick="toggleModalProductFlip(event)" id="modalFlipTriggerBtn" class="absolute bottom-3 right-3 bg-forestGreen/90 hover:bg-hotPink text-butterCream hover:text-forestDark px-3 py-1.5 rounded-full text-[11px] font-extrabold flex items-center gap-1.5 transition z-30 shadow-md">
+          <i class="fa-solid fa-rotate"></i> <span id="modalFlipBtnLabel">Read Back Label</span>
+        </button>
+
+        <div id="modalFlipCard3d" onclick="toggleModalProductFlip(event)" class="flip-card-3d cursor-pointer">
+          <div class="flip-edge-depth"></div>
+
+          <!-- FRONT FACE (GAMBAR PRODUK) -->
+          <div class="flip-face flip-face-front bg-butterCream dark:bg-[#F2ECE1] border border-butterBorder dark:border-[#2A4538] flex items-center justify-center p-4">
+            <img id="modalProductImg" src="" alt="Product Preview" class="max-h-full max-w-full object-contain">
+            <span class="absolute top-3 left-3 bg-butterLight/90 text-forestGreen border border-butterBorder px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider shadow-sm">
+              Front View
+            </span>
+            <div class="flip-sheen"></div>
+          </div>
+
+          <!-- BACK FACE (SPEC & EDITORIAL BACK LABEL) -->
+          <div class="flip-face flip-face-back bg-butterCream dark:bg-[#162920] border border-butterBorder dark:border-[#2B493B] p-5 flex flex-col justify-between text-left">
+            <div class="space-y-2.5 overflow-y-auto pr-1">
+              <div class="flex items-center justify-between border-b border-butterBorder dark:border-[#284436] pb-2">
+                <span class="text-[10px] font-black uppercase tracking-widest text-hotPinkText dark:text-[#FF6EB8]">SPECIFICATION LABEL</span>
+                <span class="text-[10px] font-bold text-forestBody dark:text-[#9AB3A5]">Curated Edition</span>
+              </div>
+              <p class="text-[11px] font-extrabold text-forestGreen dark:text-butterCream uppercase tracking-wide">What's Inside & Highlights:</p>
+              <div id="modalBackLabelSpecs" class="space-y-1.5 text-[11px] text-forestBody dark:text-[#D5E2DA] leading-snug"></div>
+            </div>
+            <div class="pt-2 border-t border-butterBorder dark:border-[#284436] flex items-center justify-between text-[10px] font-semibold text-forestBody/80 dark:text-[#8CA396]">
+              <span>Tech Finds & Essentials</span>
+              <span>Tap to flip front</span>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- Kategori Produk & Label Kurasi -->
@@ -596,7 +716,7 @@
   <!-- JAVASCRIPT DATABASE & INTERACTIVE LOGIC -->
   <script>
     // =========================================================================
-    // PARTICLE-MORPHING PIXEL SUN / MOON THEME SWITCH ENGINE (ALL DEVICES)
+    // 1. PARTICLE-MORPHING PIXEL SUN / MOON THEME SWITCH ENGINE (ALL DEVICES)
     // =========================================================================
     (function initParticleThemeSwitch() {
       const canvas = document.getElementById('themeParticleCanvas');
@@ -610,7 +730,6 @@
       canvas.height = SIZE * dpr;
       ctx.scale(dpr, dpr);
 
-      // 13x13 Pixel Art Grids (Matching Pixel Sun & Pixel Crescent Moon + Stars)
       const SUN_GRID = [
         "......#......",
         "..#.......#..",
@@ -673,7 +792,7 @@
       });
 
       let isDark = document.documentElement.classList.contains('dark');
-      let progress = isDark ? 1 : 0; // 0 = Sun (Light), 1 = Moon (Dark)
+      let progress = isDark ? 1 : 0;
       let animFrame = null;
 
       function updateAria() {
@@ -682,11 +801,8 @@
 
       function drawParticles(t) {
         ctx.clearRect(0, 0, SIZE, SIZE);
-
-        // Scatter intensity peaks at t = 0.5 during transition
         const scatter = Math.sin(t * Math.PI);
 
-        // Color interpolation: Dark Forest (#1D4230) in Light Mode -> Crisp White (#F8FAFC) in Dark Mode
         const r = Math.round(29 + (248 - 29) * t);
         const g = Math.round(66 + (250 - 66) * t);
         const b = Math.round(48 + (252 - 48) * t);
@@ -707,7 +823,6 @@
 
       function animateTo(targetDark) {
         if (animFrame) cancelAnimationFrame(animFrame);
-        // Re-randomize particle burst scatter on every toggle
         particles.forEach(p => {
           p.bx = 11 + (Math.random() - 0.5) * 19;
           p.by = 11 + (Math.random() - 0.5) * 19;
@@ -721,7 +836,6 @@
         function step(now) {
           const elapsed = now - startTime;
           const raw = Math.min(elapsed / duration, 1);
-          // Smooth easeInOutCubic
           const eased = raw < 0.5
             ? 4 * raw * raw * raw
             : 1 - Math.pow(-2 * raw + 2, 3) / 2;
@@ -753,7 +867,66 @@
     })();
 
     // =========================================================================
-    // SHARE & PRODUCT DEEP-LINK LOGIC
+    // 2. 3D PRODUCT FLIP & TACTILE HOVER TILT ENGINE (ALL DEVICES)
+    // =========================================================================
+    const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+    function toggleCardFlip(event, id) {
+      if (event) event.stopPropagation();
+      const card = document.getElementById(`flip-card-${id}`);
+      const label = document.getElementById(`flip-btn-label-${id}`);
+      if (!card) return;
+
+      card.classList.remove('is-tilting');
+      card.style.setProperty('--tilt-x', '0deg');
+      card.style.setProperty('--tilt-y', '0deg');
+
+      const isFlipped = card.classList.toggle('is-flipped');
+      if (label) {
+        label.innerText = isFlipped ? 'Front' : '3D Flip';
+      }
+    }
+
+    function toggleModalProductFlip(event) {
+      if (event) event.stopPropagation();
+      const card = document.getElementById('modalFlipCard3d');
+      const label = document.getElementById('modalFlipBtnLabel');
+      if (!card) return;
+
+      const isFlipped = card.classList.toggle('is-flipped');
+      if (label) {
+        label.innerText = isFlipped ? 'Front View' : 'Read Back Label';
+      }
+    }
+
+    function handle3DTiltMove(event, id) {
+      if (!isFinePointer) return;
+      const scene = event.currentTarget;
+      const card = document.getElementById(`flip-card-${id}`);
+      if (!card) return;
+
+      const rect = scene.getBoundingClientRect();
+      const relX = (event.clientX - rect.left) / rect.width - 0.5;
+      const relY = (event.clientY - rect.top) / rect.height - 0.5;
+
+      const tiltX = (-relY * 10).toFixed(2);
+      const tiltY = (relX * 14).toFixed(2);
+
+      card.classList.add('is-tilting');
+      card.style.setProperty('--tilt-x', `${tiltX}deg`);
+      card.style.setProperty('--tilt-y', `${tiltY}deg`);
+    }
+
+    function handle3DTiltLeave(id) {
+      const card = document.getElementById(`flip-card-${id}`);
+      if (!card) return;
+      card.classList.remove('is-tilting');
+      card.style.setProperty('--tilt-x', '0deg');
+      card.style.setProperty('--tilt-y', '0deg');
+    }
+
+    // =========================================================================
+    // 3. SHARE & PRODUCT DEEP-LINK LOGIC
     // =========================================================================
     function toggleShareDropdown(event, dropdownId) {
       event.stopPropagation();
@@ -1352,16 +1525,34 @@
       const item = products.find(p => p.id === id);
       if (!item) return;
 
+      // Reset 3D flip state pada modal setiap kali produk baru dibuka
+      const modalCard = document.getElementById('modalFlipCard3d');
+      const modalFlipLabel = document.getElementById('modalFlipBtnLabel');
+      if (modalCard) modalCard.classList.remove('is-flipped');
+      if (modalFlipLabel) modalFlipLabel.innerText = 'Read Back Label';
+
       document.getElementById('modalProductImg').src = item.image;
       document.getElementById('modalProductCategory').innerText = item.categoryLabel;
       document.getElementById('modalProductTitle').innerText = item.title;
       document.getElementById('modalProductDesc').innerText = item.desc;
 
-      const whyContainer = document.getElementById('modalWhyWeLoveIt');
       const whyList = item.whyWeLoveIt || [
         "Curated for ergonomic comfort and everyday durability",
         "Clean minimal aesthetic integration for modern setups"
       ];
+
+      // Isi label bagian belakang kartu 3D di modal
+      const backLabelContainer = document.getElementById('modalBackLabelSpecs');
+      if (backLabelContainer) {
+        backLabelContainer.innerHTML = whyList.map((reason, idx) => `
+          <div class="flex items-start gap-2">
+            <span class="font-black text-hotPinkText dark:text-[#FF6EB8] shrink-0">0${idx + 1}.</span>
+            <span>${reason}</span>
+          </div>
+        `).join('');
+      }
+
+      const whyContainer = document.getElementById('modalWhyWeLoveIt');
       whyContainer.innerHTML = whyList.map(reason => `
         <div class="flex items-start gap-2">
           <i class="fa-solid fa-check text-forestGreen dark:text-[#4ADE80] text-xs mt-0.5 shrink-0"></i>
@@ -1386,7 +1577,7 @@
       openModal('productPreviewModal');
     }
 
-    // RENDER PRODUK KATALOG UTAMA (TANPA HARGA STATIS & RATING AMAZON)
+    // RENDER PRODUK KATALOG UTAMA DENGAN 3D PRODUCT FLIP & TACTILE HOVER TILT
     function renderProducts(items) {
       const grid = document.getElementById('product-grid');
       if (!grid) return;
@@ -1403,17 +1594,56 @@
       grid.innerHTML = items.map(item => `
         <div class="bg-butterLight dark:bg-[#13221B] rounded-3xl p-4 sm:p-5 border border-butterBorder dark:border-[#22392E] shadow-sm hover:border-hotPink/60 dark:hover:border-hotPink/70 hover:shadow-md transition flex flex-col justify-between group relative">
           <div>
-            <!-- FOTO PRODUK (BERSIH TANPA OVERLAY TOMBOL SHARE) -->
-            <div onclick="openProductPreview(${item.id})" class="relative w-full h-52 rounded-2xl overflow-hidden mb-3.5 bg-butterCream dark:bg-[#F2ECE1] flex items-center justify-center p-4 border border-butterBorder dark:border-[#2A4538] cursor-pointer">
-              <img src="${item.image}" alt="${item.title.replace(/"/g, '&quot;')}" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
+            <!-- 3D PRODUCT FLIP STAGE (FRONT IMAGE <-> BACK SPEC LABEL) -->
+            <div onmousemove="handle3DTiltMove(event, ${item.id})" onmouseleave="handle3DTiltLeave(${item.id})" class="flip-scene relative w-full h-56 mb-3.5 select-none">
               
-              <!-- Badges Kurasi Editorial Kiri Atas -->
-              <div class="absolute top-2.5 left-2.5 flex flex-wrap gap-1.5 max-w-[85%]">
-                ${item.badges.map(b => `
-                  <span class="backdrop-blur-md px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${b.color} shadow-sm">
-                    ${b.label}
-                  </span>
-                `).join('')}
+              <!-- Tombol Flip 3D di Pojok Kanan Bawah -->
+              <button type="button" onclick="toggleCardFlip(event, ${item.id})" class="absolute bottom-2.5 right-2.5 z-20 bg-forestGreen/90 hover:bg-hotPink text-butterCream hover:text-forestDark px-2.5 py-1 rounded-full text-[10px] font-extrabold flex items-center gap-1 shadow-md transition backdrop-blur-sm" title="Rotate 3D Product Card">
+                <i class="fa-solid fa-rotate text-[9px]"></i>
+                <span id="flip-btn-label-${item.id}">3D Flip</span>
+              </button>
+
+              <div id="flip-card-${item.id}" class="flip-card-3d">
+                <!-- Ketebalan Sisi 3D -->
+                <div class="flip-edge-depth"></div>
+
+                <!-- SISI DEPAN: FOTO PRODUK -->
+                <div onclick="openProductPreview(${item.id})" class="flip-face flip-face-front bg-butterCream dark:bg-[#F2ECE1] border border-butterBorder dark:border-[#2A4538] flex items-center justify-center p-4 cursor-pointer">
+                  <img src="${item.image}" alt="${item.title.replace(/"/g, '&quot;')}" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
+                  
+                  <!-- Badges Kurasi Editorial Kiri Atas -->
+                  <div class="absolute top-2.5 left-2.5 flex flex-wrap gap-1.5 max-w-[85%]">
+                    ${item.badges.map(b => `
+                      <span class="backdrop-blur-md px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${b.color} shadow-sm">
+                        ${b.label}
+                      </span>
+                    `).join('')}
+                  </div>
+
+                  <div class="flip-sheen"></div>
+                </div>
+
+                <!-- SISI BELAKANG: BACK LABEL SPESIFIKASI & WHY WE LOVE IT -->
+                <div onclick="toggleCardFlip(event, ${item.id})" class="flip-face flip-face-back bg-butterCream dark:bg-[#172A21] border border-butterBorder dark:border-[#2C4A3B] p-4 flex flex-col justify-between text-left cursor-pointer">
+                  <div class="space-y-2 overflow-hidden">
+                    <div class="flex items-center justify-between border-b border-butterBorder dark:border-[#284436] pb-1.5">
+                      <span class="text-[9px] font-black uppercase tracking-widest text-hotPinkText dark:text-[#FF6EB8]">BACK SPEC LABEL</span>
+                      <span class="text-[9px] font-bold text-forestBody/80 dark:text-[#9AB3A5]">Curated Pick</span>
+                    </div>
+                    <ul class="space-y-1.5 text-[11px] text-forestBody dark:text-[#D5E2DA] leading-snug">
+                      ${(item.whyWeLoveIt || []).slice(0, 3).map(point => `
+                        <li class="flex items-start gap-1.5">
+                          <i class="fa-solid fa-check text-forestGreen dark:text-[#4ADE80] text-[9px] mt-1 shrink-0"></i>
+                          <span class="line-clamp-2">${point}</span>
+                        </li>
+                      `).join('')}
+                    </ul>
+                  </div>
+                  <div class="pt-1.5 border-t border-butterBorder dark:border-[#284436] flex items-center justify-between text-[9px] font-bold text-forestBody/70 dark:text-[#8CA396] pr-16">
+                    <span>Editorial Spec Sheet</span>
+                    <span>Tap to return</span>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -1422,7 +1652,6 @@
               <span class="text-[10px] font-extrabold uppercase tracking-wider text-forestGreen dark:text-[#86EFAC]">${item.categoryLabel}</span>
               
               <div class="flex items-center gap-2">
-                <!-- TOMBOL TITIK TIGA SHARE (DI LUAR FOTO) -->
                 <div class="relative">
                   <button onclick="toggleShareDropdown(event, 'share-dropdown-cat-${item.id}')" class="w-7 h-7 rounded-full bg-butterMuted dark:bg-[#1A2E25] hover:bg-forestSoft dark:hover:bg-[#233E32] text-forestGreen dark:text-butterCream border border-butterBorder dark:border-[#2A4639] shadow-sm flex items-center justify-center transition" title="Share Option">
                     <i class="fa-solid fa-ellipsis-vertical text-xs"></i>
@@ -1491,7 +1720,7 @@
               </span>
             </div>
 
-            <!-- BARIS SUB-HEADER & TOMBOL SHARE (DI LUAR FOTO) -->
+            <!-- BARIS SUB-HEADER & TOMBOL SHARE -->
             <div class="flex items-center justify-between mb-1 gap-1">
               <span class="text-[9px] font-extrabold text-hotPink uppercase tracking-wider block">${item.categoryLabel}</span>
               
