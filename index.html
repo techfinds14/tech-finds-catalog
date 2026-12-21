@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tech Finds & Essentials | Curated Tech & Desk Setup Catalog</title>
-  <meta name="description" content="Curated technology gadgets, desk setup essentials, smart home tools, and creator gear. Handpicked recommendations with direct Amazon access.">
+  <title>Tech Finds & Essentials — Curated Desk, Home & Creator Gear</title>
+  <meta name="description" content="A practical catalog of desk setup hardware, smart home upgrades, creator gear, and everyday tech under $50. Independent picks with direct Amazon links.">
 
   <!-- VERIFIKASI PINTEREST -->
   <meta name="p:domain_verify" content="f9dc841d81831733323e5180c9fb2e12"/>
@@ -16,17 +16,16 @@
     }
   </script>
 
-  <!-- INTER AS WEB FALLBACK FOR GT STANDARD / SHOPIFY SANS -->
+  <!-- EDITORIAL FONT PAIRING: NEWSREADER + DM SANS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 
   <style>
     :root {
-      /* colors */
+      /* Base reference tokens (Shop.app scale) */
       --color-primary: #5433eb;
       --color-ink: #000000;
       --color-body: #807c7a;
@@ -44,226 +43,150 @@
       --radius-xs: 4px;
       --radius-sm: 8px;
       --radius-md: 11px;
-      --radius-lg: 17px;
+      --radius-lg: 14px;
       --radius-xl: 20px;
-      --radius-xxl: 28px;
-      --radius-xxxl: 32px;
-      --radius-huge: 40px;
       --radius-pill: 9999px;
 
-      /* spacing */
-      --spacing-xxs: 4px;
-      --spacing-xs: 6px;
-      --spacing-sm: 8px;
-      --spacing-md: 10px;
-      --spacing-lg: 12px;
-      --spacing-xl: 16px;
-      --spacing-xxl: 24px;
-      --spacing-xxxl: 32px;
-      --spacing-section: 48px;
-      --spacing-section-lg: 64px;
+      /* Active warm editorial palette tuned to oak/walnut lifestyle photos */
+      --bg: #FAF9F6;
+      --bg-band: #F2EFE9;
+      --bg-elevated: #FFFFFF;
+      --ink: #1A1917;
+      --prose: #4A4742;
+      --muted: #6C675F;
+      --line: #E3DFD7;
+      --line-strong: #C9C3B8;
+      --accent-btn: #1A1917;
+      --accent-btn-hover: #32302C;
+      --accent-btn-ink: #FAF9F6;
+      --accent-subtle: #EAE5DC;
 
-      /* typography */
-      --font-heading-lg-family: "GT Standard", "Inter", sans-serif;
-      --font-heading-lg-size: 20px;
-      --font-heading-lg-weight: 400;
-      --font-heading-lg-line-height: 1.1;
-      --font-heading-lg-letter-spacing: -0.05em;
-      --font-heading-sm-family: "GT Standard", "Inter", sans-serif;
-      --font-heading-sm-size: 14px;
-      --font-heading-sm-weight: 400;
-      --font-heading-sm-line-height: 1.286;
-      --font-heading-sm-letter-spacing: -0.0143em;
-      --font-body-family: "Shopify Sans", "Inter", sans-serif;
-      --font-body-size: 10px;
-      --font-body-weight: 400;
-      --font-body-line-height: 1.2;
-      --font-button-family: "Shopify Sans", "Inter", sans-serif;
-      --font-button-size: 14px;
-      --font-button-weight: 400;
-      --font-button-line-height: 1.571;
-
-      /* semantic helpers mapped directly to tokens above */
-      --app-bg: var(--color-canvas);
-      --app-card: var(--color-surface-bright);
-      --app-stage: var(--color-surface-soft);
-      --app-border: rgba(201, 203, 204, 0.58);
-      --app-border-strong: var(--color-hairline);
-      --app-text: var(--color-ink);
-      --app-text-secondary: var(--color-body);
-      --app-text-muted: var(--color-muted);
-      --app-prose: #524f4e;
-      --app-primary-hover: #4425d4;
-      --app-shelf-bg: var(--color-surface-dark);
-      --app-shelf-card: #1c1c1c;
-      --app-shelf-border: #2c2c2c;
+      --font-serif: "Newsreader", Georgia, serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     html.dark {
-      --app-bg: var(--color-surface-dark);
-      --app-card: #181818;
-      --app-stage: #f2f4f5; /* Jaga bingkai produk tetap terang agar foto .jpg menyatu rapi */
-      --app-border: #2a2a2a;
-      --app-border-strong: #3a3a3a;
-      --app-text: var(--color-on-dark);
-      --app-text-secondary: #a8a5a3;
-      --app-text-muted: #92908e;
-      --app-prose: #d4d2d0;
-      --app-shelf-bg: #0b0b0b;
-      --app-shelf-card: #161616;
-      --app-shelf-border: #262626;
+      --bg: #121210;
+      --bg-band: #1A1917;
+      --bg-elevated: #1E1D1A;
+      --ink: #F5F2EC;
+      --prose: #C7C2B9;
+      --muted: #9C968C;
+      --line: #2A2824;
+      --line-strong: #3E3B35;
+      --accent-btn: #F5F2EC;
+      --accent-btn-hover: #E2DDD3;
+      --accent-btn-ink: #121210;
+      --accent-subtle: #25231F;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      background-color: var(--app-bg);
-      color: var(--app-prose);
-      font-family: var(--font-body-family);
+      background-color: var(--bg);
+      color: var(--prose);
+      font-family: var(--font-sans);
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
 
-    h1, h2, h3, .font-heading {
-      font-family: var(--font-heading-lg-family);
-      color: var(--app-text);
-    }
-
-    .heading-display {
-      font-family: var(--font-heading-lg-family);
-      font-size: clamp(28px, 4vw, 44px);
-      font-weight: 600;
-      line-height: var(--font-heading-lg-line-height);
-      letter-spacing: -0.04em;
-      color: var(--app-text);
-    }
-
-    .heading-lg {
-      font-family: var(--font-heading-lg-family);
-      font-size: var(--font-heading-lg-size);
-      font-weight: 600;
-      line-height: var(--font-heading-lg-line-height);
-      letter-spacing: var(--font-heading-lg-letter-spacing);
-      color: var(--app-text);
-    }
-
-    .heading-sm {
-      font-family: var(--font-heading-sm-family);
-      font-size: var(--font-heading-sm-size);
-      font-weight: 500;
-      line-height: var(--font-heading-sm-line-height);
-      letter-spacing: var(--font-heading-sm-letter-spacing);
-      color: var(--app-text);
-    }
-
-    .micro-label {
-      font-family: var(--font-body-family);
-      font-size: var(--font-body-size);
-      font-weight: 500;
-      line-height: var(--font-body-line-height);
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .surface-card {
-      background-color: var(--app-card);
-      border: 1px solid var(--app-border);
-      border-radius: var(--radius-xl);
-      transition: border-color 0.18s ease, background-color 0.18s ease;
-    }
-
-    .surface-card:hover {
-      border-color: var(--app-border-strong);
-    }
-
-    .product-stage {
-      background-color: var(--app-stage);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-    }
-
-    .btn-primary {
-      background-color: var(--color-primary);
-      color: var(--color-on-primary);
-      font-family: var(--font-button-family);
-      font-size: 13px;
-      font-weight: 500;
-      line-height: 1.2;
-      border-radius: var(--radius-pill);
-      transition: background-color 0.16s ease, opacity 0.16s ease;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--app-primary-hover);
-    }
-
-    .btn-secondary {
-      background-color: transparent;
-      color: var(--app-text);
-      border: 1px solid var(--app-border-strong);
-      font-family: var(--font-button-family);
-      font-size: 13px;
-      font-weight: 500;
-      line-height: 1.2;
-      border-radius: var(--radius-pill);
-      transition: background-color 0.16s ease, border-color 0.16s ease;
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--app-text);
+    .font-editorial {
+      font-family: var(--font-serif);
+      color: var(--ink);
+      letter-spacing: -0.02em;
     }
 
     .site-header {
-      background-color: var(--app-bg);
-      border-bottom: 1px solid var(--app-border);
+      background-color: var(--bg);
+      border-bottom: 1px solid var(--line);
     }
 
-    .tab-btn {
-      font-family: var(--font-button-family);
+    .photo-frame {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-band);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .group:hover .photo-frame img {
+      transform: scale(1.025);
+    }
+
+    .btn-ink {
+      background-color: var(--accent-btn);
+      color: var(--accent-btn-ink);
+      border-radius: var(--radius-sm);
       font-size: 13px;
       font-weight: 500;
-      border-radius: var(--radius-pill);
-      padding: 8px 16px;
+      line-height: 1.2;
+      transition: background-color 0.16s ease;
+    }
+
+    .btn-ink:hover {
+      background-color: var(--accent-btn-hover);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.2;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background-color: var(--accent-subtle);
+    }
+
+    .tab-underline {
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 2px;
+      border-bottom: 2px solid transparent;
+      color: var(--muted);
       white-space: nowrap;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }
 
-    .tab-btn-active {
-      background-color: var(--app-text);
-      color: var(--app-bg);
-      border: 1px solid var(--app-text);
+    .tab-underline:hover {
+      color: var(--ink);
     }
 
-    .tab-btn-inactive {
-      background-color: var(--app-card);
-      color: var(--app-text-secondary);
-      border: 1px solid var(--app-border);
+    .tab-underline-active {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
     }
 
-    .tab-btn-inactive:hover {
-      color: var(--app-text);
-      border-color: var(--app-border-strong);
-    }
-
-    .input-clean {
-      background-color: var(--app-card);
-      border: 1px solid var(--app-border);
-      color: var(--app-text);
-      border-radius: var(--radius-pill);
+    .input-flat {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      border-radius: var(--radius-sm);
       transition: border-color 0.15s ease;
     }
 
-    .input-clean::placeholder {
-      color: var(--app-text-muted);
+    .input-flat::placeholder {
+      color: var(--muted);
     }
 
-    .input-clean:focus {
+    .input-flat:focus {
       outline: none;
-      border-color: var(--color-primary);
+      border-color: var(--ink);
     }
 
     .no-scrollbar::-webkit-scrollbar { display: none; }
@@ -273,12 +196,11 @@
       position: fixed;
       bottom: 24px;
       left: 50%;
-      transform: translateX(-50%) translateY(16px);
-      background-color: var(--color-surface-dark);
-      color: var(--color-on-dark);
-      border: 1px solid #2e2e2e;
+      transform: translateX(-50%) translateY(14px);
+      background-color: var(--ink);
+      color: var(--bg);
       padding: 10px 18px;
-      border-radius: var(--radius-pill);
+      border-radius: var(--radius-sm);
       font-size: 12px;
       font-weight: 500;
       opacity: 0;
@@ -291,322 +213,265 @@
       opacity: 1;
       transform: translateX(-50%) translateY(0);
     }
-
-    html.dark .toast-notice {
-      background-color: var(--color-canvas);
-      color: var(--color-ink);
-      border-color: var(--color-hairline);
-    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col justify-between">
 
-  <!-- HEADER (FLAT, CLEAN, ZERO GLASSMORPHISM CLUTTER) -->
-  <header class="site-header sticky top-0 z-50 px-4 sm:px-6 h-16 flex items-center">
-    <div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-4">
+  <!-- HEADER -->
+  <header class="site-header sticky top-0 z-50 px-4 sm:px-6 lg:px-8 h-16 flex items-center">
+    <div class="max-w-6xl w-full mx-auto flex items-center justify-between gap-6">
 
       <!-- Brand -->
       <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="flex items-center gap-2.5 shrink-0">
         <img src="./profile.jpg" alt="Tech Finds & Essentials"
-             onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=TF&background=121212&color=ffffff&bold=true';"
-             class="w-8 h-8 rounded-full object-cover border border-[var(--app-border)]">
-        <div class="leading-tight">
-          <span class="block text-sm font-semibold tracking-tight text-[var(--app-text)]">Tech Finds</span>
-          <span class="block micro-label text-[var(--app-text-muted)]">& Essentials</span>
-        </div>
+             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%231A1917%22/%3E%3Ctext x=%2250%25%22 y=%2254%25%22 text-anchor=%22middle%22 fill=%22%23FAF9F6%22 font-family=%22Georgia,serif%22 font-size=%2224%22%3ETF%3C/text%3E%3C/svg%3E';"
+             class="w-7 h-7 rounded-full object-cover border border-[var(--line)]">
+        <span class="text-[14px] font-semibold tracking-tight text-[var(--ink)]">Tech Finds & Essentials</span>
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden md:flex items-center gap-6 text-[13px] font-medium text-[var(--app-text-secondary)]">
-        <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-[var(--app-text)] transition-colors">Home</a>
-        <a href="#categories-section" onclick="showSection('home');" class="hover:text-[var(--app-text)] transition-colors">Collections</a>
-        <a href="#top-picks-section" onclick="showSection('home');" class="hover:text-[var(--app-text)] transition-colors">Top Picks</a>
-        <a href="#featured-catalog-section" onclick="showSection('home');" class="hover:text-[var(--app-text)] transition-colors">Catalog</a>
-        <a href="#" onclick="showSection('blog'); return false;" class="hover:text-[var(--app-text)] transition-colors">Guides</a>
-        <a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-[var(--app-text)] transition-colors">About</a>
+      <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-[var(--muted)]">
+        <a href="#collections-section" onclick="showSection('home');" class="hover:text-[var(--ink)] transition-colors">Collections</a>
+        <a href="#shortlist-section" onclick="showSection('home');" class="hover:text-[var(--ink)] transition-colors">Shortlist</a>
+        <a href="#catalog-section" onclick="showSection('home');" class="hover:text-[var(--ink)] transition-colors">All 24 Finds</a>
+        <a href="#" onclick="showSection('blog'); return false;" class="hover:text-[var(--ink)] transition-colors">Guides</a>
+        <a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-[var(--ink)] transition-colors">About</a>
       </nav>
 
       <!-- Actions -->
-      <div class="flex items-center gap-2 sm:gap-2.5">
-        <div class="relative hidden sm:block w-44 lg:w-56">
-          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--app-text-muted)] text-[11px]"></i>
-          <input type="text" id="searchInput" placeholder="Search 24 products..."
-                 class="input-clean w-full pl-9 pr-4 py-2 text-xs">
+      <div class="flex items-center gap-2">
+        <div class="relative hidden lg:block w-48">
+          <svg class="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-[var(--muted)] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="searchInput" placeholder="Search catalog..."
+                 class="input-flat w-full pl-8 pr-3 py-1.5 text-xs">
         </div>
 
-        <button type="button" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Toggle light or dark theme" title="Switch Theme"
-                class="w-9 h-9 rounded-full border border-[var(--app-border)] bg-[var(--app-card)] text-[var(--app-text)] flex items-center justify-center hover:border-[var(--app-text)] transition-colors shrink-0">
-          <i id="themeToggleIcon" class="fa-regular fa-moon text-xs"></i>
+        <button type="button" onclick="toggleTheme()" aria-label="Switch light or dark theme" title="Switch theme"
+                class="w-8 h-8 rounded-[var(--radius-sm)] border border-[var(--line)] text-[var(--ink)] flex items-center justify-center hover:border-[var(--ink)] transition-colors shrink-0">
+          <svg id="iconMoon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg id="iconSun" class="w-3.5 h-3.5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         </button>
 
         <button type="button" onclick="openModal('mobileMenuModal')" aria-label="Open menu"
-                class="md:hidden w-9 h-9 rounded-full border border-[var(--app-border)] bg-[var(--app-card)] text-[var(--app-text)] flex items-center justify-center hover:border-[var(--app-text)] transition-colors shrink-0">
-          <i class="fa-solid fa-bars text-xs"></i>
+                class="md:hidden w-8 h-8 rounded-[var(--radius-sm)] border border-[var(--line)] text-[var(--ink)] flex items-center justify-center hover:border-[var(--ink)] transition-colors shrink-0">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- MOBILE MENU DRAWER -->
-  <div id="mobileMenuModal" onclick="if(event.target === this) closeModal('mobileMenuModal')" class="fixed inset-0 bg-black/50 z-50 hidden flex justify-end">
-    <div class="bg-[var(--app-bg)] max-w-xs w-full h-full p-6 border-l border-[var(--app-border)] flex flex-col justify-between overflow-y-auto">
+  <!-- MOBILE MENU -->
+  <div id="mobileMenuModal" onclick="if(event.target === this) closeModal('mobileMenuModal')" class="fixed inset-0 bg-black/45 z-50 hidden flex justify-end">
+    <div class="bg-[var(--bg)] max-w-xs w-full h-full p-6 border-l border-[var(--line)] flex flex-col justify-between overflow-y-auto">
       <div class="space-y-6">
-        <div class="flex items-center justify-between border-b border-[var(--app-border)] pb-4">
-          <span class="text-sm font-semibold text-[var(--app-text)]">Menu</span>
-          <button type="button" onclick="closeModal('mobileMenuModal')" class="w-8 h-8 rounded-full border border-[var(--app-border)] text-[var(--app-text)] flex items-center justify-center text-base">&times;</button>
+        <div class="flex items-center justify-between border-b border-[var(--line)] pb-4">
+          <span class="text-sm font-semibold text-[var(--ink)]">Navigation</span>
+          <button type="button" onclick="closeModal('mobileMenuModal')" aria-label="Close menu" class="w-8 h-8 rounded-[var(--radius-sm)] border border-[var(--line)] text-[var(--ink)] flex items-center justify-center text-lg leading-none">&times;</button>
         </div>
 
-        <nav class="space-y-4 text-sm text-[var(--app-text)]">
+        <nav class="space-y-4 text-sm text-[var(--ink)]">
           <a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); closeModal('mobileMenuModal'); return false;" class="block font-medium">Home</a>
-
           <div class="space-y-2.5">
-            <a href="#categories-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-medium">Collections</a>
-            <div class="pl-4 border-l border-[var(--app-border)] space-y-2 text-[13px] text-[var(--app-text-secondary)]">
-              <a href="#" onclick="showSection('home'); filterCategory('desk', true); closeModal('mobileMenuModal'); return false;" class="block">Aesthetic Desk Setup (6)</a>
-              <a href="#" onclick="showSection('home'); filterCategory('smart', true); closeModal('mobileMenuModal'); return false;" class="block">Smart Home & Office (6)</a>
-              <a href="#" onclick="showSection('home'); filterCategory('creator', true); closeModal('mobileMenuModal'); return false;" class="block">Creator & Vlogging Gear (6)</a>
-              <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block">Under $50 Picks (13)</a>
+            <a href="#collections-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-medium">Collections</a>
+            <div class="pl-4 border-l border-[var(--line)] space-y-2 text-[13px] text-[var(--muted)]">
+              <a href="#" onclick="showSection('home'); filterCategory('desk', true); closeModal('mobileMenuModal'); return false;" class="block">Desk Setup (6)</a>
+              <a href="#" onclick="showSection('home'); filterCategory('smart', true); closeModal('mobileMenuModal'); return false;" class="block">Smart Home (6)</a>
+              <a href="#" onclick="showSection('home'); filterCategory('creator', true); closeModal('mobileMenuModal'); return false;" class="block">Creator Gear (6)</a>
+              <a href="#" onclick="showSection('home'); filterCategory('under50', true); closeModal('mobileMenuModal'); return false;" class="block">Under $50 (13)</a>
             </div>
           </div>
-
-          <a href="#top-picks-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-medium">Top Picks</a>
-          <a href="#" onclick="showSection('blog'); closeModal('mobileMenuModal'); return false;" class="block font-medium">Guides</a>
+          <a href="#shortlist-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-medium">Shortlist</a>
+          <a href="#catalog-section" onclick="showSection('home'); closeModal('mobileMenuModal');" class="block font-medium">All 24 Finds</a>
+          <a href="#" onclick="showSection('blog'); closeModal('mobileMenuModal'); return false;" class="block font-medium">Buying Guides</a>
           <a href="#" onclick="openModal('aboutModal'); closeModal('mobileMenuModal'); return false;" class="block font-medium">About</a>
         </nav>
       </div>
 
-      <div class="pt-6 border-t border-[var(--app-border)]">
+      <div class="pt-6 border-t border-[var(--line)]">
         <a href="https://www.pinterest.com/techfinds_essentials" target="_blank" rel="noopener noreferrer"
-           class="btn-primary w-full py-3 flex items-center justify-center gap-2">
-          <i class="fa-brands fa-pinterest-p text-xs"></i> Follow on Pinterest
+           class="btn-outline w-full py-2.5 flex items-center justify-center gap-2">
+          Follow on Pinterest &nearr;
         </a>
       </div>
     </div>
   </div>
 
-  <!-- MAIN CONTENT -->
-  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 flex-grow">
+  <!-- MAIN -->
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 flex-grow">
 
     <!-- HOME VIEW -->
-    <div id="home-view" style="padding-top: var(--spacing-xxxl); padding-bottom: var(--spacing-section);" class="space-y-12 sm:space-y-16">
+    <div id="home-view" class="py-10 sm:py-16 space-y-16 sm:space-y-24">
 
-      <!-- HERO SECTION (EDITORIAL COMMERCE DISCOVERY) -->
-      <section id="hero-section">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          <div class="lg:col-span-7 space-y-5">
-            <span class="micro-label inline-block text-[var(--app-text-muted)] border border-[var(--app-border)] rounded-full px-3 py-1">
-              Curated catalog · 24 products
-            </span>
-
-            <h1 class="heading-display">
-              Thoughtfully curated gear for clean desks and everyday living.
-            </h1>
-
-            <p class="text-sm sm:text-[15px] leading-relaxed text-[var(--app-text-secondary)] max-w-xl">
-              Practical workspace essentials, smart home upgrades, and creator tools—researched independently with direct links to Amazon.
-            </p>
-
-            <div class="flex flex-wrap items-center gap-3 pt-1">
-              <a href="#featured-catalog-section" class="btn-primary px-6 py-3 inline-flex items-center gap-2">
-                Browse All 24 Finds
-              </a>
-              <button type="button" onclick="filterCategory('under50', true)" class="btn-secondary px-6 py-3 inline-flex items-center gap-2">
-                Under $50 Picks (13)
-              </button>
-            </div>
-
-            <div class="pt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[var(--app-text-muted)]">
-              <span>24 curated gadgets</span>
-              <span>&bull;</span>
-              <span>4 collections</span>
-              <span>&bull;</span>
-              <span>13 budget-friendly picks</span>
-            </div>
+      <!-- HERO: ASYMMETRIC EDITORIAL MASTHEAD -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-5 space-y-5">
+          <h1 class="font-editorial text-[36px] sm:text-[46px] lg:text-[52px] font-normal leading-[1.06]">
+            Practical gear for quiet desks and daily work.
+          </h1>
+          <p class="text-[15px] leading-relaxed text-[var(--prose)] max-w-md">
+            An index of 24 desk essentials, smart home pieces, and creator tools we actually recommend—linked directly to Amazon.
+          </p>
+          <div class="flex flex-wrap items-center gap-5 pt-2">
+            <a href="#catalog-section" class="btn-ink px-5 py-3 inline-flex items-center gap-2">
+              Browse the catalog
+            </a>
+            <button type="button" onclick="filterCategory('under50', true)"
+                    class="text-[13px] font-medium text-[var(--ink)] underline underline-offset-4 decoration-[var(--line-strong)] hover:decoration-[var(--ink)] transition-colors">
+              Picks under $50 (13)
+            </button>
           </div>
-
-          <!-- Quiet Product Spotlight -->
-          <div class="lg:col-span-5">
-            <div onclick="openProductPreview(1)" class="surface-card p-5 cursor-pointer group" style="border-radius: var(--radius-xxl);">
-              <div class="product-stage h-56 sm:h-64 flex items-center justify-center p-6 mb-4 relative">
-                <img src="./benq-lightbar.jpg" alt="BenQ ScreenBar Halo 2 LED Monitor Light Bar"
-                     class="max-h-full max-w-full object-contain group-hover:scale-[1.03] transition-transform duration-300">
-                <span class="micro-label absolute top-3 left-3 bg-[var(--color-canvas)] text-[var(--color-ink)] border border-[var(--color-hairline)]/60 px-2.5 py-1 rounded-full">
-                  Editor's Pick
-                </span>
-              </div>
-              <div class="flex items-start justify-between gap-3">
-                <div class="space-y-1 min-w-0">
-                  <span class="micro-label text-[var(--app-text-muted)] block">Aesthetic Desk Setup</span>
-                  <h2 class="heading-sm truncate">BenQ ScreenBar Halo 2 LED Monitor Light Bar</h2>
-                  <p class="text-xs text-[var(--app-text-secondary)] line-clamp-1">Auto-dimming lighting with wireless desktop dial.</p>
-                </div>
-                <span class="text-xs font-medium text-[var(--color-primary)] shrink-0 pt-0.5 group-hover:underline">View &rarr;</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- RESTRAINED AFFILIATE DISCLOSURE (CLEAR, VISIBLE ABOVE CATALOG) -->
-        <div class="mt-8 px-4 py-3 border border-[var(--app-border)] rounded-[var(--radius-md)] bg-[var(--app-card)] flex items-start sm:items-center gap-3">
-          <span class="micro-label px-2 py-0.5 rounded-[var(--radius-xs)] bg-[var(--color-accent-amber)] text-[var(--color-ink)] shrink-0 mt-0.5 sm:mt-0">#ad</span>
-          <p class="text-xs text-[var(--app-text-secondary)] leading-snug">
-            <strong class="font-medium text-[var(--app-text)]">Affiliate Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.
+          <p class="text-[12px] text-[var(--muted)] pt-3">
+            <strong>#ad</strong> &middot; As an Amazon Associate, I earn from qualifying purchases.
           </p>
         </div>
+
+        <div class="lg:col-span-7">
+          <figure onclick="openProductPreview(1)" class="group cursor-pointer space-y-2.5">
+            <div class="photo-frame">
+              <img src="./benq-lightbar.jpg" alt="BenQ ScreenBar Halo 2 mounted on a desk monitor"
+                   loading="eager" fetchpriority="high">
+            </div>
+            <figcaption class="flex items-baseline justify-between gap-4 text-[12px] text-[var(--muted)]">
+              <span>Featured — <span class="text-[var(--ink)] font-medium">BenQ ScreenBar Halo 2</span>, asymmetric monitor lighting with wireless dial.</span>
+              <span class="shrink-0 group-hover:text-[var(--ink)] transition-colors">Details &rarr;</span>
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
-      <!-- COLLECTIONS SECTION (4 BOARDS) -->
-      <section id="categories-section" class="scroll-mt-24 space-y-6">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[var(--app-border)] pb-4">
-          <div>
-            <span class="micro-label text-[var(--app-text-muted)] block mb-1">Collections</span>
-            <h2 class="heading-lg">Browse by setup</h2>
+      <!-- COLLECTIONS -->
+      <section id="collections-section" class="scroll-mt-24 space-y-6">
+        <div class="flex items-baseline justify-between gap-4 border-t border-[var(--line)] pt-5">
+          <h2 class="font-editorial text-[26px] sm:text-[30px] font-normal">Collections</h2>
+          <span class="text-[12px] text-[var(--muted)]">4 shelves</span>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+          <button type="button" onclick="filterCategory('desk', true)" class="text-left group space-y-2.5">
+            <div class="photo-frame">
+              <img src="./huanuo-dual-monitor-stand.jpg" alt="Desk Setup collection" loading="lazy" decoding="async">
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="text-[14px] font-medium text-[var(--ink)] group-hover:underline underline-offset-4">Desk Setup</h3>
+              <span class="text-[12px] text-[var(--muted)]">6</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="filterCategory('smart', true)" class="text-left group space-y-2.5">
+            <div class="photo-frame">
+              <img src="./levoit-air-purifiers.jpg" alt="Smart Home collection" loading="lazy" decoding="async">
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="text-[14px] font-medium text-[var(--ink)] group-hover:underline underline-offset-4">Smart Home</h3>
+              <span class="text-[12px] text-[var(--muted)]">6</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="filterCategory('creator', true)" class="text-left group space-y-2.5">
+            <div class="photo-frame">
+              <img src="./hollyland-lark-m2.jpg" alt="Creator Gear collection" loading="lazy" decoding="async">
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="text-[14px] font-medium text-[var(--ink)] group-hover:underline underline-offset-4">Creator Gear</h3>
+              <span class="text-[12px] text-[var(--muted)]">6</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="filterCategory('under50', true)" class="text-left group space-y-2.5">
+            <div class="photo-frame">
+              <img src="./coffee-mug-warmer.jpg" alt="Under $50 collection" loading="lazy" decoding="async">
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="text-[14px] font-medium text-[var(--ink)] group-hover:underline underline-offset-4">Under $50</h3>
+              <span class="text-[12px] text-[var(--muted)]">13</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- SHORTLIST (ASYMMETRIC 1 LARGE + 4 COMPACT) -->
+      <section id="shortlist-section" class="scroll-mt-24">
+        <div class="p-6 sm:p-8 lg:p-10 rounded-[var(--radius-lg)]" style="background-color: var(--bg-band); border: 1px solid var(--line);">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-6 mb-7 border-b border-[var(--line)]">
+            <h2 class="font-editorial text-[26px] sm:text-[30px] font-normal">Current Shortlist</h2>
+            <p class="text-[12px] text-[var(--muted)]">Five pieces we recommend starting with (#ad)</p>
           </div>
-          <p class="text-xs text-[var(--app-text-secondary)]">Four focused lineups matching our Pinterest boards.</p>
-        </div>
-
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-          <button type="button" onclick="filterCategory('desk', true)" class="surface-card p-3 sm:p-4 text-left group flex flex-col justify-between">
-            <div>
-              <div class="product-stage h-36 sm:h-44 flex items-center justify-center p-4 mb-3">
-                <img src="./benq-lightbar.jpg" alt="Aesthetic Desk Setup" class="max-h-full max-w-full object-contain group-hover:scale-[1.03] transition-transform duration-300">
-              </div>
-              <span class="micro-label text-[var(--app-text-muted)] block mb-1">6 products</span>
-              <h3 class="heading-sm group-hover:text-[var(--color-primary)] transition-colors">Aesthetic Desk Setup</h3>
-            </div>
-            <p class="text-xs text-[var(--app-text-secondary)] mt-1.5 hidden sm:block">Lighting, mounts, and ergonomic peripherals.</p>
-          </button>
-
-          <button type="button" onclick="filterCategory('smart', true)" class="surface-card p-3 sm:p-4 text-left group flex flex-col justify-between">
-            <div>
-              <div class="product-stage h-36 sm:h-44 flex items-center justify-center p-4 mb-3">
-                <img src="./levoit-air-purifiers.jpg" alt="Smart Home & Office Gadgets" class="max-h-full max-w-full object-contain group-hover:scale-[1.03] transition-transform duration-300">
-              </div>
-              <span class="micro-label text-[var(--app-text-muted)] block mb-1">6 products</span>
-              <h3 class="heading-sm group-hover:text-[var(--color-primary)] transition-colors">Smart Home & Office</h3>
-            </div>
-            <p class="text-xs text-[var(--app-text-secondary)] mt-1.5 hidden sm:block">Air purifiers, smart plugs, and charging docks.</p>
-          </button>
-
-          <button type="button" onclick="filterCategory('creator', true)" class="surface-card p-3 sm:p-4 text-left group flex flex-col justify-between">
-            <div>
-              <div class="product-stage h-36 sm:h-44 flex items-center justify-center p-4 mb-3">
-                <img src="./hollyland-lark-m2.jpg" alt="Creator & Vlogging Gear" class="max-h-full max-w-full object-contain group-hover:scale-[1.03] transition-transform duration-300">
-              </div>
-              <span class="micro-label text-[var(--app-text-muted)] block mb-1">6 products</span>
-              <h3 class="heading-sm group-hover:text-[var(--color-primary)] transition-colors">Creator & Vlogging</h3>
-            </div>
-            <p class="text-xs text-[var(--app-text-secondary)] mt-1.5 hidden sm:block">Wireless mics, lighting, gimbals, and cameras.</p>
-          </button>
-
-          <button type="button" onclick="filterCategory('under50', true)" class="surface-card p-3 sm:p-4 text-left group flex flex-col justify-between">
-            <div>
-              <div class="product-stage h-36 sm:h-44 flex items-center justify-center p-4 mb-3">
-                <img src="./coffee-mug-warmer.jpg" alt="Budget-Friendly Tech Finds" class="max-h-full max-w-full object-contain group-hover:scale-[1.03] transition-transform duration-300">
-              </div>
-              <span class="micro-label text-[var(--app-text-muted)] block mb-1">13 products</span>
-              <h3 class="heading-sm group-hover:text-[var(--color-primary)] transition-colors">Budget-Friendly Finds</h3>
-            </div>
-            <p class="text-xs text-[var(--app-text-secondary)] mt-1.5 hidden sm:block">Practical cables, cleaning tools, and desk extras.</p>
-          </button>
+          <div id="shortlist-layout" class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8"></div>
         </div>
       </section>
 
-      <!-- TOP PICKS SHELF (SURFACE-DARK #121212 + AMBER ACCENT #e3be2b) -->
-      <section id="top-picks-section" class="scroll-mt-24">
-        <div class="p-6 sm:p-8" style="background-color: var(--app-shelf-bg); color: var(--color-on-dark); border-radius: var(--radius-xxl); border: 1px solid var(--app-shelf-border);">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-5 mb-6" style="border-bottom: 1px solid var(--app-shelf-border);">
-            <div>
-              <div class="flex items-center gap-2 mb-1.5">
-                <span class="w-1.5 h-1.5 rounded-full" style="background-color: var(--color-accent-amber);"></span>
-                <span class="micro-label" style="color: var(--color-accent-amber);">Curator's Shortlist</span>
-              </div>
-              <h2 class="text-xl sm:text-2xl font-semibold tracking-tight text-white">Top Picks This Month</h2>
-            </div>
-            <p class="text-xs text-neutral-400">Five standouts for clean daily workflow (#ad)</p>
-          </div>
-
-          <div id="top-picks-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"></div>
-        </div>
-      </section>
-
-      <!-- ALL 24 PRODUCTS CATALOG -->
-      <section id="featured-catalog-section" class="scroll-mt-24 space-y-6">
-        <div class="flex flex-col gap-4 border-b border-[var(--app-border)] pb-5">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div>
-              <span class="micro-label text-[var(--app-text-muted)] block mb-1">Catalog</span>
-              <h2 class="heading-lg">All curated gadgets</h2>
-            </div>
-            <div class="flex items-center gap-3">
-              <span id="gadgetCounterBadge" class="text-xs text-[var(--app-text-secondary)]">Showing 24 products</span>
+      <!-- FULL CATALOG (24 PRODUCTS) -->
+      <section id="catalog-section" class="scroll-mt-24 space-y-8">
+        <div class="space-y-5 border-t border-[var(--line)] pt-5">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <h2 class="font-editorial text-[26px] sm:text-[30px] font-normal">All 24 Finds</h2>
+            <div class="flex items-center gap-4">
+              <span id="gadgetCounterBadge" class="text-[12px] text-[var(--muted)]">Showing 24 products</span>
               <button type="button" id="resetFilterBtn" onclick="resetAllFilters()"
-                      class="hidden text-xs font-medium text-[var(--color-primary)] hover:underline">
-                Reset filters
+                      class="hidden text-[12px] font-medium text-[var(--ink)] underline underline-offset-4">
+                Clear filters
               </button>
             </div>
           </div>
 
-          <!-- Category Tabs -->
-          <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar">
-            <button type="button" onclick="filterCategory('all')" id="tab-all" class="cat-tab tab-btn tab-btn-active">All (24)</button>
-            <button type="button" onclick="filterCategory('desk')" id="tab-desk" class="cat-tab tab-btn tab-btn-inactive">Desk Setup (6)</button>
-            <button type="button" onclick="filterCategory('smart')" id="tab-smart" class="cat-tab tab-btn tab-btn-inactive">Smart Home (6)</button>
-            <button type="button" onclick="filterCategory('creator')" id="tab-creator" class="cat-tab tab-btn tab-btn-inactive">Creator Gear (6)</button>
-            <button type="button" onclick="filterCategory('under50')" id="tab-under50" class="cat-tab tab-btn tab-btn-inactive">Under $50 (13)</button>
+          <!-- Underline Category Tabs -->
+          <div class="flex items-center gap-6 overflow-x-auto border-b border-[var(--line)] no-scrollbar">
+            <button type="button" onclick="filterCategory('all')" id="tab-all" class="cat-tab tab-underline tab-underline-active">All (24)</button>
+            <button type="button" onclick="filterCategory('desk')" id="tab-desk" class="cat-tab tab-underline">Desk Setup (6)</button>
+            <button type="button" onclick="filterCategory('smart')" id="tab-smart" class="cat-tab tab-underline">Smart Home (6)</button>
+            <button type="button" onclick="filterCategory('creator')" id="tab-creator" class="cat-tab tab-underline">Creator Gear (6)</button>
+            <button type="button" onclick="filterCategory('under50')" id="tab-under50" class="cat-tab tab-underline">Under $50 (13)</button>
           </div>
 
-          <!-- Quick Topic Chips (Static, Natural Replacement for Marquee) -->
-          <div class="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
-            <span class="micro-label text-[var(--app-text-muted)] mr-1 shrink-0">Quick filter:</span>
-            <button type="button" onclick="quickSearchTag('Monitor')" class="text-xs px-3 py-1 rounded-full border border-[var(--app-border)] text-[var(--app-text-secondary)] hover:text-[var(--app-text)] hover:border-[var(--app-text)] transition-colors shrink-0">Monitor Lights</button>
-            <button type="button" onclick="quickSearchTag('Wireless')" class="text-xs px-3 py-1 rounded-full border border-[var(--app-border)] text-[var(--app-text-secondary)] hover:text-[var(--app-text)] hover:border-[var(--app-text)] transition-colors shrink-0">Wireless</button>
-            <button type="button" onclick="quickSearchTag('Microphone')" class="text-xs px-3 py-1 rounded-full border border-[var(--app-border)] text-[var(--app-text-secondary)] hover:text-[var(--app-text)] hover:border-[var(--app-text)] transition-colors shrink-0">Microphones</button>
-            <button type="button" onclick="quickSearchTag('Purifier')" class="text-xs px-3 py-1 rounded-full border border-[var(--app-border)] text-[var(--app-text-secondary)] hover:text-[var(--app-text)] hover:border-[var(--app-text)] transition-colors shrink-0">Air Purifiers</button>
-            <button type="button" onclick="quickSearchTag('MagSafe')" class="text-xs px-3 py-1 rounded-full border border-[var(--app-border)] text-[var(--app-text-secondary)] hover:text-[var(--app-text)] hover:border-[var(--app-text)] transition-colors shrink-0">MagSafe</button>
-            <button type="button" onclick="quickSearchTag('Cable')" class="text-xs px-3 py-1 rounded-full border border-[var(--app-border)] text-[var(--app-text-secondary)] hover:text-[var(--app-text)] hover:border-[var(--app-text)] transition-colors shrink-0">Cable Clips</button>
-            <button type="button" onclick="quickSearchTag('Cleaning')" class="text-xs px-3 py-1 rounded-full border border-[var(--app-border)] text-[var(--app-text-secondary)] hover:text-[var(--app-text)] hover:border-[var(--app-text)] transition-colors shrink-0">Cleaning Kits</button>
-          </div>
+          <!-- Quiet Search, Topic Links & Sort -->
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-3 flex-1">
+              <div class="relative w-full sm:w-64">
+                <svg class="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-[var(--muted)] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="text" id="searchInputCatalog" oninput="syncSearchInputs(this.value)" placeholder="Filter by product or keyword..."
+                       class="input-flat w-full pl-8 pr-3 py-2 text-xs">
+              </div>
 
-          <!-- Search + Sort Bar -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-            <div class="relative flex-1 max-w-md">
-              <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--app-text-muted)] text-[11px]"></i>
-              <input type="text" id="searchInputCatalog" oninput="syncSearchInputs(this.value)" placeholder="Filter by name, brand, or spec..."
-                     class="input-clean w-full pl-9 pr-4 py-2 text-xs">
+              <div class="flex items-center gap-3 overflow-x-auto text-[12px] text-[var(--muted)] no-scrollbar">
+                <button type="button" onclick="quickSearchTag('Monitor')" class="hover:text-[var(--ink)] underline-offset-4 hover:underline shrink-0">Monitor</button>
+                <button type="button" onclick="quickSearchTag('Wireless')" class="hover:text-[var(--ink)] underline-offset-4 hover:underline shrink-0">Wireless</button>
+                <button type="button" onclick="quickSearchTag('Mic')" class="hover:text-[var(--ink)] underline-offset-4 hover:underline shrink-0">Mics</button>
+                <button type="button" onclick="quickSearchTag('Purifier')" class="hover:text-[var(--ink)] underline-offset-4 hover:underline shrink-0">Air</button>
+                <button type="button" onclick="quickSearchTag('Cable')" class="hover:text-[var(--ink)] underline-offset-4 hover:underline shrink-0">Cables</button>
+                <button type="button" onclick="quickSearchTag('Clean')" class="hover:text-[var(--ink)] underline-offset-4 hover:underline shrink-0">Cleaning</button>
+              </div>
             </div>
 
-            <div class="flex items-center gap-2 justify-end">
-              <label for="sortSelect" class="micro-label text-[var(--app-text-muted)]">Sort</label>
+            <div class="flex items-center gap-2 shrink-0">
+              <label for="sortSelect" class="text-[12px] text-[var(--muted)]">Sort</label>
               <select id="sortSelect" onchange="sortProducts()"
-                      class="input-clean px-3.5 py-2 text-xs font-medium cursor-pointer">
-                <option value="featured">Featured order</option>
-                <option value="name-asc">Name: A to Z</option>
-                <option value="name-desc">Name: Z to A</option>
+                      class="input-flat px-3 py-2 text-xs font-medium cursor-pointer">
+                <option value="featured">Curated order</option>
+                <option value="name-asc">Name A–Z</option>
+                <option value="name-desc">Name Z–A</option>
               </select>
             </div>
           </div>
         </div>
 
         <!-- Product Grid -->
-        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-11"></div>
       </section>
 
     </div>
 
     <!-- BLOG & GUIDES VIEW -->
-    <div id="blog-view" class="hidden space-y-8" style="padding-top: var(--spacing-xxxl); padding-bottom: var(--spacing-section);">
-      <div class="max-w-xl space-y-2 border-b border-[var(--app-border)] pb-5">
-        <span class="micro-label text-[var(--app-text-muted)]">Editorial</span>
-        <h1 class="heading-display" style="font-size: clamp(26px, 3.2vw, 36px);">Buying Guides</h1>
-        <p class="text-sm text-[var(--app-text-secondary)]">Practical roundups and setup notes for remote workspaces and everyday tech.</p>
+    <div id="blog-view" class="hidden py-12 sm:py-16 space-y-10">
+      <div class="max-w-xl space-y-2 border-b border-[var(--line)] pb-6">
+        <h1 class="font-editorial text-[34px] sm:text-[42px] font-normal leading-tight">Buying Guides</h1>
+        <p class="text-[14px] text-[var(--prose)]">Short field notes on building a clean workspace without buying unnecessary gear.</p>
       </div>
 
-      <div id="blog-list" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      <div id="blog-list" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
 
-      <article id="blog-detail" class="hidden surface-card p-6 sm:p-10 max-w-3xl mx-auto space-y-6" style="border-radius: var(--radius-xxl);">
-        <button type="button" onclick="hideBlogDetail()" class="text-xs font-medium text-[var(--app-text-secondary)] hover:text-[var(--app-text)] inline-flex items-center gap-1.5">
-          &larr; Back to all guides
+      <article id="blog-detail" class="hidden max-w-2xl mx-auto space-y-6">
+        <button type="button" onclick="hideBlogDetail()" class="text-[13px] font-medium text-[var(--muted)] hover:text-[var(--ink)] transition-colors">
+          &larr; Back to guides
         </button>
         <div id="blog-detail-content"></div>
       </article>
@@ -614,46 +479,48 @@
 
   </main>
 
-  <!-- PRODUCT PREVIEW MODAL (CLEAN EDITORIAL SHEET) -->
-  <div id="productPreviewModal" onclick="if(event.target === this) closeModal('productPreviewModal')" class="fixed inset-0 bg-black/55 z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-[var(--app-bg)] border border-[var(--app-border)] w-full max-w-lg max-h-[90vh] overflow-y-auto p-5 sm:p-7 space-y-5" style="border-radius: var(--radius-xxl);">
+  <!-- PRODUCT PREVIEW MODAL -->
+  <div id="productPreviewModal" onclick="if(event.target === this) closeModal('productPreviewModal')" class="fixed inset-0 bg-black/50 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-[var(--bg)] border border-[var(--line)] rounded-[var(--radius-lg)] w-full max-w-lg max-h-[90vh] overflow-y-auto p-5 sm:p-7 space-y-5">
 
       <div class="flex items-center justify-between gap-3">
-        <span id="modalProductCategory" class="micro-label text-[var(--app-text-muted)]"></span>
-        <button type="button" onclick="closeModal('productPreviewModal')" aria-label="Close preview"
-                class="w-8 h-8 rounded-full border border-[var(--app-border)] text-[var(--app-text)] hover:border-[var(--app-text)] flex items-center justify-center text-lg leading-none cursor-pointer shrink-0">
+        <span id="modalProductCategory" class="text-[12px] text-[var(--muted)]"></span>
+        <button type="button" onclick="closeModal('productPreviewModal')" aria-label="Close modal"
+                class="w-8 h-8 rounded-[var(--radius-sm)] border border-[var(--line)] text-[var(--ink)] hover:border-[var(--ink)] flex items-center justify-center text-lg leading-none cursor-pointer shrink-0">
           &times;
         </button>
       </div>
 
-      <div class="product-stage h-56 sm:h-64 flex items-center justify-center p-6">
-        <img id="modalProductImg" src="" alt="Product Preview" class="max-h-full max-w-full object-contain">
+      <div class="photo-frame">
+        <img id="modalProductImg" src="" alt="Product photo">
       </div>
 
       <div class="space-y-2">
-        <h2 id="modalProductTitle" class="text-lg sm:text-xl font-semibold tracking-tight leading-snug text-[var(--app-text)]"></h2>
-        <p id="modalProductDesc" class="text-[13px] leading-relaxed text-[var(--app-text-secondary)]"></p>
+        <h2 id="modalProductTitle" class="font-editorial text-[24px] leading-snug"></h2>
+        <p id="modalProductDesc" class="text-[14px] leading-relaxed text-[var(--prose)]"></p>
       </div>
 
-      <div class="pt-4 border-t border-[var(--app-border)] space-y-2.5">
-        <h4 class="micro-label text-[var(--app-text-muted)]">Why we recommend it</h4>
-        <ul id="modalWhyWeLoveIt" class="space-y-2 text-[13px] text-[var(--app-prose)]"></ul>
+      <div class="pt-4 border-t border-[var(--line)] space-y-2.5">
+        <h3 class="text-[12px] font-medium text-[var(--ink)]">Key details</h3>
+        <ul id="modalWhyWeLoveIt" class="space-y-2 text-[13px] text-[var(--prose)]"></ul>
       </div>
 
       <div id="modalProductFeatures" class="flex flex-wrap gap-1.5"></div>
 
-      <div class="pt-4 border-t border-[var(--app-border)] space-y-3">
-        <p class="text-[11px] text-[var(--app-text-muted)] text-center">
-          <strong class="text-[var(--app-text)]">#ad</strong> &bull; As an Amazon Associate, I earn from qualifying purchases.
+      <p id="modalProductNote" class="text-[12px] text-[var(--muted)] italic pt-1 hidden"></p>
+
+      <div class="pt-4 border-t border-[var(--line)] space-y-3">
+        <p class="text-[11px] text-[var(--muted)] text-center">
+          <strong class="text-[var(--ink)]">#ad</strong> &middot; As an Amazon Associate, I earn from qualifying purchases.
         </p>
         <div class="flex items-center gap-2.5">
           <a id="modalProductLink" href="#" target="_blank" rel="nofollow sponsored noopener noreferrer"
-             class="btn-primary flex-1 py-3.5 text-center inline-flex items-center justify-center gap-2">
-            Check Price on Amazon <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+             class="btn-ink flex-1 py-3 text-center inline-flex items-center justify-center gap-1.5">
+            Check price on Amazon <span aria-hidden="true">&nearr;</span>
           </a>
-          <button type="button" id="modalShareBtn" onclick="copyCurrentModalLink()" title="Copy product link"
-                  class="btn-secondary w-11 h-11 flex items-center justify-center shrink-0">
-            <i class="fa-regular fa-share-from-square text-xs"></i>
+          <button type="button" onclick="copyCurrentModalLink()" title="Copy product link" aria-label="Copy link"
+                  class="btn-outline w-11 h-11 flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
           </button>
         </div>
       </div>
@@ -662,105 +529,90 @@
   </div>
 
   <!-- ABOUT MODAL -->
-  <div id="aboutModal" onclick="if(event.target === this) closeModal('aboutModal')" class="fixed inset-0 bg-black/55 z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-[var(--app-bg)] border border-[var(--app-border)] max-w-md w-full p-6 sm:p-8 space-y-4" style="border-radius: var(--radius-xxl);">
-      <div class="flex items-center justify-between border-b border-[var(--app-border)] pb-4">
+  <div id="aboutModal" onclick="if(event.target === this) closeModal('aboutModal')" class="fixed inset-0 bg-black/50 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-[var(--bg)] border border-[var(--line)] rounded-[var(--radius-lg)] max-w-md w-full p-6 sm:p-7 space-y-4">
+      <div class="flex items-center justify-between border-b border-[var(--line)] pb-4">
         <div class="flex items-center gap-3">
-          <img src="./profile.jpg" alt="Curator Profile"
-               onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=TF&background=121212&color=ffffff&bold=true';"
-               class="w-10 h-10 rounded-full object-cover border border-[var(--app-border)]">
+          <img src="./profile.jpg" alt="Tech Finds & Essentials"
+               onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%231A1917%22/%3E%3Ctext x=%2250%25%22 y=%2254%25%22 text-anchor=%22middle%22 fill=%22%23FAF9F6%22 font-family=%22Georgia,serif%22 font-size=%2224%22%3ETF%3C/text%3E%3C/svg%3E';"
+               class="w-9 h-9 rounded-full object-cover border border-[var(--line)]">
           <div>
-            <h3 class="text-sm font-semibold text-[var(--app-text)] leading-tight">Tech Finds & Essentials</h3>
-            <span class="micro-label text-[var(--app-text-muted)]">Independent Curator</span>
+            <h3 class="text-sm font-semibold text-[var(--ink)] leading-tight">Tech Finds & Essentials</h3>
+            <span class="text-[12px] text-[var(--muted)]">Independent catalog</span>
           </div>
         </div>
-        <button type="button" onclick="closeModal('aboutModal')" class="w-8 h-8 rounded-full border border-[var(--app-border)] text-[var(--app-text)] flex items-center justify-center text-base">&times;</button>
+        <button type="button" onclick="closeModal('aboutModal')" aria-label="Close about" class="w-8 h-8 rounded-[var(--radius-sm)] border border-[var(--line)] text-[var(--ink)] flex items-center justify-center text-lg leading-none">&times;</button>
       </div>
-      <p class="text-[13px] leading-relaxed text-[var(--app-prose)]">
-        <strong class="font-medium text-[var(--app-text)]">Tech Finds & Essentials</strong> is an independent discovery catalog built for remote workers, desk setup builders, and everyday tech enthusiasts.
+      <p class="text-[13.5px] leading-relaxed text-[var(--prose)]">
+        A small, focused catalog for remote workers and desk builders who prefer sorting through 24 dependable options instead of thousands of marketplace listings.
       </p>
-      <p class="text-[13px] leading-relaxed text-[var(--app-text-secondary)]">
-        Every product is selected for practical utility, build quality, and clean visual fit so you spend less time sifting through listings.
+      <p class="text-[13.5px] leading-relaxed text-[var(--muted)]">
+        Every button links straight to Amazon, where live pricing, stock, and buyer reviews are kept up to date.
       </p>
-      <div class="p-3.5 rounded-[var(--radius-md)] border border-[var(--app-border)] bg-[var(--app-card)]">
-        <p class="text-xs text-[var(--app-text-secondary)] leading-relaxed">
-          All outbound buttons lead directly to Amazon product pages where live pricing, reviews, and availability are maintained.
-        </p>
-      </div>
-      <button type="button" onclick="closeModal('aboutModal')" class="btn-secondary w-full py-2.5">Close</button>
+      <button type="button" onclick="closeModal('aboutModal')" class="btn-outline w-full py-2.5">Close</button>
     </div>
   </div>
 
   <!-- FOOTER -->
-  <footer class="border-t border-[var(--app-border)] bg-[var(--app-card)] px-4 sm:px-6 pt-12 pb-8 mt-8">
+  <footer class="border-t border-[var(--line)] px-4 sm:px-6 lg:px-8 pt-12 pb-10 mt-10">
     <div class="max-w-6xl mx-auto space-y-8">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
         <div class="space-y-3 md:col-span-2">
-          <div class="flex items-center gap-2.5">
-            <img src="./profile.jpg" alt="Tech Finds"
-                 onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=TF&background=121212&color=ffffff&bold=true';"
-                 class="w-7 h-7 rounded-full object-cover border border-[var(--app-border)]">
-            <span class="text-sm font-semibold text-[var(--app-text)]">Tech Finds & Essentials</span>
-          </div>
-          <p class="text-xs leading-relaxed text-[var(--app-text-secondary)] max-w-sm">
-            Independent technology guides and curated desk, smart home, and creator essentials.
+          <span class="font-editorial text-[20px] block">Tech Finds & Essentials</span>
+          <p class="text-[13px] leading-relaxed text-[var(--muted)] max-w-sm">
+            Desk setup hardware, smart home pieces, and creator tools—organized into four boards matching our Pinterest page.
           </p>
           <a href="https://www.pinterest.com/techfinds_essentials" target="_blank" rel="noopener noreferrer"
-             class="btn-secondary inline-flex items-center gap-2 px-4 py-2 text-xs">
-            <i class="fa-brands fa-pinterest-p"></i> Follow on Pinterest
+             class="inline-block text-[13px] font-medium text-[var(--ink)] underline underline-offset-4 decoration-[var(--line-strong)] hover:decoration-[var(--ink)] pt-1">
+            Follow on Pinterest &nearr;
           </a>
         </div>
 
         <div>
-          <h4 class="micro-label text-[var(--app-text-muted)] mb-3">Collections</h4>
-          <ul class="space-y-2 text-xs text-[var(--app-text-secondary)]">
-            <li><a href="#" onclick="showSection('home'); filterCategory('desk', true); return false;" class="hover:text-[var(--app-text)]">Aesthetic Desk Setup</a></li>
-            <li><a href="#" onclick="showSection('home'); filterCategory('smart', true); return false;" class="hover:text-[var(--app-text)]">Smart Home & Office</a></li>
-            <li><a href="#" onclick="showSection('home'); filterCategory('creator', true); return false;" class="hover:text-[var(--app-text)]">Creator & Vlogging Gear</a></li>
-            <li><a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="hover:text-[var(--app-text)]">Budget-Friendly Finds</a></li>
+          <h4 class="text-[12px] font-medium text-[var(--ink)] mb-3">Collections</h4>
+          <ul class="space-y-2 text-[13px] text-[var(--muted)]">
+            <li><a href="#" onclick="showSection('home'); filterCategory('desk', true); return false;" class="hover:text-[var(--ink)]">Desk Setup</a></li>
+            <li><a href="#" onclick="showSection('home'); filterCategory('smart', true); return false;" class="hover:text-[var(--ink)]">Smart Home</a></li>
+            <li><a href="#" onclick="showSection('home'); filterCategory('creator', true); return false;" class="hover:text-[var(--ink)]">Creator Gear</a></li>
+            <li><a href="#" onclick="showSection('home'); filterCategory('under50', true); return false;" class="hover:text-[var(--ink)]">Under $50</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="micro-label text-[var(--app-text-muted)] mb-3">Site</h4>
-          <ul class="space-y-2 text-xs text-[var(--app-text-secondary)]">
-            <li><a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-[var(--app-text)]">Home</a></li>
-            <li><a href="#" onclick="showSection('blog'); return false;" class="hover:text-[var(--app-text)]">Buying Guides</a></li>
-            <li><a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-[var(--app-text)]">About</a></li>
-            <li><button type="button" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="hover:text-[var(--app-text)]">Back to top &uarr;</button></li>
+          <h4 class="text-[12px] font-medium text-[var(--ink)] mb-3">Site</h4>
+          <ul class="space-y-2 text-[13px] text-[var(--muted)]">
+            <li><a href="#" onclick="showSection('home'); window.scrollTo({top:0, behavior:'smooth'}); return false;" class="hover:text-[var(--ink)]">Home</a></li>
+            <li><a href="#" onclick="showSection('blog'); return false;" class="hover:text-[var(--ink)]">Buying Guides</a></li>
+            <li><a href="#" onclick="openModal('aboutModal'); return false;" class="hover:text-[var(--ink)]">About</a></li>
+            <li><button type="button" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="hover:text-[var(--ink)]">Back to top &uarr;</button></li>
           </ul>
         </div>
       </div>
 
       <!-- MANDATORY AMAZON ASSOCIATES DISCLOSURE & TRADEMARK STATEMENT -->
-      <div class="p-4 sm:p-5 rounded-[var(--radius-lg)] border border-[var(--app-border)] bg-[var(--app-bg)] text-xs text-[var(--app-text-secondary)] leading-relaxed space-y-1.5">
-        <h5 class="font-medium text-[var(--app-text)]">Amazon Associate Program & Trademark Disclosure</h5>
+      <div class="pt-6 border-t border-[var(--line)] text-[12px] text-[var(--muted)] leading-relaxed space-y-1.5 max-w-3xl">
         <p>
-          As an Amazon Associate I earn from qualifying purchases. When you click links on this site and buy on Amazon, we may earn a small commission at no additional cost to you. Prices and availability are subject to change on Amazon.
+          <strong class="font-medium text-[var(--ink)]">Amazon Associate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Clicking links on this site may generate a small commission at no additional cost to you. Prices and availability are subject to change on Amazon.
         </p>
-        <p class="text-[var(--app-text)]">
+        <p>
           Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.
         </p>
       </div>
 
-      <div class="border-t border-[var(--app-border)] pt-6 text-center text-[11px] text-[var(--app-text-muted)]">
-        <p>&copy; 2026 Tech Finds & Essentials. All rights reserved.</p>
-      </div>
+      <p class="text-[11px] text-[var(--muted)]">&copy; 2026 Tech Finds & Essentials.</p>
     </div>
   </footer>
 
-  <!-- SUBTLE SHARE TOAST -->
   <div id="toastNotice" class="toast-notice" role="status" aria-live="polite">Link copied</div>
 
   <script>
     // =========================================================================
-    // 1. THEME TOGGLE (LIGHT #ffffff <-> DARK #121212)
+    // 1. THEME TOGGLE
     // =========================================================================
     function syncThemeIcon() {
-      const icon = document.getElementById('themeToggleIcon');
-      if (!icon) return;
       const isDark = document.documentElement.classList.contains('dark');
-      icon.className = isDark ? 'fa-regular fa-sun text-xs' : 'fa-regular fa-moon text-xs';
+      document.getElementById('iconMoon')?.classList.toggle('hidden', isDark);
+      document.getElementById('iconSun')?.classList.toggle('hidden', !isDark);
     }
 
     function toggleTheme() {
@@ -770,12 +622,15 @@
     }
 
     // =========================================================================
-    // 2. AFFILIATE LINK & SHARE HELPERS
+    // 2. AFFILIATE LINK, ESCAPE & SHARE HELPERS
     // =========================================================================
     function getAffiliateUrl(link) {
       if (link.includes('tag=')) return link;
-      const separator = link.includes('?') ? '&' : '?';
-      return `${link}${separator}tag=techfinds1405-20`;
+      return `${link}${link.includes('?') ? '&' : '?'}tag=techfinds1405-20`;
+    }
+
+    function escapeAttr(str) {
+      return String(str).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     }
 
     let toastTimer = null;
@@ -808,8 +663,7 @@
 
     function copyProductShareLink(event, id) {
       if (event) event.stopPropagation();
-      const shareUrl = `${window.location.origin}${window.location.pathname}?product=${id}`;
-      copyTextToClipboard(shareUrl);
+      copyTextToClipboard(`${window.location.origin}${window.location.pathname}?product=${id}`);
     }
 
     let currentModalProductId = null;
@@ -818,454 +672,450 @@
       copyProductShareLink(null, currentModalProductId);
     }
 
-    function checkUrlForProductDeepLink() {
-      const params = new URLSearchParams(window.location.search);
-      const pid = parseInt(params.get('product'), 10);
-      if (pid && products.some(p => p.id === pid)) {
-        setTimeout(() => openProductPreview(pid), 250);
-      }
-    }
-
     // =========================================================================
-    // 3. COMPLETE 24-PRODUCT DATABASE
+    // 3. 24-PRODUCT DATABASE (CONCISE HUMAN COPY + FULL SEARCH TERMS)
     // =========================================================================
     const products = [
-      // Aesthetic Desk Setup (6)
+      // Desk Setup (6)
       {
         id: 1,
-        title: "BenQ ScreenBar Halo 2 LED Monitor Light Bar",
+        title: "BenQ ScreenBar Halo 2",
         category: "desk",
-        categoryLabel: "Aesthetic Desk Setup",
+        categoryLabel: "Desk Setup",
         isUnder50: false,
-        desc: "Premium auto-dimming monitor light bar with backlight and wireless desktop controller for zero screen glare.",
-        tag: "Editor's Pick",
+        desc: "Monitor light bar with rear backlight and a wireless desktop dial.",
         image: "./benq-lightbar.jpg",
         link: "https://link.amazon/B0ghSJShX",
-        features: ["Wireless Controller", "Auto-Dimming Sensor", "Backlight Ambience"],
+        searchTerms: "benq led monitor light bar lamp glare auto dimming sensor",
+        features: ["Wireless Dial", "Auto-Dimming Sensor", "Rear Backlight"],
         whyWeLoveIt: [
-          "Eliminates glare cleanly on both flat and curved monitors",
-          "Includes tactile wireless desktop dial for smooth brightness adjustment",
-          "Backlight diffusion helps reduce eye strain during late-night work sessions"
+          "Casts light across the desk instead of reflecting on flat or curved screens",
+          "Desktop dial lets you adjust brightness and warmth without reaching up",
+          "Rear wall backlight softens contrast when working late"
         ],
         isTopPick: true
       },
       {
         id: 2,
-        title: "Govee Smart Light Bar, RGBICWW TV Lights for Living Room, Gaming, Black",
+        title: "Govee Smart Light Bars",
         category: "desk",
-        categoryLabel: "Aesthetic Desk Setup",
+        categoryLabel: "Desk Setup",
         isUnder50: false,
-        desc: "Dynamic ambient backlighting for monitors and desks with smart app voice control and music sync.",
-        tag: "Curator Pick",
+        desc: "Dual vertical LED bars for soft wall backlighting behind monitors or TVs.",
         image: "./govee-lightbar.jpg",
         link: "https://link.amazon/B00WAHL1T",
-        features: ["RGBICWW Color Sync", "Alexa & Google Control", "Music Mode"],
+        searchTerms: "govee smart light bar rgbicww tv living room gaming black alexa google",
+        features: ["RGBICWW Color", "Alexa & Google", "Music Mode"],
         whyWeLoveIt: [
-          "Dynamic RGBIC color blending for a cozy desk and gaming atmosphere",
-          "Hands-free voice control via Google Assistant and Alexa",
-          "Built-in mic syncs lighting patterns to desktop music audio"
+          "Sits upright behind screens without taking over desk front space",
+          "Pairs with Alexa and Google Assistant for hands-free toggling",
+          "Includes multi-color scene presets and audio sync in the app"
         ],
         isTopPick: false
       },
       {
         id: 3,
-        title: "Nordik Leather Desk Mat - Pebble Black - Large Leather Desk Pad 35x17 in",
+        title: "Nordik Leather Desk Mat (35 × 17 in)",
         category: "desk",
-        categoryLabel: "Aesthetic Desk Setup",
+        categoryLabel: "Desk Setup",
         isUnder50: true,
-        desc: "Waterproof extended vegan leather desk pad with built-in cable organizer for clean workspaces.",
-        tag: "Under $50",
+        desc: "Waterproof pebble-black vegan leather mat with a built-in cable clip.",
         image: "./nordik-deskmat.jpg",
         link: "https://link.amazon/B02LMJUGE",
-        features: ["35x17 Inch Size", "Waterproof Vegan Leather", "Integrated Cable Clip"],
+        searchTerms: "nordik leather desk pad mat pebble black 35x17 waterproof cable organizer",
+        features: ["35 × 17 Inches", "Vegan Leather", "Built-in Cable Clip"],
         whyWeLoveIt: [
-          "Waterproof surface shields desk against spills and coffee stains",
-          "Integrated magnetic cable clip keeps charger cords neatly in place",
-          "Smooth leather texture allows precision mouse tracking"
+          "Large enough to hold a full keyboard and mouse with room to spare",
+          "Integrated clip keeps a charging cable from sliding off the back",
+          "Wipe-clean surface protects wood desks from mug rings"
         ],
+        note: "Check your desk depth first if you work on a compact table.",
         isTopPick: false
       },
       {
         id: 4,
-        title: "Logitech MX Master 3S Bluetooth Wireless Mouse No Receiver - Graphite",
+        title: "Logitech MX Master 3S (Graphite)",
         category: "desk",
-        categoryLabel: "Aesthetic Desk Setup",
+        categoryLabel: "Desk Setup",
         isUnder50: false,
-        desc: "Ergonomic quiet performance mouse with 8K DPI tracking and MagSpeed electromagnetic scrolling.",
-        tag: "Editor's Pick",
+        desc: "Quiet-click wireless mouse with contoured grip and fast magnetic scroll wheel.",
         image: "./mx-master-3s.jpg",
         link: "https://link.amazon/B0gvthnUC",
-        features: ["8K DPI Darkfield", "Quiet Click Tech", "MagSpeed Scrolling"],
+        searchTerms: "logitech mx master 3s bluetooth wireless mouse no receiver graphite 8k dpi ergonomic",
+        features: ["8K DPI Tracking", "Quiet Clicks", "MagSpeed Scroll"],
         whyWeLoveIt: [
-          "Quiet click switches keep shared workspaces distraction-free",
-          "MagSpeed scroll wheel glides through long documents effortlessly",
-          "Ergonomic palm support minimizes wrist fatigue"
+          "Low-noise clicks fit quiet offices and late-night work",
+          "Electromagnetic scroll wheel switches between line-by-line and free spin",
+          "Sculpted thumb rest supports long editing or spreadsheet days"
         ],
+        note: "This listing is the Bluetooth version without a USB receiver included.",
         isTopPick: true
       },
       {
         id: 5,
-        title: "Logitech POP Keys Wireless Mechanical Keyboard with Emoji Keys - Rose",
+        title: "Logitech POP Keys (Rose)",
         category: "desk",
-        categoryLabel: "Aesthetic Desk Setup",
+        categoryLabel: "Desk Setup",
         isUnder50: false,
-        desc: "Tactile mechanical typewriter-style keyboard featuring customizable emoji keys and multi-device connection.",
-        tag: "Design Pick",
+        desc: "Compact Bluetooth mechanical keyboard with rounded keys and swappable emoji caps.",
         image: "./pop-keys.jpg",
         link: "https://link.amazon/B0cjMqavJ",
-        features: ["Mechanical Tactile", "Custom Emoji Keys", "Multi-Device Switch"],
+        searchTerms: "logitech pop keys wireless mechanical keyboard emoji rose typewriter",
+        features: ["Tactile Mechanical", "8 Emoji Caps", "3-Device Pairing"],
         whyWeLoveIt: [
-          "Satisfying typewriter tactile feedback with mechanical switches",
-          "Includes 8 swappable emoji keycaps for quick expressiveness",
-          "Pairs with up to 3 devices simultaneously via Bluetooth"
+          "Pairs to three devices so you can jump from laptop to tablet quickly",
+          "Rounded keycaps give pronounced tactile feedback when typing",
+          "Ships with swappable shortcut caps for quick customization"
         ],
+        note: "Mechanical switches are louder than laptop or membrane keys.",
         isTopPick: false
       },
       {
         id: 21,
-        title: "HUANUO Dual Monitor Stand - Full Adjustable Monitor Desk Mount Swivel Vesa Bracket with C Clamp, Grommet Mounting Base for 13 to 32 Inch Computer Screens - Each Arm Holds 4.4 to 19.8lbs - White",
+        title: "HUANUO Dual Monitor Arm (White)",
         category: "desk",
-        categoryLabel: "Aesthetic Desk Setup",
+        categoryLabel: "Desk Setup",
         isUnder50: false,
-        desc: "Full-motion white gas spring dual monitor desk mount supporting two 13 to 32 inch screens with C-clamp and grommet base.",
-        tag: "Curator Pick",
+        desc: "Gas-spring desk mount holding two 13–32 inch monitors above the tabletop.",
         image: "./huanuo-dual-monitor-stand.jpg",
         link: "https://link.amazon/B08RgEt6J",
-        features: ["13–32 Inch Screens", "Gas Spring Arms", "C-Clamp & Grommet"],
+        searchTerms: "huanuo dual monitor stand adjustable vesa c clamp grommet mount 13 32 white",
+        features: ["13–32 in Screens", "4.4–19.8 lbs/Arm", "C-Clamp & Grommet"],
         whyWeLoveIt: [
-          "Smooth gas spring arms adjust effortlessly to ergonomic eye level",
-          "Frees up valuable desktop surface area compared to standard monitor stands",
-          "Clean matte white finish elevates minimalist and modern desk setups"
+          "Frees the tabletop space normally eaten by wide factory stands",
+          "Gas-spring arms adjust height and swivel angle on the fly",
+          "Includes both C-clamp and grommet mounting hardware"
         ],
         isTopPick: false
       },
 
-      // Smart Home & Office (6)
+      // Smart Home (6)
       {
         id: 6,
-        title: "Govee Smart TV LED Backlight Strip, RGBIC for 40-50inch TVs",
+        title: "Govee TV LED Backlight Strip (40–50 in)",
         category: "smart",
-        categoryLabel: "Smart Home & Office",
+        categoryLabel: "Smart Home",
         isUnder50: true,
-        desc: "Color-matching RGBIC ambient LED light strip with smart assistant integration.",
-        tag: "Under $50",
+        desc: "USB-powered RGBIC strip with WiFi app control for medium televisions.",
         image: "./govee-tv-backlight.jpg",
         link: "https://link.amazon/B04vTWGIT",
-        features: ["RGBIC Technology", "WiFi App Control", "For 40-50 in TVs"],
+        searchTerms: "govee smart tv led backlight strip rgbic 40 50 inch wifi",
+        features: ["40–50 in TVs", "WiFi App", "USB Powered"],
         whyWeLoveIt: [
-          "RGBIC technology displays multiple colors simultaneously",
-          "Automated smart timers and scenes controlled via smartphone",
-          "USB powered design plugs straight into TV or monitor ports"
+          "Shows multiple color zones along the strip rather than one flat hue",
+          "Sets automatic evening schedules inside the mobile app",
+          "Powers directly off a TV or monitor USB port"
         ],
         isTopPick: false
       },
       {
         id: 7,
-        title: "Anker MagSafe Charger Compatible, MagGo 3-in-1 Qi2 15W Charging Station",
+        title: "Anker MagGo 3-in-1 Qi2 Station",
         category: "smart",
-        categoryLabel: "Smart Home & Office",
+        categoryLabel: "Smart Home",
         isUnder50: false,
-        desc: "Ultra-compact foldable 15W Qi2 fast wireless charger for iPhone, Apple Watch, and AirPods.",
-        tag: "Curator Pick",
+        desc: "Foldable 15W Qi2 magnetic charger for iPhone, Apple Watch, and AirPods.",
         image: "./anker-magsafe-charger.jpg",
         link: "https://link.amazon/B0aBqbJ9T",
-        features: ["Qi2 15W Fast Charge", "Foldable Travel Design", "3-in-1 Charging Pad"],
+        searchTerms: "anker magsafe charger maggo 3 in 1 qi2 15w wireless charging station travel iphone watch airpods",
+        features: ["15W Qi2 Wireless", "Foldable Body", "3 Devices at Once"],
         whyWeLoveIt: [
-          "Qi2 15W wireless charging delivers fast magnetic power",
-          "Folds down to a pocketable size for travel portability",
-          "Charges iPhone, Apple Watch, and AirPods simultaneously"
+          "Replaces three separate bedside or travel cables with one pad",
+          "Folds flat into a compact footprint for packing",
+          "Tilted magnetic puck holds the phone readable while charging"
         ],
         isTopPick: false
       },
       {
         id: 8,
-        title: "Quntis Computer Monitor Lamp, Screen Monitor Light Bar for Eye Caring, USB Reading LED Task Lamp",
+        title: "Quntis Monitor Light Bar",
         category: "smart",
-        categoryLabel: "Smart Home & Office",
+        categoryLabel: "Smart Home",
         isUnder50: true,
-        desc: "Auto-dimming space-saving LED monitor lamp designed to eliminate glare during late work sessions.",
-        tag: "Editor's Pick",
+        desc: "Budget USB-powered LED screen bar with auto-dimming and touch controls.",
         image: "./quntis-monitor-lamp.jpg",
         link: "https://link.amazon/B02lpvSsp",
-        features: ["Eye-Caring Anti-Glare", "Auto-Dimming Sensor", "Touch Stepless Control"],
+        searchTerms: "quntis computer monitor lamp screen light bar eye caring usb reading led",
+        features: ["USB Powered", "Auto-Dimming", "Touch Control"],
         whyWeLoveIt: [
-          "Asymmetric optical design prevents reflection on glossy screens",
-          "Built-in light sensor automatically adjusts optimal desk brightness",
-          "Saves desk space by mounting securely on top of monitors"
+          "Clips directly onto the top bezel with no extra base on the desk",
+          "Angled lens aims downward to cut glare on glossy monitors",
+          "Practical lower-cost alternative to higher-priced screen bars"
         ],
         isTopPick: true
       },
       {
         id: 9,
-        title: "Govee Smart Plug with Energy Monitoring, WiFi Bluetooth Outlet, 2 Pack",
+        title: "Govee Smart Plug, 2-Pack",
         category: "smart",
-        categoryLabel: "Smart Home & Office",
+        categoryLabel: "Smart Home",
         isUnder50: true,
-        desc: "Track energy consumption and automate home appliances via smartphone timers and voice control.",
-        tag: "Under $50",
+        desc: "Compact WiFi/Bluetooth outlets with power tracking and timers.",
         image: "./govee-smart-plug.jpg",
         link: "https://link.amazon/B0evVFOrQ",
-        features: ["Energy Monitoring", "WiFi & Bluetooth Dual", "Timer & Schedule App"],
+        searchTerms: "govee smart plug energy monitoring wifi bluetooth outlet 2 pack timer",
+        features: ["Energy Tracking", "WiFi + Bluetooth", "2-Pack"],
         whyWeLoveIt: [
-          "Monitors real-time electrical usage via mobile app",
-          "Creates custom automatic power-on/off routines",
-          "Compact housing leaves second wall outlet completely free"
+          "Tracks wattage draw inside the app for lamps or desk strips",
+          "Sets simple daily schedules for lamps or coffee setups",
+          "Slim housing avoids blocking the neighboring wall socket"
         ],
         isTopPick: false
       },
       {
         id: 10,
-        title: "Levoit Air Purifiers for Bedroom Home Pets Dorm Room, Small Air Purifiers",
+        title: "Levoit Compact HEPA Air Purifier",
         category: "smart",
-        categoryLabel: "Smart Home & Office",
+        categoryLabel: "Smart Home",
         isUnder50: true,
-        desc: "Whisper-quiet HEPA desktop air purifier removing dust, allergens, and pet dander.",
-        tag: "Editor's Pick",
+        desc: "Small-room HEPA purifier built for bedrooms, dorms, and home offices.",
         image: "./levoit-air-purifiers.jpg",
         link: "https://link.amazon/B01QP5CdP",
-        features: ["H13 True HEPA Filter", "Whisper Quiet 24dB", "Compact Bedroom Size"],
+        searchTerms: "levoit air purifier bedroom home pets dorm small h13 true hepa 24db",
+        features: ["H13 HEPA Filter", "24 dB Sleep Mode", "Compact Footprint"],
         whyWeLoveIt: [
-          "True HEPA filtration captures airborne dust and pet dander",
-          "Ultra-quiet sleep mode won't interrupt working concentration",
-          "Compact minimalist aesthetic fits smoothly on any desk or shelf"
+          "Small cylindrical body fits on a nightstand or corner desk shelf",
+          "Quiet 24 dB low mode stays unobtrusive during calls or sleep",
+          "Targets everyday dust and pet dander in smaller rooms"
         ],
         isTopPick: true
       },
       {
         id: 22,
-        title: "LEVOIT Smart Air Purifier for Home Large Room up to 1875 Ft² Vital 200S-P",
+        title: "Levoit Vital 200S-P Air Purifier",
         category: "smart",
-        categoryLabel: "Smart Home & Office",
+        categoryLabel: "Smart Home",
         isUnder50: false,
-        desc: "Smart large-room HEPA air purifier covering up to 1,875 sq ft with U-shaped pet hair intake, air quality monitor, and 27dB sleep mode.",
-        tag: "Curator Pick",
+        desc: "Large-room smart purifier rated up to 1,875 sq ft with wide pet-hair intake.",
         image: "./levoit-vital-200s-air-purifier.jpg",
         link: "https://link.amazon/B08Cwq9sM",
-        features: ["Up to 1875 Sq Ft", "HEPA & Pet Hair Filter", "Smart App & 27dB Sleep"],
+        searchTerms: "levoit smart air purifier large room 1875 vital 200s pet hair hepa 27db",
+        features: ["Up to 1,875 sq ft", "U-Shaped Intake", "Auto Air Sensor"],
         whyWeLoveIt: [
-          "Wide U-shaped air inlet captures airborne pet hair and dander efficiently",
-          "Built-in air quality sensor auto-adjusts fan speed in real time",
-          "Whisper-quiet 27dB sleep mode keeps large rooms fresh overnight"
+          "Built for open living rooms and multi-desk studios instead of single desks",
+          "Air quality sensor adjusts fan speed automatically as needed",
+          "Runs at 27 dB on sleep mode overnight"
         ],
         isTopPick: false
       },
 
-      // Creator & Vlogging (6)
+      // Creator Gear (6)
       {
         id: 11,
-        title: "ULANZI VL49 RGB Video Lights LED Camera Light with 3 Cold Shoe & 1/4 Screw",
+        title: "Ulanzi VL49 RGB Video Light",
         category: "creator",
-        categoryLabel: "Creator & Vlogging",
+        categoryLabel: "Creator Gear",
         isUnder50: true,
-        desc: "Portable magnetic RGB LED fill light with 2000mAh rechargeable battery for vloggers.",
-        tag: "Under $50",
+        desc: "Pocket magnetic LED fill light with 3 cold shoe mounts and USB-C battery.",
         image: "./ulanzi-vl49-rgb.jpg",
         link: "https://link.amazon/B03NQB0X8",
-        features: ["2000mAh Rechargeable", "Magnetic Back Mount", "3 Cold Shoe Mounts"],
+        searchTerms: "ulanzi vl49 rgb video light led camera cold shoe 1/4 screw 2000mah magnetic",
+        features: ["2000 mAh Battery", "Magnetic Back", "3 Cold Shoes"],
         whyWeLoveIt: [
-          "Full 360-degree HSI color spectrum for creative video lighting",
-          "Strong back magnet mounts instantly onto metal surfaces",
-          "Rechargeable USB-C battery offers portable studio fill light"
+          "Snaps onto metal shelves or rig frames via the rear magnet",
+          "Three cold shoe slots let you stack a mic or a second light",
+          "Switches between warm/cool white and full RGB tones"
         ],
         isTopPick: false
       },
       {
         id: 12,
-        title: "ULANZI Camera Tripod, Mini Flexible Phone Stand w Hidden Phone Holder",
+        title: "Ulanzi Mini Flexible Tripod",
         category: "creator",
-        categoryLabel: "Creator & Vlogging",
+        categoryLabel: "Creator Gear",
         isUnder50: true,
-        desc: "Versatile flexible octopus tripod with integrated cold shoe mount for phones and cameras.",
-        tag: "Under $50",
+        desc: "Bendable octopus legs with a hidden phone clamp and 1/4-inch mount.",
         image: "./ulanzi-camera-tripod.jpg",
         link: "https://link.amazon/B0i8N93M2",
-        features: ["Flexible Octopus Legs", "Hidden Phone Clip", "1/4 Screw Mount"],
+        searchTerms: "ulanzi camera tripod mini flexible phone stand hidden holder octopus cold shoe",
+        features: ["Flexible Legs", "Built-in Phone Clip", "1/4 in Screw"],
         whyWeLoveIt: [
-          "Ultra-flexible legs wrap securely around poles, railings, or desks",
-          "Integrated 2-in-1 phone clip and standard 1/4 camera mount",
-          "Cold shoe mount allows attached microphones or fill lights"
+          "Wraps onto railings, poles, or edges when a flat tabletop isn't available",
+          "Phone holder folds away inside the head so nothing dangles loose",
+          "Extra cold shoe slot accepts compact microphones or fill lights"
         ],
         isTopPick: false
       },
       {
         id: 13,
-        title: "DJI Mic 2 (2 TX + 1 RX + Charging Case), All-in-one Wireless Microphone",
+        title: "DJI Mic 2 (2 TX + 1 RX)",
         category: "creator",
-        categoryLabel: "Creator & Vlogging",
+        categoryLabel: "Creator Gear",
         isUnder50: false,
-        desc: "Pro-grade wireless lavalier microphone system with intelligent noise cancelling & 32-bit float.",
-        tag: "Curator Pick",
+        desc: "All-in-one wireless mic kit with 32-bit float recording and charging case.",
         image: "./dji-mic2-cancelingnoise.jpg",
         link: "https://link.amazon/B0ii1QU3H",
-        features: ["32-bit Float Internal", "Active Noise Cancelling", "18h Total Battery"],
+        searchTerms: "dji mic 2 wireless microphone 2 tx 1 rx charging case noise cancelling 32 bit float",
+        features: ["32-Bit Float Backup", "Noise Cancelling", "18h Case Battery"],
         whyWeLoveIt: [
-          "32-bit float internal recording helps prevent clipped, distorted audio",
-          "Intelligent noise cancelling isolates human voice from background noise",
-          "Compact charging case pairs transmitters automatically"
+          "Internal 32-bit float capture protects audio if volume spikes unexpectedly",
+          "Two transmitters handle interviews or dual-host shoots out of the box",
+          "Pairs automatically as soon as the charging case opens"
         ],
         isTopPick: false
       },
       {
         id: 14,
-        title: "Hollyland Lark M2 Wireless Microphone for iPhone/Camera/Android/PC, 48kHz/24-bit High Fidelity Audio, 300m Range, Noise Cancelling, 40h Use, YouTube, Vlog, Streaming (2TX + 3RX + Charging Case)",
+        title: "Hollyland Lark M2 Wireless Mic",
         category: "creator",
-        categoryLabel: "Creator & Vlogging",
+        categoryLabel: "Creator Gear",
         isUnder50: false,
-        desc: "Ultra-lightweight button-sized wireless mic delivering 48kHz/24-bit hi-fi audio and 40h battery.",
-        tag: "Editor's Pick",
+        desc: "Button-sized 9g clip-on mic kit supporting phones, cameras, and computers.",
         image: "./hollyland-lark-m2.jpg",
         link: "https://link.amazon/B08tvjXJR",
-        features: ["Ultra Light 9 Grams", "48kHz/24-bit Hi-Fi", "40-Hour Battery"],
+        searchTerms: "hollyland lark m2 wireless microphone iphone camera android pc 48khz 24 bit 300m 40h vlog",
+        features: ["9 g Transmitters", "48 kHz / 24-bit", "Up to 40h Battery"],
         whyWeLoveIt: [
-          "Button-sized transmitters weigh just 9 grams for discreet wearing",
-          "Crisp 48kHz/24-bit audio capture across camera, iPhone, and Android",
-          "Extended battery life with portable charging case"
+          "Lightweight button transmitters don't tug down soft shirt collars",
+          "Ships with both camera receiver and phone plug-in receivers (2 TX + 3 RX)",
+          "Long combined runtime inside the compact case"
         ],
         isTopPick: true
       },
       {
         id: 15,
-        title: "DJI Osmo Mobile 6, 3-Axis Phone Gimbal, Object Tracking, Built-in Extension Rod",
+        title: "DJI Osmo Mobile 6 Gimbal",
         category: "creator",
-        categoryLabel: "Creator & Vlogging",
+        categoryLabel: "Creator Gear",
         isUnder50: false,
-        desc: "Portable smartphone stabilizer gimbal with ActiveTrack 6.0 and extension rod for cinematic video.",
-        tag: "Curator Pick",
+        desc: "Foldable 3-axis smartphone stabilizer with built-in extension rod.",
         image: "./dji-osmo-mobile6.jpg",
         link: "https://link.amazon/B0a4QgA8U",
-        features: ["ActiveTrack 6.0", "Built-in Extension Rod", "3-Axis Stabilization"],
+        searchTerms: "dji osmo mobile 6 3 axis phone gimbal activetrack 6 extension rod stabilizer",
+        features: ["ActiveTrack 6.0", "Extension Rod", "3-Axis Gimbal"],
         whyWeLoveIt: [
-          "ActiveTrack 6.0 keeps subjects locked squarely in the center frame",
-          "Built-in extension rod for low-angle or group selfie shots",
-          "3-axis stabilization delivers smooth handheld video footage"
+          "Telescoping handle lets you grab higher angles without another pole",
+          "Magnetic phone clamp attaches quickly once balanced",
+          "Side wheel focuses or zooms smoothly during handheld clips"
         ],
         isTopPick: false
       },
       {
         id: 23,
-        title: "DJI Osmo Action 4 Essential Combo, Waterproof Action Camera Vlogging Camera",
+        title: "DJI Osmo Action 4 Essential Combo",
         category: "creator",
-        categoryLabel: "Creator & Vlogging",
+        categoryLabel: "Creator Gear",
         isUnder50: false,
-        desc: "Rugged waterproof 4K/120fps action camera with a 1/1.3-inch low-light sensor, dual touchscreens, and magnetic quick-release mounting combo.",
-        tag: "Curator Pick",
+        desc: "Waterproof 4K/120fps action camera with a 1/1.3-inch sensor and quick-release mount.",
         image: "./dji-osmo-action-4.jpg",
         link: "https://link.amazon/B0fAtilnY",
-        features: ["1/1.3-Inch Sensor", "4K/120fps & Waterproof", "Magnetic Quick-Release"],
+        searchTerms: "dji osmo action 4 essential combo waterproof camera vlogging 4k 120fps magnetic",
+        features: ["1/1.3 in Sensor", "4K / 120fps", "Waterproof Body"],
         whyWeLoveIt: [
-          "Large 1/1.3-inch sensor captures crisp, low-grain 4K footage even in dim lighting",
-          "Magnetic quick-release mount lets you switch between horizontal and vertical angles in seconds",
-          "Waterproof rugged body and long-lasting battery handle outdoor vlogging effortlessly"
+          "Larger sensor holds up better in overcast or late-day light than tiny lenses",
+          "Magnetic mount flips between vertical and horizontal shots quickly",
+          "Built to take outdoor shoots, rain, and travel bumps"
         ],
         isTopPick: false
       },
 
-      // Budget-Friendly Tech Finds (6 dedicated, 13 total with isUnder50: true)
+      // Under $50 dedicated (6)
       {
         id: 16,
-        title: "Keyboard Cleaner & Laptop Cleaning Kit, All-in-1 for Computer PC, Black",
+        title: "All-in-One Keyboard Cleaning Kit",
         category: "under50",
-        categoryLabel: "Budget-Friendly Tech",
+        categoryLabel: "Under $50",
         isUnder50: true,
-        desc: "Multi-functional desktop electronics cleaning tool kit for mechanical keycaps and screens.",
-        tag: "Under $50",
+        desc: "Compact brush, keycap puller, and spray kit for laptops and mechanical boards.",
         image: "./keyboard-cleaner-laptop.jpg",
         link: "https://link.amazon/B0hN8p7jx",
-        features: ["Keycap Puller Included", "Retractable Soft Brush", "Screen Spray Bottle"],
+        searchTerms: "keyboard cleaner laptop cleaning kit all in one computer pc keycap puller brush spray",
+        features: ["Keycap Puller", "Retractable Brush", "Spray Bottle"],
         whyWeLoveIt: [
-          "Compact all-in-1 kit cleans keycaps, monitor screens, and phone ports",
-          "Soft retractable brush removes dust without scratching keyboard keycaps",
-          "Includes keycap puller for thorough mechanical keyboard maintenance"
+          "Pulls crumbs and dust out between switches without canned air",
+          "Everything packs inside one small rectangular shell",
+          "Includes a basic spray bottle for wiping down screens"
         ],
         isTopPick: false
       },
       {
         id: 17,
-        title: "20-in-1 Airpod Cleaning Kit Pro 4 3 2 1 Cleaner Tool for Earbud Phone",
+        title: "20-in-1 Earbud Cleaning Tool",
         category: "under50",
-        categoryLabel: "Budget-Friendly Tech",
+        categoryLabel: "Under $50",
         isUnder50: true,
-        desc: "Comprehensive soft brush pen and puller set to keep wireless earbuds free of debris.",
-        tag: "Under $50",
+        desc: "Detail brushes, flocking sponge, and metal nib for AirPods and small ports.",
         image: "./airpod-cleaning-kit.jpg",
         link: "https://link.amazon/B08wZi8YU",
-        features: ["High-Density Micro Brush", "Flocking Sponge Pen", "Metal Nib Cleaner"],
+        searchTerms: "20 in 1 airpod cleaning kit earbud cleaner tool phone brush sponge pen",
+        features: ["Micro Brush", "Flocking Sponge", "Metal Detail Nib"],
         whyWeLoveIt: [
-          "High-density micro brush cleans fine earbud speaker grilles safely",
-          "Soft flocking sponge restores earbud charging case interiors",
-          "Precision metal nib removes stubborn dirt from hard-to-reach crevices"
+          "Flocking sponge cleans narrow earbud case slots safely",
+          "Fine bristles loosen dust packed into speaker grilles",
+          "Metal tip reaches tight corners around charging ports"
         ],
         isTopPick: false
       },
       {
         id: 18,
-        title: "Coffee Mug Warmer-Fastest Heating & Highest Temperature, Auto Shut Off",
+        title: "Electric Coffee Mug Warmer",
         category: "under50",
-        categoryLabel: "Budget-Friendly Tech",
+        categoryLabel: "Under $50",
         isUnder50: true,
-        desc: "Smart electric cup warmer with 4 temperature settings and auto shut-off timer for desk work.",
-        tag: "Under $50",
+        desc: "Four-setting desk cup warmer with tempered-glass plate and auto shut-off.",
         image: "./coffee-mug-warmer.jpg",
         link: "https://link.amazon/B0exy1l3P",
-        features: ["4 Temperature Modes", "Auto Shut-Off Safety", "Waterproof Glass Top"],
+        searchTerms: "coffee mug warmer heating temperature auto shut off waterproof glass desk cup",
+        features: ["4 Heat Levels", "Auto Shut-Off", "Glass Top Plate"],
         whyWeLoveIt: [
-          "4 temperature settings keep coffee warm throughout long work sessions",
-          "Auto shut-off safety protection adds peace of mind on busy desks",
-          "Waterproof tempered glass surface is wipe-clean and durable"
+          "Keeps tea or coffee warm through back-to-back calls",
+          "Auto shut-off prevents leaving the pad on overnight",
+          "Flat tempered glass wipes down fast after drips"
         ],
+        note: "Flat-bottom ceramic or metal mugs transfer heat better than thick curved bases.",
         isTopPick: false
       },
       {
         id: 19,
-        title: "UGREEN Desk Cable Organizer, Magnetic Cord Holder 6 Pack, Silicone Cable Clip",
+        title: "UGREEN Magnetic Cable Clips (6-Pack)",
         category: "under50",
-        categoryLabel: "Budget-Friendly Tech",
+        categoryLabel: "Under $50",
         isUnder50: true,
-        desc: "Strong magnetic silicone cable management clips for clean nightstand and desk charging cords.",
-        tag: "Under $50",
+        desc: "Six adhesive magnetic clips to stop charging cords dropping off desk edges.",
         image: "./ugreen-desk-cable.jpg",
         link: "https://link.amazon/B01mlHuGV",
-        features: ["Magnetic Clip Lock", "Silicone Backing", "6-Pack Included"],
+        searchTerms: "ugreen desk cable organizer magnetic cord holder 6 pack silicone clip",
+        features: ["6 Clips Included", "Magnetic Latch", "Silicone Grip"],
         whyWeLoveIt: [
-          "Strong magnetic locks prevent charger cords from falling behind desks",
-          "Soft silicone material accommodates various cable thicknesses",
-          "Reusable adhesive attaches firmly to glass, wood, or metal"
+          "Magnetic flip closure opens quickly with one hand",
+          "Holds USB-C, Lightning, and thinner braided cables securely",
+          "Six pieces cover both a desk edge and a nightstand"
         ],
         isTopPick: false
       },
       {
         id: 20,
-        title: "8-Pack Cable Clips, Quick-Lock Cord Organizer Black",
+        title: "Quick-Lock Cable Clips (8-Pack)",
         category: "under50",
-        categoryLabel: "Budget-Friendly Tech",
+        categoryLabel: "Under $50",
         isUnder50: true,
-        desc: "Self-adhesive wire management clamps for keeping PC and power cables untangled.",
-        tag: "Essential",
+        desc: "Self-adhesive black wire clamps for routing power and PC cables.",
         image: "./8pack-cable-clips.jpg",
         link: "https://link.amazon/B0cYQ5keC",
-        features: ["Quick-Lock Clamp", "Strong Adhesive Pad", "Universal Cable Fit"],
+        searchTerms: "8 pack cable clips quick lock cord organizer black adhesive clamp wire",
+        features: ["8 Clips Included", "Quick-Lock Hinge", "Adhesive Backing"],
         whyWeLoveIt: [
-          "Easy open-and-close latch design for adding or removing cords",
-          "Sturdy sticky backing holds securely under desk surfaces",
-          "Eliminates cable clutter for clean aesthetic desktop setups"
+          "Good for permanent cable runs tucked behind legs or undersides",
+          "Snap hinge lets you add or pull out a wire without peeling tape",
+          "Matte black plastic disappears against dark frames"
         ],
         isTopPick: false
       },
       {
         id: 24,
-        title: "JBL Go 3 - Portable Mini Bluetooth Speaker, big audio and punchy bass, IP67 waterproof and dustproof, 5 hours of playtime, speaker for home, outdoor and travel (Red)",
+        title: "JBL Go 3 Mini Speaker (Red)",
         category: "under50",
-        categoryLabel: "Budget-Friendly Tech",
+        categoryLabel: "Under $50",
         isUnder50: true,
-        desc: "Ultra-compact pocket-sized wireless Bluetooth speaker with punchy bass, IP67 waterproof durability, and an integrated carry loop.",
-        tag: "Under $50",
+        desc: "Palm-sized IP67 waterproof Bluetooth speaker with woven carry loop.",
         image: "./jbl-go-3-red.jpg",
         link: "https://link.amazon/B017X888M",
-        features: ["IP67 Waterproof", "5-Hour Playtime", "Ultra-Compact Loop"],
+        searchTerms: "jbl go 3 portable mini bluetooth speaker bass ip67 waterproof dustproof 5 hours outdoor travel red",
+        features: ["IP67 Waterproof", "5h Playtime", "Carry Loop"],
         whyWeLoveIt: [
-          "Delivers surprisingly rich audio and punchy bass from a palm-sized body",
-          "IP67 waterproof and dustproof build handles desk spills, pool days, or travel",
-          "Integrated woven carry loop clips easily onto bags for portable listening"
+          "Small enough to sit beside a mug or clip to a daypack",
+          "IP67 rating shrugs off splashes, dust, and outdoor use",
+          "Woven fabric body handles travel bags better than glossy plastic"
         ],
         isTopPick: false
       }
@@ -1274,38 +1124,38 @@
     const blogPosts = [
       {
         id: 1,
-        title: "Top 5 Must-Have Aesthetic Desk Setup Essentials for 2026",
-        metaDesc: "Upgrade your workstation with monitor light bars, ergonomic mice, and leather desk pads.",
-        category: "Aesthetic Desk Setup",
-        date: "Nov 2026",
+        title: "Five desk upgrades worth buying first",
+        metaDesc: "Start with lighting, pointer ergonomics, and surface protection before swapping big hardware.",
+        category: "Desk Setup",
+        date: "November 2026",
         image: "./benq-lightbar.jpg",
         featuredProductIds: [1, 4, 3, 5, 2],
         content: `
-          <p class="text-[14px] leading-relaxed mb-4">Building a calm, functional desk setup isn't just about looks—it directly impacts your focus and daily posture. Here are five desk essentials that balance restrained design with everyday utility.</p>
-          <h4 class="font-semibold text-[15px] text-[var(--app-text)] mb-1.5">1. Eliminate Screen Glare with BenQ ScreenBar Halo 2</h4>
-          <p class="text-[14px] leading-relaxed mb-4">Standard desk lamps cast unwanted reflections on curved and flat monitors. The BenQ ScreenBar Halo 2 attaches directly atop your display, offering backlight diffusion and zero glare.</p>
-          <h4 class="font-semibold text-[15px] text-[var(--app-text)] mb-1.5">2. Ergonomic Precision: Logitech MX Master 3S</h4>
-          <p class="text-[14px] leading-relaxed mb-4">Pairing your light bar with an ergonomic mouse like the MX Master 3S helps reduce wrist strain during long coding or editing sessions.</p>
-          <h4 class="font-semibold text-[15px] text-[var(--app-text)] mb-1.5">3. Clean Workspace Surface: Nordik Leather Desk Mat</h4>
-          <p class="text-[14px] leading-relaxed mb-4">Protecting your desk from coffee spills and scratches is easy with a waterproof vegan leather pad. It creates a defined workspace while keeping mouse tracking consistent.</p>
-          <h4 class="font-semibold text-[15px] text-[var(--app-text)] mb-1.5">4. Customizable Mechanical Feel: Logitech POP Keys</h4>
-          <p class="text-[14px] leading-relaxed mb-4">Add tactile feedback to your typing setup. With customizable shortcut keys and retro rounded keycaps, it pairs cleanly across multiple devices.</p>
-          <h4 class="font-semibold text-[15px] text-[var(--app-text)] mb-1.5">5. Ambient Mood Lighting: Govee Smart Light Bar</h4>
-          <p class="text-[14px] leading-relaxed mb-2">Finish your workspace with adjustable RGBIC ambient backlighting controlled via smart app or voice assistant.</p>
+          <p class="text-[15px] leading-relaxed mb-5">Most desk overhauls go backwards—people buy decorations before fixing lighting and wrist posture. If you spend six or more hours a day at a screen, start with the pieces you actually touch and stare at.</p>
+          <h4 class="font-editorial text-[21px] mb-2">1. Fix screen glare with BenQ ScreenBar Halo 2</h4>
+          <p class="text-[15px] leading-relaxed mb-5">A regular desk lamp often bounces light directly off your monitor glass. Clipping a light bar above the display lights the desk evenly while keeping the panel dark.</p>
+          <h4 class="font-editorial text-[21px] mb-2">2. Switch to an ergonomic pointer: Logitech MX Master 3S</h4>
+          <p class="text-[15px] leading-relaxed mb-5">Quiet clicks and a contoured thumb rest matter more than spec sheets once you work long stretches on documents or timelines.</p>
+          <h4 class="font-editorial text-[21px] mb-2">3. Protect the tabletop with a Nordik Leather Desk Mat</h4>
+          <p class="text-[15px] leading-relaxed mb-5">A matte 35 × 17 in pad anchors your keyboard, softens typing acoustics slightly, and pins your charging cord down via its built-in clip.</p>
+          <h4 class="font-editorial text-[21px] mb-2">4. Typing feel: Logitech POP Keys</h4>
+          <p class="text-[15px] leading-relaxed mb-5">If you enjoy crisp tactile feedback and switch between a laptop and tablet often, three-device Bluetooth pairing simplifies the desk immediately.</p>
+          <h4 class="font-editorial text-[21px] mb-2">5. Soft wall fill: Govee Smart Light Bars</h4>
+          <p class="text-[15px] leading-relaxed mb-2">Keep the color subtle and warm at night so the wall behind the monitor isn't a harsh dark rectangle.</p>
         `
       },
       {
         id: 2,
-        title: "Smart Home & Desk Upgrades for Everyday Convenience",
-        metaDesc: "Build a smarter workspace on a practical budget with WiFi plugs, LED ambient strips, and desktop purifiers.",
-        category: "Smart Home & Office",
-        date: "Nov 2026",
-        image: "./govee-tv-backlight.jpg",
-        featuredProductIds: [6, 9, 10, 18],
+        title: "Simple smart-home upgrades for smaller rooms",
+        metaDesc: "Quiet air filtration, basic scheduling plugs, and low-footprint backlighting without a complex hub.",
+        category: "Smart Home",
+        date: "November 2026",
+        image: "./levoit-air-purifiers.jpg",
+        featuredProductIds: [10, 9, 6, 18],
         content: `
-          <p class="text-[14px] leading-relaxed mb-4">You don't need a complex overhaul to automate your living space. Compact WiFi accessories allow straightforward app control and energy tracking right from your phone.</p>
-          <h4 class="font-semibold text-[15px] text-[var(--app-text)] mb-1.5">Smart Energy Control with Govee Plugs</h4>
-          <p class="text-[14px] leading-relaxed mb-2">Plugging your desk gear or lamps into Govee Smart Plugs enables automated schedules and voice controls via Alexa or Google Assistant.</p>
+          <p class="text-[15px] leading-relaxed mb-5">Smart home gear stays useful when you can forget it's there. Compact WiFi plugs and quiet single-room purifiers make the biggest day-to-day difference without rewiring or setting up hubs.</p>
+          <h4 class="font-editorial text-[21px] mb-2">Automate lamps with Govee Smart Plugs</h4>
+          <p class="text-[15px] leading-relaxed mb-2">Pairing a desk lamp or coffee station with a scheduled plug turns off forgotten devices automatically and shows real-time power draw in the app.</p>
         `
       }
     ];
@@ -1313,12 +1163,8 @@
     let currentCategory = 'all';
 
     // =========================================================================
-    // 4. RENDERING FUNCTIONS
+    // 4. RENDERERS
     // =========================================================================
-    function escapeAttr(str) {
-      return String(str).replace(/"/g, '&quot;');
-    }
-
     function openProductPreview(id) {
       const item = products.find(p => p.id === id);
       if (!item) return;
@@ -1326,27 +1172,88 @@
 
       document.getElementById('modalProductImg').src = item.image;
       document.getElementById('modalProductImg').alt = item.title;
-      document.getElementById('modalProductCategory').textContent = item.categoryLabel;
+      document.getElementById('modalProductCategory').textContent = item.isUnder50 && item.category !== 'under50'
+        ? `${item.categoryLabel} · Under $50`
+        : item.categoryLabel;
       document.getElementById('modalProductTitle').textContent = item.title;
       document.getElementById('modalProductDesc').textContent = item.desc;
 
-      const whyContainer = document.getElementById('modalWhyWeLoveIt');
-      whyContainer.innerHTML = (item.whyWeLoveIt || []).map(reason => `
+      document.getElementById('modalWhyWeLoveIt').innerHTML = (item.whyWeLoveIt || []).map(reason => `
         <li class="flex items-start gap-2.5 leading-snug">
-          <i class="fa-solid fa-check text-[var(--color-primary)] text-[11px] mt-1 shrink-0"></i>
+          <span class="text-[var(--muted)] mt-0.5 select-none">—</span>
           <span>${reason}</span>
         </li>
       `).join('');
 
-      const featuresContainer = document.getElementById('modalProductFeatures');
-      featuresContainer.innerHTML = (item.features || []).map(f => `
-        <span class="text-[11px] px-2.5 py-1 rounded-full border border-[var(--app-border)] text-[var(--app-text-secondary)]">
-          ${f}
-        </span>
+      document.getElementById('modalProductFeatures').innerHTML = (item.features || []).map(f => `
+        <span class="text-[11px] px-2.5 py-1 rounded-[var(--radius-xs)] border border-[var(--line)] text-[var(--muted)]">${f}</span>
       `).join('');
+
+      const noteEl = document.getElementById('modalProductNote');
+      if (item.note) {
+        noteEl.textContent = `Good to know: ${item.note}`;
+        noteEl.classList.remove('hidden');
+      } else {
+        noteEl.classList.add('hidden');
+      }
 
       document.getElementById('modalProductLink').href = getAffiliateUrl(item.link);
       openModal('productPreviewModal');
+    }
+
+    function renderShortlist() {
+      const container = document.getElementById('shortlist-layout');
+      if (!container) return;
+      const picks = products.filter(p => p.isTopPick).slice(0, 5);
+      if (!picks.length) return;
+
+      const [lead, ...rest] = picks;
+
+      container.innerHTML = `
+        <article class="lg:col-span-6 flex flex-col justify-between group space-y-4">
+          <div class="space-y-3.5">
+            <div onclick="openProductPreview(${lead.id})" class="photo-frame cursor-pointer">
+              <img src="${lead.image}" alt="${escapeAttr(lead.title)}" loading="lazy" decoding="async">
+            </div>
+            <div class="space-y-1.5">
+              <span class="text-[12px] text-[var(--muted)] block">${lead.categoryLabel}</span>
+              <h3 onclick="openProductPreview(${lead.id})" class="font-editorial text-[26px] leading-tight cursor-pointer group-hover:underline underline-offset-4">
+                ${lead.title}
+              </h3>
+              <p class="text-[14px] leading-relaxed text-[var(--prose)]">${lead.desc}</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 pt-1">
+            <a href="${getAffiliateUrl(lead.link)}" target="_blank" rel="nofollow sponsored noopener noreferrer"
+               class="btn-ink px-4 py-2.5 inline-flex items-center gap-1.5">
+              Check price <span aria-hidden="true">&nearr;</span>
+            </a>
+            <button type="button" onclick="openProductPreview(${lead.id})" class="text-[13px] font-medium text-[var(--muted)] hover:text-[var(--ink)]">
+              Read details
+            </button>
+          </div>
+        </article>
+
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          ${rest.map(item => `
+            <article class="group flex flex-col justify-between space-y-2.5">
+              <div class="space-y-2">
+                <div onclick="openProductPreview(${item.id})" class="photo-frame cursor-pointer">
+                  <img src="${item.image}" alt="${escapeAttr(item.title)}" loading="lazy" decoding="async">
+                </div>
+                <span class="text-[11px] text-[var(--muted)] block">${item.categoryLabel}${item.isUnder50 && item.category !== 'under50' ? ' · Under $50' : ''}</span>
+                <h3 onclick="openProductPreview(${item.id})" class="text-[14px] font-medium leading-snug text-[var(--ink)] cursor-pointer group-hover:underline underline-offset-4">
+                  ${item.title}
+                </h3>
+              </div>
+              <a href="${getAffiliateUrl(item.link)}" target="_blank" rel="nofollow sponsored noopener noreferrer"
+                 class="text-[12px] font-medium text-[var(--ink)] underline underline-offset-4 decoration-[var(--line-strong)] hover:decoration-[var(--ink)] self-start">
+                Check price &nearr;
+              </a>
+            </article>
+          `).join('')}
+        </div>
+      `;
     }
 
     function renderProducts(items) {
@@ -1355,88 +1262,46 @@
 
       if (!items.length) {
         grid.innerHTML = `
-          <div class="col-span-full text-center py-14 surface-card p-6">
-            <p class="text-sm text-[var(--app-text-secondary)] mb-4">No products match your current filter.</p>
-            <button type="button" onclick="resetAllFilters()" class="btn-primary px-5 py-2.5">Show all 24 products</button>
+          <div class="col-span-full text-center py-14 border border-[var(--line)] rounded-[var(--radius-md)]">
+            <p class="text-[14px] text-[var(--muted)] mb-4">No products matched that search.</p>
+            <button type="button" onclick="resetAllFilters()" class="btn-outline px-5 py-2.5">Show all 24</button>
           </div>`;
         return;
       }
 
       grid.innerHTML = items.map(item => `
-        <article class="surface-card p-4 flex flex-col justify-between group">
-          <div>
-            <!-- Soft flat image stage -->
-            <div onclick="openProductPreview(${item.id})" class="product-stage h-52 flex items-center justify-center p-5 mb-4 relative cursor-pointer">
-              <img src="${item.image}" alt="${escapeAttr(item.title)}" loading="lazy"
-                   class="max-h-full max-w-full object-contain group-hover:scale-[1.03] transition-transform duration-300">
-              ${item.tag ? `
-                <span class="micro-label absolute top-3 left-3 px-2.5 py-1 rounded-full ${item.isTopPick ? 'bg-[var(--color-accent-amber)] text-black' : 'bg-white text-black border border-[#c9cbcc]/60'}">
-                  ${item.tag}
-                </span>
-              ` : ''}
+        <article class="group flex flex-col justify-between space-y-3">
+          <div class="space-y-3">
+            <div onclick="openProductPreview(${item.id})" class="photo-frame cursor-pointer">
+              <img src="${item.image}" alt="${escapeAttr(item.title)}" loading="lazy" decoding="async">
             </div>
 
-            <div class="flex items-center justify-between gap-2 mb-1.5">
-              <span class="micro-label text-[var(--app-text-muted)]">${item.categoryLabel}</span>
-              <button type="button" onclick="copyProductShareLink(event, ${item.id})" title="Copy product link" aria-label="Copy link"
-                      class="text-[var(--app-text-muted)] hover:text-[var(--app-text)] transition-colors p-1">
-                <i class="fa-regular fa-share-from-square text-xs"></i>
-              </button>
-            </div>
-
-            <h3 onclick="openProductPreview(${item.id})" class="heading-sm line-clamp-2 mb-1.5 cursor-pointer group-hover:text-[var(--color-primary)] transition-colors" title="${escapeAttr(item.title)}">
-              ${item.title}
-            </h3>
-
-            <p class="text-xs leading-relaxed text-[var(--app-text-secondary)] line-clamp-2 mb-3">
-              ${item.desc}
-            </p>
-
-            ${item.features && item.features.length ? `
-              <div class="flex flex-wrap gap-1.5 mb-4">
-                ${item.features.map(feat => `
-                  <span class="text-[11px] text-[var(--app-text-muted)] px-2 py-0.5 rounded-[var(--radius-sm)] border border-[var(--app-border)]">
-                    ${feat}
-                  </span>
-                `).join('')}
+            <div class="space-y-1">
+              <div class="flex items-center justify-between gap-2 text-[11px] text-[var(--muted)]">
+                <span>${item.categoryLabel}${item.isUnder50 && item.category !== 'under50' ? ' · Under $50' : ''}</span>
+                <button type="button" onclick="copyProductShareLink(event, ${item.id})" title="Copy link" aria-label="Copy link"
+                        class="hover:text-[var(--ink)] transition-colors">
+                  Share
+                </button>
               </div>
-            ` : ''}
+              <h3 onclick="openProductPreview(${item.id})" class="text-[15px] font-medium text-[var(--ink)] leading-snug cursor-pointer group-hover:underline underline-offset-4">
+                ${item.title}
+              </h3>
+              <p class="text-[13px] leading-relaxed text-[var(--muted)] line-clamp-2">
+                ${item.desc}
+              </p>
+            </div>
           </div>
 
-          <div class="pt-3 border-t border-[var(--app-border)] flex items-center justify-between gap-3">
-            <button type="button" onclick="openProductPreview(${item.id})" class="text-xs font-medium text-[var(--app-text-secondary)] hover:text-[var(--app-text)] transition-colors">
+          <div class="flex items-center justify-between gap-3 pt-2 border-t border-[var(--line)]">
+            <button type="button" onclick="openProductPreview(${item.id})" class="text-[12px] font-medium text-[var(--muted)] hover:text-[var(--ink)] transition-colors">
               Details
             </button>
             <a href="${getAffiliateUrl(item.link)}" target="_blank" rel="nofollow sponsored noopener noreferrer"
-               class="btn-primary px-4 py-2 text-xs inline-flex items-center gap-1.5 shrink-0">
-              Check Price <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+               class="text-[12px] font-medium text-[var(--ink)] hover:underline underline-offset-4 inline-flex items-center gap-1 shrink-0">
+              Amazon <span aria-hidden="true">&nearr;</span>
             </a>
           </div>
-        </article>
-      `).join('');
-    }
-
-    function renderTopPicks() {
-      const grid = document.getElementById('top-picks-grid');
-      if (!grid) return;
-      const topPicks = products.filter(p => p.isTopPick).slice(0, 5);
-
-      grid.innerHTML = topPicks.map(item => `
-        <article class="p-3.5 flex flex-col justify-between group" style="background-color: var(--app-shelf-card); border: 1px solid var(--app-shelf-border); border-radius: var(--radius-lg);">
-          <div>
-            <div onclick="openProductPreview(${item.id})" class="product-stage h-36 flex items-center justify-center p-3 mb-3 relative cursor-pointer">
-              <img src="${item.image}" alt="${escapeAttr(item.title)}" loading="lazy"
-                   class="max-h-full max-w-full object-contain group-hover:scale-[1.03] transition-transform duration-300">
-            </div>
-            <span class="micro-label block mb-1" style="color: var(--color-accent-amber);">${item.categoryLabel}</span>
-            <h3 onclick="openProductPreview(${item.id})" class="text-[13px] font-medium text-white line-clamp-2 leading-snug mb-3 cursor-pointer hover:underline" title="${escapeAttr(item.title)}">
-              ${item.title}
-            </h3>
-          </div>
-          <a href="${getAffiliateUrl(item.link)}" target="_blank" rel="nofollow sponsored noopener noreferrer"
-             class="w-full py-2 text-xs font-medium text-center rounded-full bg-white text-black hover:bg-neutral-200 transition-colors inline-flex items-center justify-center gap-1.5">
-            Check Price <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
-          </a>
         </article>
       `).join('');
     }
@@ -1444,18 +1309,17 @@
     function renderBlogs() {
       const list = document.getElementById('blog-list');
       if (!list) return;
-
       list.innerHTML = blogPosts.map(post => `
-        <article class="surface-card p-5 flex flex-col justify-between">
-          <div>
-            <div class="product-stage h-48 flex items-center justify-center p-5 mb-4">
-              <img src="${post.image}" alt="${escapeAttr(post.title)}" loading="lazy" class="max-h-full max-w-full object-contain">
+        <article class="group flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div onclick="openBlogDetail(${post.id})" class="photo-frame cursor-pointer">
+              <img src="${post.image}" alt="${escapeAttr(post.title)}" loading="lazy" decoding="async">
             </div>
-            <span class="micro-label text-[var(--app-text-muted)]">${post.category} &bull; ${post.date}</span>
-            <h3 class="text-base font-semibold text-[var(--app-text)] mt-1.5 mb-2 leading-snug">${post.title}</h3>
-            <p class="text-xs leading-relaxed text-[var(--app-text-secondary)] mb-5">${post.metaDesc}</p>
+            <span class="text-[12px] text-[var(--muted)] block">${post.category} &middot; ${post.date}</span>
+            <h2 onclick="openBlogDetail(${post.id})" class="font-editorial text-[24px] leading-snug cursor-pointer group-hover:underline underline-offset-4">${post.title}</h2>
+            <p class="text-[14px] leading-relaxed text-[var(--prose)]">${post.metaDesc}</p>
           </div>
-          <button type="button" onclick="openBlogDetail(${post.id})" class="btn-secondary px-5 py-2.5 self-start text-xs">
+          <button type="button" onclick="openBlogDetail(${post.id})" class="text-[13px] font-medium text-[var(--ink)] underline underline-offset-4 decoration-[var(--line-strong)] hover:decoration-[var(--ink)] self-start">
             Read guide &rarr;
           </button>
         </article>
@@ -1468,31 +1332,31 @@
       const featuredItems = products.filter(p => post.featuredProductIds.includes(p.id));
 
       document.getElementById('blog-detail-content').innerHTML = `
-        <span class="micro-label text-[var(--app-text-muted)]">${post.category} &bull; ${post.date}</span>
-        <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight text-[var(--app-text)] mt-1.5 mb-5 leading-tight">${post.title}</h1>
-        <div class="product-stage h-60 flex items-center justify-center p-6 mb-6">
-          <img src="${post.image}" alt="${escapeAttr(post.title)}" class="max-h-full max-w-full object-contain">
+        <span class="text-[12px] text-[var(--muted)] block">${post.category} &middot; ${post.date}</span>
+        <h1 class="font-editorial text-[30px] sm:text-[38px] leading-tight mt-2 mb-6">${post.title}</h1>
+        <div class="photo-frame mb-7">
+          <img src="${post.image}" alt="${escapeAttr(post.title)}">
         </div>
-        <div class="text-[var(--app-prose)] mb-8">${post.content}</div>
+        <div class="text-[var(--prose)] mb-10">${post.content}</div>
 
-        <div class="border-t border-[var(--app-border)] pt-6 space-y-4">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-            <h3 class="text-base font-semibold text-[var(--app-text)]">Featured in this guide</h3>
-            <span class="text-[11px] text-[var(--app-text-muted)]">#ad &bull; Paid Amazon Associate links</span>
+        <div class="border-t border-[var(--line)] pt-7 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="font-editorial text-[22px]">Items mentioned</h3>
+            <span class="text-[11px] text-[var(--muted)]">#ad &middot; Amazon Associate links</span>
           </div>
-          <div class="space-y-3">
+          <div class="divide-y divide-[var(--line)] border-t border-b border-[var(--line)]">
             ${featuredItems.map(item => `
-              <div class="p-3.5 rounded-[var(--radius-lg)] border border-[var(--app-border)] bg-[var(--app-card)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                <div class="flex items-center gap-3 cursor-pointer" onclick="openProductPreview(${item.id})">
-                  <img src="${item.image}" alt="${escapeAttr(item.title)}" class="w-14 h-14 object-contain rounded-[var(--radius-sm)] bg-[#f2f4f5] p-1.5 shrink-0">
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5 cursor-pointer min-w-0" onclick="openProductPreview(${item.id})">
+                  <img src="${item.image}" alt="${escapeAttr(item.title)}" class="w-16 h-12 object-cover rounded-[6px] shrink-0">
                   <div class="min-w-0">
-                    <h4 class="text-xs font-medium text-[var(--app-text)] line-clamp-1">${item.title}</h4>
-                    <span class="text-[11px] text-[var(--app-text-muted)]">${item.categoryLabel}</span>
+                    <h4 class="text-[13.5px] font-medium text-[var(--ink)] truncate">${item.title}</h4>
+                    <span class="text-[11px] text-[var(--muted)]">${item.categoryLabel}</span>
                   </div>
                 </div>
                 <a href="${getAffiliateUrl(item.link)}" target="_blank" rel="nofollow sponsored noopener noreferrer"
-                   class="btn-primary px-4 py-2 text-xs shrink-0">
-                  Check Price &rarr;
+                   class="text-[12px] font-medium text-[var(--ink)] underline underline-offset-4 shrink-0">
+                  Amazon &nearr;
                 </a>
               </div>
             `).join('')}
@@ -1510,7 +1374,7 @@
     }
 
     // =========================================================================
-    // 5. NAVIGATION, FILTERING & SORTING
+    // 5. NAVIGATION, FILTERING & MODALS
     // =========================================================================
     function showSection(section) {
       if (section === 'home') {
@@ -1526,10 +1390,10 @@
 
     function updateTabUI(activeCat) {
       document.querySelectorAll('.cat-tab').forEach(tab => {
-        tab.className = 'cat-tab tab-btn tab-btn-inactive';
+        tab.className = 'cat-tab tab-underline';
       });
       const active = document.getElementById(`tab-${activeCat}`);
-      if (active) active.className = 'cat-tab tab-btn tab-btn-active';
+      if (active) active.className = 'cat-tab tab-underline tab-underline-active';
     }
 
     function quickSearchTag(keyword) {
@@ -1537,7 +1401,7 @@
       currentCategory = 'all';
       updateTabUI('all');
       syncSearchInputs(keyword);
-      document.getElementById('featured-catalog-section')?.scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('catalog-section')?.scrollIntoView({ behavior: 'smooth' });
     }
 
     function syncSearchInputs(val) {
@@ -1559,13 +1423,13 @@
       applyFilters();
       if (autoScroll) {
         setTimeout(() => {
-          document.getElementById('featured-catalog-section')?.scrollIntoView({ behavior: 'smooth' });
+          document.getElementById('catalog-section')?.scrollIntoView({ behavior: 'smooth' });
         }, 40);
       }
     }
 
     function getFilteredProducts() {
-      const search = (document.getElementById('searchInput')?.value || document.getElementById('searchInputCatalog')?.value || '').trim().toLowerCase();
+      const q = (document.getElementById('searchInput')?.value || document.getElementById('searchInputCatalog')?.value || '').trim().toLowerCase();
       let filtered = [...products];
 
       if (currentCategory === 'under50') {
@@ -1574,29 +1438,24 @@
         filtered = filtered.filter(p => p.category === currentCategory);
       }
 
-      if (search) {
+      if (q) {
         filtered = filtered.filter(p =>
-          p.title.toLowerCase().includes(search) ||
-          p.desc.toLowerCase().includes(search) ||
-          p.categoryLabel.toLowerCase().includes(search) ||
-          (p.features && p.features.some(f => f.toLowerCase().includes(search)))
+          p.title.toLowerCase().includes(q) ||
+          p.desc.toLowerCase().includes(q) ||
+          p.categoryLabel.toLowerCase().includes(q) ||
+          (p.searchTerms && p.searchTerms.toLowerCase().includes(q)) ||
+          (p.features && p.features.some(f => f.toLowerCase().includes(q)))
         );
       }
-
       return filtered;
     }
 
     function applyFilters() {
       const filtered = getFilteredProducts();
-      const searchVal = (document.getElementById('searchInput')?.value || document.getElementById('searchInputCatalog')?.value || '').trim();
+      const q = (document.getElementById('searchInput')?.value || document.getElementById('searchInputCatalog')?.value || '').trim();
       const badge = document.getElementById('gadgetCounterBadge');
-      if (badge) {
-        badge.textContent = `Showing ${filtered.length} product${filtered.length !== 1 ? 's' : ''}`;
-      }
-      const resetBtn = document.getElementById('resetFilterBtn');
-      if (resetBtn) {
-        resetBtn.classList.toggle('hidden', currentCategory === 'all' && searchVal === '');
-      }
+      if (badge) badge.textContent = `Showing ${filtered.length} product${filtered.length !== 1 ? 's' : ''}`;
+      document.getElementById('resetFilterBtn')?.classList.toggle('hidden', currentCategory === 'all' && q === '');
       sortProducts();
     }
 
@@ -1608,8 +1467,25 @@
       renderProducts(filtered);
     }
 
-    function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
-    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function openModal(id) {
+      document.getElementById(id).classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+      const anyOpen = ['productPreviewModal', 'aboutModal', 'mobileMenuModal'].some(
+        mid => !document.getElementById(mid).classList.contains('hidden')
+      );
+      if (!anyOpen) document.body.classList.remove('overflow-hidden');
+    }
+
+    function checkUrlForProductDeepLink() {
+      const pid = parseInt(new URLSearchParams(window.location.search).get('product'), 10);
+      if (pid && products.some(p => p.id === pid)) {
+        setTimeout(() => openProductPreview(pid), 200);
+      }
+    }
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
@@ -1623,8 +1499,8 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       syncThemeIcon();
+      renderShortlist();
       renderProducts(products);
-      renderTopPicks();
       renderBlogs();
       checkUrlForProductDeepLink();
     });
