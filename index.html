@@ -328,7 +328,6 @@
       }
     }
 
-    /* Title links strictly avoid stuck underlines on mobile touch */
     .title-trigger {
       cursor: pointer;
       text-decoration: none;
@@ -905,7 +904,7 @@
       color: var(--muted);
     }
 
-    /* MIXED 9 THUMBNAIL + 15 TEXT CARDS GRID */
+    /* MIXED 9 THUMBNAIL + 19 TEXT CARDS GRID */
     .catalog-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -1838,7 +1837,7 @@
                 <span class="collection-name">Smart Home <span aria-hidden="true">&rarr;</span></span>
                 <span class="collection-count">6</span>
               </div>
-              <span class="collection-desc">Air, power, TV light</span>
+              <span class="collection-desc">Air, power, lighting</span>
             </div>
           </button>
 
@@ -2172,8 +2171,8 @@
 
     // =========================================================================
     // 3. PRODUCT DATABASE (9 PHOTOS + 19 TEXT CARDS, INDEX 01 TO 28)
-    //    IDs preserved 1..24 for existing Pinterest ?product=ID deep links.
-    //    Categories: Desk Setup (7), Smart Home (6), Creator Gear (7), Under $50 shelf (6; 13 total tagged).
+    //    IDs preserved 1..28 for Pinterest ?product=ID deep links.
+    //    Categories: Desk Setup (7), Smart Home (6), Creator Gear (7), Under $50 shelf (8; 17 total tagged).
     // =========================================================================
     const products = [
       {
@@ -2637,21 +2636,21 @@
       {
         id: 25,
         index: "25",
-        title: "MCGOR Motion Sensor Light (10 in, 2-Pack)",
+        title: "MCGOR 10-Inch Under Cabinet Lights (2-Pack)",
         category: "smart",
         categoryLabel: "Smart Home",
         isUnder50: true,
         image: null,
-        link: "https://link.amazon/B07Pmgdeu",
-        desc: "Rechargeable magnetic light bars that switch on automatically when you walk up to a dark closet, stairway, or under-cabinet space.",
-        note: "The sensor reacts in dark or low-light conditions, so placement matters more than brightness. Battery life depends on how often the light triggers each day.",
-        features: ["Motion Sensor", "Rechargeable", "Magnetic Mount"],
+        link: "https://link.amazon/B06idzG8F",
+        desc: "Pair of wireless 10-inch LED light bars with a 120-degree motion sensor, five brightness levels, and built-in magnetic mounting for closets, pantries, or shelves.",
+        note: "Needs periodic USB recharging depending on how often the sensor triggers, and the magnetic strips stick best to smooth, clean cabinet undersides rather than dusty or textured wood.",
+        features: ["Motion Sensor (10 ft)", "1800 mAh Rechargeable", "Magnetic Strip Mount"],
         whyWeLoveIt: [
-          "Lights a dark closet the moment the door opens, with no wiring or outlet needed",
-          "Magnetic back sticks to metal surfaces or the included plates, so renters can move it later",
-          "Five brightness levels cover both a soft night glow and a brighter task light"
+          "Turns on automatically in dark cabinets, stairs, or hallways without wiring",
+          "Magnetic body snaps off the mounting strip quickly when it needs a charge",
+          "Five dimmable brightness steps prevent harsh glare at night"
         ],
-        searchTerms: "mcgor motion sensor under cabinet light rechargeable magnetic closet stairway wireless"
+        searchTerms: "mcgor 10inch under cabinet lighting wireless motion sensor light indoor 2 pack rechargeable magnetic"
       },
       {
         id: 26,
@@ -2661,54 +2660,54 @@
         categoryLabel: "Under $50",
         isUnder50: true,
         image: null,
-        link: "https://link.amazon/B07PzXzxM",
-        desc: "Two IPX8 waterproof pouches in black and green that keep a phone dry at the beach, pool, or on a cruise while the touchscreen still works.",
-        note: "Test the seal with a dry tissue before trusting it with a phone, and check your phone size against the stated fit. Protection depends on the dual-lock seal being closed correctly.",
-        features: ["IPX8 Rated", "Touchscreen Access", "2-Pack"],
+        link: "https://link.amazon/B08eifDcE",
+        desc: "Two IPX8-rated dry bags with dual swivel locks and neck lanyards, sized to fit large phones up to 8.9 inches for pool days, rain, or beach trips.",
+        note: "Underwater water pressure can interfere with capacitive touchscreens, so use your physical volume buttons to snap photos submerged and always tissue-test the seal first.",
+        features: ["IPX8 Waterproof", "Fits up to 8.9 in", "2-Pack with Lanyards"],
         whyWeLoveIt: [
-          "Keeps sand and splashes off a phone without locking you out of the screen",
-          "Two colors make it easy to tell whose phone is whose on a family trip",
-          "Flat, light, and simple to pack as a just-in-case travel essential"
+          "Dual-lock top latches seal out water, pool splashes, and beach sand",
+          "Clear front and back windows allow normal screen taps and photos above water",
+          "Two-pack covers a spare pouch for travel or a partner"
         ],
-        searchTerms: "hiearcool waterproof phone pouch ipx8 beach pool cruise dry bag touchscreen"
+        searchTerms: "hiearcool waterproof phone pouch case black green 2 pack ipx8 dry bag beach cruise"
       },
       {
         id: 27,
         index: "27",
-        title: "Glocusent Clip-On Book Light (White)",
+        title: "Glocusent USB Rechargeable Book Light",
         category: "under50",
         categoryLabel: "Under $50",
         isUnder50: true,
         image: null,
-        link: "https://link.amazon/B0duSVLc9",
-        desc: "USB rechargeable clip-on reading light with three amber color modes and five brightness levels for reading in bed or a dorm.",
-        note: "Battery life ranges widely with brightness, from about 10 hours at full power to much longer on the lowest setting. The amber modes are for comfortable night reading, not a medical claim.",
-        features: ["3 Amber Modes", "5 Brightness Levels", "USB Rechargeable"],
+        link: "https://link.amazon/B0beReRmn",
+        desc: "Lightweight clip-on LED page light with three color temperatures, five brightness steps, and a built-in USB plug for cable-free recharging.",
+        note: "Built as a focused page clip rather than a wide desk lamp, and thin paperback covers can flex slightly under the clamp compared to a hardcover.",
+        features: ["3 Color Modes", "5 Brightness Levels", "Built-In USB Plug"],
         whyWeLoveIt: [
-          "Lights only the page, so a partner or roommate can keep sleeping",
-          "Flexible head rotates to aim the beam instead of lighting the whole bed",
-          "Clips onto a book, e-reader case, or headboard and recharges over USB"
+          "Warm amber mode cuts blue light for reading in bed without waking a partner",
+          "Swivel head rotates 90 degrees left or right and 45 degrees down to aim at pages",
+          "Plugs straight into a USB charger or laptop port with no extra cord required"
         ],
-        searchTerms: "glocusent usb rechargeable book light clip on reading light amber dorm bed"
+        searchTerms: "glocusent usb rechargeable book light portable clip on led reading light amber dimmable"
       },
       {
         id: 28,
         index: "28",
-        title: "BOYA by M1 Lavalier Microphone",
+        title: "BOYA BY-M1 Wired Lavalier Microphone",
         category: "creator",
         categoryLabel: "Creator Gear",
         isUnder50: true,
         image: null,
-        link: "https://link.amazon/B0dEroRkj",
-        desc: "Clip-on wired lavalier microphone with a 6-meter cable for clearer talking-head, interview, and tutorial audio on a phone or camera.",
-        note: "The connector is 3.5 mm, so phones without a headphone jack need a USB-C or Lightning adapter sold separately. This is the budget wired starting point, not a wireless replacement.",
-        features: ["6 m Cable", "Clip-On Mic", "Phone & Camera"],
+        link: "https://link.amazon/B097RbGUL",
+        desc: "Omnidirectional clip-on lapel mic with a 6-meter (20 ft) cord and an inline switch to toggle between smartphones and DSLR cameras or PCs.",
+        note: "Uses a standard 3.5mm TRRS plug, so newer iPhones and USB-C-only phones need a separate dongle adapter, and the long 6-meter cord takes neat coiling to avoid tangles.",
+        features: ["360° Omnidirectional", "6 m (20 ft) Cable", "Phone & Camera Mode"],
         whyWeLoveIt: [
-          "Moves the microphone to your collar, so voices sound closer and less echoey",
-          "Long cable lets you step back from the camera while recording",
-          "Works across phones, DSLRs, camcorders, and computers with the right adapter"
+          "Extra-long 6-meter cord gives plenty of slack for standing shots and interviews",
+          "Reliable wired backup audio when wireless transmitters run out of battery",
+          "Works across cameras, audio recorders, laptops, and 3.5mm phone jacks"
         ],
-        searchTerms: "boya by m1 lavalier microphone wired clip on youtube interview creator"
+        searchTerms: "boya by m1 lavalier microphone smartphones canon nikon dslr camera audio recorder pc wired"
       }
     ];
 
