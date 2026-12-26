@@ -715,7 +715,7 @@
       color: var(--prose);
     }
 
-    /* 5. ALL 24 FINDS CONTROLS */
+    /* 5. ALL 28 FINDS CONTROLS */
     .controls-block {
       display: flex;
       flex-direction: column;
@@ -1727,7 +1727,7 @@
         <a href="#collections-section" onclick="showSection('home');">Collections</a>
         <a href="#shortlist-section" onclick="showSection('home');">Shortlist</a>
         <a href="#" onclick="showSection('blog'); return false;">Guides</a>
-        <a href="#catalog-section" onclick="showSection('home');">All 24 Finds</a>
+        <a href="#catalog-section" onclick="showSection('home');">All 28 Finds</a>
         <a href="#" onclick="openModal('aboutModal'); return false;">About</a>
       </nav>
 
@@ -1766,7 +1766,7 @@
           </div>
           <a href="#shortlist-section" onclick="showSection('home'); closeModal('mobileMenuModal');">Shortlist</a>
           <a href="#" onclick="showSection('blog'); closeModal('mobileMenuModal'); return false;">Buying Guides</a>
-          <a href="#catalog-section" onclick="showSection('home'); closeModal('mobileMenuModal');">All 24 Finds</a>
+          <a href="#catalog-section" onclick="showSection('home'); closeModal('mobileMenuModal');">All 28 Finds</a>
           <a href="#" onclick="openModal('aboutModal'); closeModal('mobileMenuModal'); return false;">About</a>
         </nav>
       </div>
@@ -1785,10 +1785,10 @@
       <!-- 1. HERO -->
       <section class="hero-grid">
         <div class="hero-copy">
-          <h1 class="font-serif hero-title">24 practical tech picks for your desk, room, and camera bag.</h1>
+          <h1 class="font-serif hero-title">28 practical tech picks for your desk, room, and camera bag.</h1>
           <p class="hero-lead">I sort through product specs and buyer feedback so you don't have to scroll past endless listings. Every pick links straight to Amazon for live pricing and stock.</p>
           <div class="hero-actions">
-            <a href="#catalog-section" class="btn-primary">Browse all 24 picks</a>
+            <a href="#catalog-section" class="btn-primary">Browse all 28 picks</a>
             <button type="button" onclick="showSection('blog')" class="text-link">Read buying guides</button>
           </div>
           <p class="disclosure-inline">As an Amazon Associate I earn from qualifying purchases.</p>
@@ -1810,7 +1810,7 @@
         <div class="section-head">
           <div class="section-head-row">
             <h2 class="section-title">Collections</h2>
-            <span class="section-meta">4 shelves · 24 items</span>
+            <span class="section-meta">4 shelves · 28 items</span>
           </div>
           <p class="section-sub">Under $50 reflects a typical range only. Prices change on Amazon.</p>
         </div>
@@ -1896,11 +1896,11 @@
         <div id="home-guides-grid" class="guides-grid"></div>
       </section>
 
-      <!-- 5. ALL 24 FINDS -->
+      <!-- 5. ALL 28 FINDS -->
       <section id="catalog-section" class="section-anchor">
         <div class="section-head">
           <div class="section-head-row">
-            <h2 class="section-title">All 24 Finds</h2>
+            <h2 class="section-title">All 28 Finds</h2>
             <div style="display: flex; align-items: center; gap: 12px;">
               <span id="catalogCount" class="section-meta">Showing 28 products</span>
               <button type="button" id="resetFilterBtn" class="text-link hidden" style="font-size: 12px;" onclick="resetAllFilters()">Clear</button>
@@ -2077,7 +2077,7 @@
       </div>
 
       <div class="modal-body about-copy">
-        <p>I built Tech Finds &amp; Essentials to go alongside my Pinterest boards. Instead of piling hundreds of gadgets onto one page, the list stays capped at 24 items across desk setups, small-room smart home basics, and creator gear.</p>
+        <p>I built Tech Finds &amp; Essentials to go alongside my Pinterest boards. Instead of piling hundreds of gadgets onto one page, the list stays capped at 28 items across desk setups, small-room smart home basics, and creator gear.</p>
         <p>To be upfront, I don't own or personally test every item listed here. Picks are chosen by comparing specs, common fit issues, and recurring buyer feedback, favoring things that handle one practical job well.</p>
         <p>Every button links straight to Amazon, where current prices, stock, and customer reviews stay updated. Found a dead link or a discontinued model? Send me a quick message on Pinterest.</p>
         <div class="about-meta">Last updated: December 2026</div>
@@ -2819,7 +2819,7 @@
         grid.innerHTML = `
           <div class="empty-state">
             <p>No items matched that filter.</p>
-            <button type="button" class="btn-outline" onclick="resetAllFilters()">Show all 24 picks</button>
+            <button type="button" class="btn-outline" onclick="resetAllFilters()">Show all 28 picks</button>
           </div>`;
         return;
       }
